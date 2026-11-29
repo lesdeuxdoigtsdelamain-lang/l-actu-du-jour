@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-11-29T19:11:48.742914+00:00",
+  "feeds": {
+    "france24-france": {
+      "ok": 6
+    },
+    "france24": {
+      "ok": 22
+    },
+    "hespress-fr": {
+      "ok": 9
+    },
+    "franceinfo": {
+      "ok": 29
+    },
+    "rfi-france": {
+      "ok": 8
+    },
+    "rfi": {
+      "ok": 22
+    },
+    "telquel": {
+      "ok": 1
+    },
+    "un-fr": {
+      "error": "HTTP 404"
+    }
+  },
+  "alerts_state": "checked",
+  "history_date": "2026-11-29",
+  "history_state": "cached",
+  "alert_count": 0,
+  "alert_memory": [],
+  "history_available": true,
+  "history_attempted_for": "2026-11-29",
+  "history_ai_usage": {
+    "calls": 1,
+    "neurons": 0.0,
+    "groq_requests": 1,
+    "groq_tokens": 1251,
+    "cloudflare_requests": 0,
+    "providers": [
+      "groq"
+    ],
+    "disabled_providers": [],
+    "limits": {
+      "writer_calls": 18,
+      "groq_calls": 18,
+      "groq_tokens": 65000,
+      "cloudflare_calls": 4,
+      "cloudflare_neurons": 3800
+    },
+    "groq_rate_limits": {
+      "requests_limit_per_day": 1000,
+      "requests_remaining_per_day": 985,
+      "tokens_limit_per_minute": 8000,
+      "tokens_remaining_per_minute": 7046
+    },
+    "diagnostics": []
+  }
+}

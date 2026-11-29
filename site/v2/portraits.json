@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-29T19:11:54.316769Z",
+  "portraits": [
+    {
+      "id": "portrait-al-arqam",
+      "name_fr": "Al-Arqam ibn Abî al-Arqam",
+      "name_ar": "الأرقم بن أبي الأرقم",
+      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
+      "lines": [
+        "Al-Arqam était un Compagnon de La Mecque, parmi les premiers à embrasser l’islam.",
+        "Sa maison, située près d’al-Safâ, servit de refuge au Prophète ﷺ pendant les débuts de sa mission.",
+        "Il apporta ainsi un soutien concret à cette période où le Prophète devait se tenir à l’abri.",
+        "Il participa ensuite à la bataille de Badr aux côtés des musulmans.",
+        "Le Prophète ﷺ lui confia aussi une responsabilité liée à la collecte de l’aumône.",
+        "Al-Dhahabî le décrit comme un homme avisé de Quraysh, qui mourut à Médine."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://islamweb.net/ar/library/content/60/230/الأرقم-بن-أبي-الأرقم",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-11-29"
+    },
+    {
+      "id": "portrait-shuhda-al-katiba",
+      "name_fr": "Shuhda al-Kâtiba",
+      "name_ar": "شهدة الكاتبة",
+      "period_fr": "XIIe siècle — Savante et calligraphe à Bagdad",
+      "lines": [
+        "Shuhda était une savante de Bagdad, fille d’un transmetteur de hadiths et reconnue pour sa belle écriture.",
+        "Elle apprit auprès de nombreux maîtres, puis enseigna pendant une longue partie de sa vie.",
+        "Ibn ‘Asâkir, Ibn al-Jawzî et d’autres savants reçurent des traditions auprès d’elle.",
+        "Sa longévité permit à de jeunes étudiants d’accéder aux transmissions de maîtres appartenant à des générations plus anciennes.",
+        "Al-Dhahabî souligne ainsi sa place dans les chaînes de transmission de Bagdad et l’étendue de son enseignement."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://www.islamweb.net/ar/library/content/60/5340/شهدة",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-11-28"
+    },
+    {
+      "id": "portrait-al-qadi-iyad",
+      "name_fr": "Al-Qâdî ‘Iyâd",
+      "name_ar": "القاضي عياض",
+      "period_fr": "XIe–XIIe siècles — Savant malikite de Ceuta",
+      "lines": [
+        "Al-Qâdî ‘Iyâd était un juriste malikite originaire de Ceuta, formé auprès de nombreux savants.",
+        "Il associait l’étude des hadiths à celle de la langue arabe et de l’histoire.",
+        "Son Ikmâl poursuivit le commentaire du Sahîh de Muslim entrepris par al-Mâzirî.",
+        "Dans les Mashâriq al-anwâr, il expliqua notamment des termes difficiles rencontrés dans les traditions.",
+        "Ces ouvrages contribuèrent à rendre les recueils de hadiths plus compréhensibles pour les lecteurs et les étudiants du Maghreb et d’ailleurs."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://islamweb.net/ar/library/index.php?ID=5131&ayano=0&bk_no=60&bookhad=0&flag=1&idfrom=0&page=bookcontents",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-11-27"
+    },
+    {
+      "id": "portrait-ibn-abd-al-barr",
+      "name_fr": "Ibn ‘Abd al-Barr",
+      "name_ar": "ابن عبد البر",
+      "period_fr": "Xe–XIe siècles — Savant d’al-Andalus",
+      "lines": [
+        "Ibn ‘Abd al-Barr était un savant andalou, spécialiste du hadith et du droit malikite.",
+        "Dans le Tamhîd, il étudia les chaînes de transmission et le sens des traditions du Muwatta’ de Mâlik.",
+        "Il poursuivit ce travail dans l’Istidhkâr, en présentant aussi les avis des juristes.",
+        "Il rédigea également des biographies de Compagnons et un ouvrage consacré au savoir et à sa transmission.",
+        "Ses livres réunirent ainsi l’étude des textes, leur compréhension juridique et la connaissance de ceux qui les avaient transmis."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://islamweb.net/ar/library/content/60/4369/ابن-عبد-البر",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-11-26"
+    },
+    {
+      "id": "portrait-karima-al-marwaziyya",
+      "name_fr": "Karîma al-Marwaziyya",
+      "name_ar": "كريمة المروزية",
+      "period_fr": "XIe siècle — Savante installée à La Mecque",
+      "lines": [
+        "Karîma al-Marwaziyya était une savante installée auprès du sanctuaire de La Mecque.",
+        "Elle reçut le Sahîh d’al-Bukhârî auprès d’Abû al-Haytham al-Kushmîhanî et le transmit à de nombreux élèves.",
+        "Elle comparait soigneusement les lectures et les copies avec son propre exemplaire du recueil.",
+        "Al-Khatîb al-Baghdâdî figure parmi les savants qui étudièrent ce texte auprès d’elle.",
+        "Cette attention portée à la vérification des copies fit de son enseignement un relais important dans la transmission du Sahîh."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://islamweb.net/ar/library/index.php?ID=4255&bk_no=60&idfrom=4395&idto=4395&page=bookcontents",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-11-25"
+    },
+    {
+      "id": "portrait-al-daraqutni",
+      "name_fr": "Al-Dâraqutnî",
+      "name_ar": "الدارقطني",
+      "period_fr": "Xe siècle — Savant du hadith à Bagdad",
+      "lines": [
+        "Al-Dâraqutnî était un savant de Bagdad, spécialiste des hadiths, de leurs narrateurs et des lectures du Coran.",
+        "Il examina les différences entre les transmissions pour identifier les erreurs parfois cachées dans les récits.",
+        "Son recueil des Sunan témoigne également de son intérêt pour les questions de droit.",
+        "Son élève al-Barqânî recueillit ses analyses sur les défauts des hadiths, diffusées sous le titre des ‘Ilal.",
+        "Il contribua aussi à organiser l’étude des lectures coraniques en présentant d’abord leurs règles générales."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://www.islamweb.net/ar/library/content/60/3731/الدارقطني",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-11-24"
+    },
+    {
+      "id": "portrait-ali-ibn-al-madini",
+      "name_fr": "‘Alî ibn al-Madînî",
+      "name_ar": "علي بن المديني",
+      "period_fr": "VIIIe–IXe siècles — Spécialiste du hadith originaire de Bassora",
+      "lines": [
+        "‘Alî ibn al-Madînî était un savant du hadith originaire de Bassora et l’un des maîtres d’al-Bukhârî.",
+        "Il se spécialisa dans les défauts de transmission parfois difficiles à déceler dans un récit.",
+        "Pour cela, il étudiait les différentes voies de transmission et la connaissance des narrateurs.",
+        "Il associait cette vérification à la compréhension du sens des hadiths, deux aspects essentiels de son enseignement.",
+        "Ses analyses et ses échanges avec les autres spécialistes contribuèrent au développement de la critique des traditions prophétiques."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://islamweb.net/ar/library/content/60/1954/علي-ابن-المديني",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-11-23"
+    }
+  ]
+}

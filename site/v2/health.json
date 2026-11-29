@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-11-29T19:05:27.379316+00:00",
+  "state": "success",
+  "reason": "Édition complete: 6 articles, 6 min; Maroc au maximum une fois, contrôle des événements sur sept jours.",
+  "feeds": {
+    "rfi": {
+      "ok": 22
+    },
+    "franceinfo": {
+      "ok": 30
+    },
+    "france24": {
+      "error": "HTTP 403"
+    },
+    "aljazeera-en": {
+      "ok": 24
+    },
+    "aljazeera-ar": {
+      "ok": 25
+    },
+    "hespress-ar": {
+      "ok": 12
+    },
+    "sky-world": {
+      "ok": 3
+    },
+    "hespress-fr": {
+      "ok": 9
+    },
+    "bbc-world": {
+      "ok": 22
+    },
+    "bbc-science": {
+      "ok": 10
+    },
+    "bbc-ar": {
+      "ok": 10
+    },
+    "bbc-uk": {
+      "ok": 22
+    },
+    "bbc-business": {
+      "ok": 9
+    },
+    "nasa": {
+      "ok": 1
+    },
+    "gov-uk": {
+      "ok": 4
+    },
+    "nsf": {
+      "ok": 0
+    },
+    "france24-france": {
+      "ok": 6
+    },
+    "telquel": {
+      "error": "Disallowed host / scheme"
+    },
+    "alarabiya": {
+      "error": "HTTP 403"
+    },
+    "sky-uk": {
+      "ok": 7
+    },
+    "rfi-france": {
+      "ok": 8
+    },
+    "nps": {
+      "error": "Payload too large"
+    },
+    "globalvoices": {
+      "ok": 2
+    },
+    "globalvoices-ar": {
+      "ok": 0
+    },
+    "un-fr": {
+      "error": "HTTP 404"
+    },
+    "un-en": {
+      "error": "HTTP 404"
+    }
+  },
+  "ai_usage": {
+    "calls": 7,
+    "neurons": 0.0,
+    "groq_requests": 7,
+    "groq_tokens": 31239,
+    "cloudflare_requests": 0,
+    "providers": [
+      "groq"
+    ],
+    "disabled_providers": [],
+    "limits": {
+      "writer_calls": 18,
+      "groq_calls": 18,
+      "groq_tokens": 65000,
+      "cloudflare_calls": 4,
+      "cloudflare_neurons": 3800
+    },
+    "groq_rate_limits": {
+      "requests_limit_per_day": 1000,
+      "requests_remaining_per_day": 993,
+      "tokens_limit_per_minute": 8000,
+      "tokens_remaining_per_minute": 3386
+    },
+    "diagnostics": [],
+    "quality_rejections": {
+      "chiffre sans preuve dans les sources": 1
+    },
+    "quality_rejections_total": 1
+  }
+}

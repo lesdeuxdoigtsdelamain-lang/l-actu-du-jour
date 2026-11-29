@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-29T19:11:48.742914Z",
+  "alerts": [],
+  "history": [
+    {
+      "edition_date": "2026-11-29",
+      "event_date": "1947-11-29",
+      "lines": [
+        "Le 29 novembre 1947, l'Assemblée générale des Nations unies a voté la résolution 181.",
+        "Cette résolution prévoyait la partition de la Palestine mandataire en trois entités.",
+        "Un État juif devait être créé, ainsi qu’un État arabe."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/29_novembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Arabe"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/J%C3%A9rusalem"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Corpus_separatum_(J%C3%A9rusalem)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-11-28",
+      "event_date": "2023-11-28",
+      "lines": [
+        "Le 28 novembre 2023, Virgin Atlantic a effectué un vol transatlantique de Londres‑Heathrow à New York‑JFK.",
+        "Ce vol a été réalisé avec un Boeing 787 alimenté à 100 % de carburant durable d'aviation."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/28_novembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Carburant_durable_d'aviation"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/A%C3%A9roport_de_Londres-Heathrow"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-11-27",
+      "event_date": "1790-11-27",
+      "lines": [
+        "Le 27 novembre 1790, à Paris, l'Assemblée constituante impose le serment aux ecclésiastiques.",
+        "Paris est la capitale de la France, située sur une boucle de la Seine.",
+        "L'Assemblée nationale constituante a été créée à la suite des états généraux de 1789."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/27_novembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Paris"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_nationale_constituante_(1789)"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Serment"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-11-26",
+      "event_date": "1979-11-26",
+      "lines": [
+        "Le 26 novembre 1979, le mouvement olympique a réadmis la Chine parmi ses membres.",
+        "Cette réadmission survient après une absence de vingt‑et‑une années.",
+        "La Chine concernée est la République populaire de Chine."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/26_novembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Chine"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-11-25",
+      "event_date": "1830-11-25",
+      "lines": [
+        "Le 25 novembre 1830, la France crée le premier poste d’inspecteur des monuments historiques.",
+        "Ce poste est attribué à Ludovic Vitet, premier à exercer cette fonction.",
+        "La mission consiste à identifier et protéger les biens classés monuments historiques."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/25_novembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/France"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Monument_historique_(France)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-11-24",
+      "event_date": "1969-11-24",
+      "lines": [
+        "La capsule Apollo 12 amerrit dans le Pacifique, au retour d’une mission sur la Lune.",
+        "À bord se trouvent les Américains Charles Conrad, Alan Bean et Richard Gordon.",
+        "Conrad et Bean ont exploré la surface lunaire ; Gordon est resté en orbite."
+      ],
+      "sources": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/missions/apollo/apollo-12-the-pinpoint-mission/"
+        },
+        {
+          "publisher": "US Naval History and Heritage Command",
+          "url": "https://www.history.navy.mil/browse-by-topic/exploration-and-innovation/navy-and-space-exploration/Apollo_12_NASA.html"
+        }
+      ]
+    }
+  ]
+}

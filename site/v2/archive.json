@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "editions": [
+    {
+      "schema_version": 1,
+      "date": "2026-11-29",
+      "path": "editions/2026-11-29.json",
+      "sha256": "39897fc2a7d381972a7d6f9cfb148e9c4a4028ada495f83fb1f2636262f7d28e",
+      "published_at": "2026-11-29T19:05:27.379316Z"
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-28",
+      "path": "editions/2026-11-28.json",
+      "sha256": "da4934660dd499f002bacc2c88b5d9922906ea10cd98064c0e6aad31b25f8d6d",
+      "published_at": "2026-11-28T19:12:04.034479Z"
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-27",
+      "path": "editions/2026-11-27.json",
+      "sha256": "aa79b710b505578b1edbc431b51566e968993940b3d176fad9c66c503ff7549c",
+      "published_at": "2026-11-27T17:54:36.983712Z"
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-26",
+      "path": "editions/2026-11-26.json",
+      "sha256": "c91ce066f397fe4ae34800393362dce84d1ca98bee59e61d32662c099822b47c",
+      "published_at": "2026-11-26T17:54:08.231743Z"
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-25",
+      "path": "editions/2026-11-25.json",
+      "sha256": "10823b3d8ea3b5a7cae25b31a4237c214d3bbedf7869650a526566c7f4a6a85c",
+      "published_at": "2026-11-25T17:50:44.129112Z"
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-24",
+      "path": "editions/2026-11-24.json",
+      "sha256": "5e705149211448d004940300ecef9c54a91cd7d68835da34943a943555144488",
+      "published_at": "2026-11-24T19:41:28.860631Z"
+    },
+    {
+      "schema_version": 1,
+      "date": "2026-11-23",
+      "path": "editions/2026-11-23.json",
+      "sha256": "870989733a386d28ba06c7a9caf16c4459503e44d8af40187301216b07084d5e",
+      "published_at": "2026-11-23T19:16:48.000361Z"
+    }
+  ]
+}
