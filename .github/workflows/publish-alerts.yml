@@ -28,13 +28,18 @@ jobs:
         run: python -m pip install -r generator/requirements.lock
       - name: Restore the latest validated public state
         run: python -m generator.app.ci_state restore
+      - name: Initialize the versioned publication if this is its first refresh
+        run: python -m generator.app.migrate_publication
       - name: Check recent serious events without any AI call
         # This job intentionally receives no Groq or Cloudflare secret.
-        run: python -m generator.app.extras --alerts-only
+        run: python -m generator.app.extras --alerts-only --site site/v2
       - name: Refresh the dated hadith from reviewed Arabic sources without AI
-        run: python -m generator.app.hadith
+        run: python -m generator.app.hadith --site site/v2
+      - name: Refresh the reviewed daily Islamic portrait without AI
+        run: python -m generator.app.portraits --site site/v2
       - name: Validate and retain publications
         run: |
+          test -s site/v2/latest.json
           python -m generator.app.verify_site site
           python -m generator.app.ci_state save
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3

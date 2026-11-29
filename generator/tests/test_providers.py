@@ -13,7 +13,7 @@ def groq_response(req):
     payload=json.loads(req.content)
     assert payload['model']==MODEL
     assert payload['response_format']['json_schema']['strict'] is True
-    assert payload['max_completion_tokens']==2400
+    assert payload['max_completion_tokens']==1800
     assert req.headers['Authorization']=='Bearer TEST_ONLY'
     return httpx.Response(200,headers={'x-ratelimit-remaining-tokens':'7000'},
         json={'choices':[{'finish_reason':'stop','message':{'content':json.dumps(ARTICLE)}}],
@@ -76,12 +76,12 @@ def test_cloudflare_schema_follows_editorial_mode_without_mutating_default():
         return httpx.Response(200,json={'success':True,'result':{'response':body}})
     cf=Cloudflare('a'*32,'TEST_ONLY',client=httpx.Client(transport=httpx.MockTransport(respond)))
     assert len(cf.run({'mode_editorial':'tour_france'})['paragraphes'])==4
-    assert len(cf.run({'mode_editorial':'article'})['paragraphes'])==6
-    for schema,count in zip(schemas,[4,6]):
+    assert len(cf.run({'mode_editorial':'article'})['paragraphes'])==2
+    for schema,(minimum,maximum) in zip(schemas,[(4,4),(2,6)]):
         for key in ('paragraphes','preuves'):
-            assert schema['properties'][key]['minItems']==count
-            assert schema['properties'][key]['maxItems']==count
-        assert schema['properties']['paragraphes']['items']['minLength']==300
+            assert schema['properties'][key]['minItems']==minimum
+            assert schema['properties'][key]['maxItems']==maximum
+        assert schema['properties']['paragraphes']['items'].get('minLength',0)<100
 
 
 @pytest.mark.parametrize('failure',['server','network','truncated','invalid_json'])
@@ -150,10 +150,39 @@ def test_groq_schema_follows_editorial_mode_without_mutating_default():
     g=Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(respond)),sleeper=lambda _:None)
     g.run({'mode_editorial':'tour_france'})
     g.run({'mode_editorial':'article'})
-    for schema,count in zip(schemas,[4,6]):
+    for schema,(minimum,maximum) in zip(schemas,[(4,4),(2,6)]):
         for key in ('paragraphes','preuves'):
-            assert schema['properties'][key]['minItems']==count
-            assert schema['properties'][key]['maxItems']==count
+            assert schema['properties'][key]['minItems']==minimum
+            assert schema['properties'][key]['maxItems']==maximum
+        assert schema['properties']['paragraphes']['items'].get('minLength',0)<100
+
+
+@pytest.mark.parametrize('packet,expected_tokens',[
+    ({},1800),
+    ({'evidence_words':349,'source_names':['Source A']},1200),
+    ({'evidence_words':350,'source_names':['Source A']},1800),
+    ({'evidence_words':749,'source_names':['Source A','Source B']},1800),
+    ({'evidence_words':750,'source_names':['Source A','Source B']},2200),
+    ({'evidence_words':1000,'source_names':['Source A']},1800),
+    ({'mode_editorial':'tour_france','evidence_words':300,'source_names':['Source A','Source B']},1800),
+])
+def test_completion_budget_matches_available_evidence_in_both_providers(packet,expected_tokens):
+    requests=[]
+    def groq_respond(req):
+        payload=json.loads(req.content)
+        requests.append(payload)
+        assert payload['max_completion_tokens']==expected_tokens
+        return httpx.Response(200,json={'choices':[{'finish_reason':'stop',
+            'message':{'content':json.dumps(ARTICLE)}}],'usage':{'total_tokens':500}})
+    def cloudflare_respond(req):
+        payload=json.loads(req.content)
+        requests.append(payload)
+        assert payload['max_tokens']==expected_tokens
+        return httpx.Response(200,json={'success':True,'result':{'response':ARTICLE}})
+    groq=Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(groq_respond)),sleeper=lambda _:None)
+    cloudflare=Cloudflare('a'*32,'TEST_ONLY',client=httpx.Client(transport=httpx.MockTransport(cloudflare_respond)))
+    assert groq.run(packet)==ARTICLE and cloudflare.run(packet)==ARTICLE
+    assert len(requests)==2
 
 
 def test_recovered_rate_limit_and_numeric_headers_remain_visible_in_diagnostics():
@@ -224,7 +253,9 @@ def test_writer_call_ceiling_has_separate_diagnostic():
     assert p.calls==18
 
 
-HISTORY={'lines':['Phrase historique fictive.']*6,'evidence':[['h1']]*6}
+HISTORY={'lines':['Un événement historique fictif est présenté pour ce test.',
+                  'Sa conséquence est également documentée par la source du test.'],
+         'evidence':[['h1'],['h1']]}
 
 
 def test_history_uses_short_schema_and_shares_article_usage_budget():
@@ -233,13 +264,13 @@ def test_history_uses_short_schema_and_shares_article_usage_budget():
         payload=json.loads(req.content)
         requests.append(payload)
         if len(requests)==1:return groq_response(req)
-        assert payload['max_completion_tokens']==1000
+        assert payload['max_completion_tokens']==450
         assert payload['response_format']['json_schema']['name']=='ce_jour_la'
         assert 'Ce jour-là' in payload['messages'][0]['content']
         schema=payload['response_format']['json_schema']['schema']
         assert set(schema['properties'])=={'lines','evidence'}
-        assert schema['properties']['lines']['minItems']==6
-        assert schema['properties']['lines']['maxItems']==10
+        assert schema['properties']['lines']['minItems']==2
+        assert schema['properties']['lines']['maxItems']==3
         return httpx.Response(200,json={'choices':[{'finish_reason':'stop',
             'message':{'content':json.dumps(HISTORY)}}],'usage':{'total_tokens':600}})
     g=Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(respond)),sleeper=lambda _:None)
@@ -266,7 +297,7 @@ def test_history_rate_limit_does_not_retry_or_consume_fallback():
 def test_history_works_with_cloudflare_only_and_has_same_local_ceiling():
     def respond(req):
         payload=json.loads(req.content)
-        assert payload['max_tokens']==1000
+        assert payload['max_tokens']==450
         assert set(payload['response_format']['json_schema']['properties'])=={'lines','evidence'}
         return httpx.Response(200,json={'success':True,'result':{'response':HISTORY}})
     cf=Cloudflare('a'*32,'TEST_ONLY',max_calls=1,

@@ -36,7 +36,7 @@
             "type": "string"
           },
           "maxItems": 13,
-          "minItems": 4,
+          "minItems": 2,
           "title": "Paragraphs",
           "type": "array"
         },
@@ -62,13 +62,13 @@
         },
         "word_count": {
           "maximum": 780,
-          "minimum": 280,
+          "minimum": 80,
           "title": "Word Count",
           "type": "integer"
         },
         "minutes": {
           "maximum": 7,
-          "minimum": 2,
+          "minimum": 1,
           "title": "Minutes",
           "type": "integer"
         }
@@ -203,7 +203,7 @@
     },
     "minutes": {
       "maximum": 50,
-      "minimum": 2,
+      "minimum": 1,
       "title": "Minutes",
       "type": "integer"
     },

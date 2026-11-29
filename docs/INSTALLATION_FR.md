@@ -16,7 +16,7 @@ Les fichiers du ZIP source doivent apparaître **décompressés** à la racine d
 Dans le nouveau dépôt : **Settings → Pages → Build and deployment → Source : GitHub Actions**.
 
 L'URL configurée dans l'APK est :
-`https://lesdeuxdoigtsdelamain-lang.github.io/l-actu-du-jour/`.
+`https://lesdeuxdoigtsdelamain-lang.github.io/l-actu-du-jour/v2/` depuis la version 1.0.4.
 
 ## 3. Ajouter les secrets — à faire une seule fois
 
@@ -42,17 +42,17 @@ Envoie uniquement l'APK via WeTransfer/USB, puis installe-le sur le Galaxy A56. 
 
 Ne télécharge **pas** `app-debug.apk` pour usage quotidien ; les debug sont signés temporairement. Les versions futures seront compilées avec la même clé privée et un `versionCode` plus élevé.
 
-### Mettre à jour vers la version 1.0.2
+### Mettre à jour vers la version 1.0.4
 
-Télécharge le nouvel APK signé et installe-le par-dessus **L'actu du jour** déjà installé. Ne désinstalle pas l'application : ses réglages de lecture et ses éditions locales restent ainsi conservés. La version 1.0.2 ajoute les bandeaux rouges d'urgence et l'encadré « Ce jour-là ». Les anciennes versions peuvent continuer à lire les articles, mais n'affichent pas ces compléments.
+Télécharge le nouvel APK signé et installe-le par-dessus **L'actu du jour** déjà installé. Ne désinstalle pas l'application : ses réglages de lecture et ses éditions locales restent ainsi conservés. La version 1.0.4 affiche les articles concis, le hadith expliqué plus longuement, l'histoire raccourcie et le portrait quotidien. Ouvre ensuite l'application et appuie sur l'icône d'actualisation. Les versions antérieures conservent leurs anciennes éditions ; les nouvelles publications utilisent le flux `/v2/`.
 
 Le workflow **Vérifier les urgences graves** consulte les flux toutes les quinze minutes, sans clé IA. GitHub peut retarder les vérifications. L'application actualise les compléments lorsqu'elle est visible ; cette nouveauté n'ajoute pas de notification d'urgence lorsque l'application est fermée.
 
 ## 5. Publier ton premier vrai journal
 
-Dans **Actions → Publier le journal quotidien → Run workflow**, sélectionne `main` et coche `force_refresh` pour remplacer l'édition du jour si nécessaire. L'exécution doit générer de vrais articles à partir de sources récupérées et d'un compte Cloudflare Free configuré.
+Dans **Actions → Publier le journal quotidien → Run workflow**, sélectionne `main` et coche `force_refresh` pour recontrôler et compléter l'édition du jour si nécessaire. L'exécution doit générer de vrais articles à partir de sources récupérées et des fournisseurs configurés. Les données existantes sont restaurées avant toute génération.
 
-Si le workflow refuse une édition, il explique dans les logs s'il manque des sources, si les articles sont trop courts, si Workers AI échoue ou si le quota est atteint. Il est **normal de ne pas publier** si les faits fiables ne permettent pas d'écrire des articles suffisamment longs.
+Si une édition reste partielle, consulte `v2/health.json` et les logs : ils distinguent les sources manquantes, les rejets de qualité, les limites internes et les erreurs des fournisseurs. Un sujet court peut être publié s'il est étayé ; aucune rédaction n'est allongée pour atteindre 300 ou 450 mots. Un workflow vert ne garantit pas six articles : le statut de l'édition et son diagnostic font foi.
 
 Une fois **Publish Daily** vert, ouvre l'application et appuie sur l'icône d'actualisation. Les articles seront téléchargés automatiquement et consultables sans connexion pendant sept jours.
 

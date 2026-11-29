@@ -53,26 +53,27 @@ class Article(Wire):
     id: str = Field(min_length=12,max_length=64)
     category: Category
     title: str = Field(min_length=18,max_length=180)
-    paragraphs: list[str] = Field(min_length=4,max_length=13)
+    paragraphs: list[str] = Field(min_length=2,max_length=13)
     image: Image | None = None
     source_refs: list[Source] = Field(min_length=1,max_length=5)
-    word_count: int = Field(ge=280,le=780)
-    minutes: int = Field(ge=2,le=7)
+    word_count: int = Field(ge=80,le=780)
+    minutes: int = Field(ge=1,le=7)
     @model_validator(mode='after')
     def validate_text(self):
         body=' '.join(self.paragraphs)
         count=len(body.split())
         if count != self.word_count:
             raise ValueError('Word count inconsistent')
-        if not 280 <= count <= 780:
-            raise ValueError('An actual developed article is required')
+        if not 80 <= count <= 780:
+            raise ValueError('A sourced report is required')
         if len(self.title.split()) < 4:
             raise ValueError('Non descriptive title')
-        if any(len(p.split()) < 18 or len(p.split()) > 160 for p in self.paragraphs):
+        if any(len(p.split()) < 12 or len(p.split()) > 160 for p in self.paragraphs):
             raise ValueError('Paragraphs too short or too long')
         if any('<' in t or '>' in t or '\x00' in t for t in [self.title,*self.paragraphs]):
             raise ValueError('Markup not allowed')
-        if self.minutes != max(2, min(7, round(count / 170))):
+        expected = max(1, min(7, round(count / 170)))
+        if self.minutes != expected:
             raise ValueError('Reading minutes inconsistent')
         return self
 
@@ -84,7 +85,7 @@ class Edition(Wire):
     language: Literal['fr-FR'] = 'fr-FR'
     timezone: Literal['Europe/London'] = 'Europe/London'
     status: Literal['complete','partielle']
-    minutes: int = Field(ge=2,le=50)
+    minutes: int = Field(ge=1,le=50)
     articles: list[Article] = Field(min_length=1,max_length=8)
     @model_validator(mode='after')
     def validate_edition(self):

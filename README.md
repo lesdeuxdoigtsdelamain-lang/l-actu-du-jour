@@ -1,40 +1,45 @@
 # L'actu du jour — journal personnel Android en français
 
-**Version 1.0.3 — Samsung Galaxy A56, Android 9+.**
+**Version 1.0.4 — Samsung Galaxy A56, Android 9+.**
 
-Une application de lecture volontairement sobre : cartes d'actualité illustrées, articles longs rédigés en français, consultation des sources, mode lecture plein écran, polices ajustables, trois thèmes, marquage des articles lus, et archive hors ligne de sept jours. **Sans publicité, compte, quiz, API ni analyse de données embarqués dans l'APK.**
+Une application de lecture volontairement sobre : cartes d'actualité illustrées, synthèses françaises dont la longueur dépend des faits disponibles, consultation des sources, mode lecture plein écran, polices ajustables, trois thèmes, marquage des articles lus, et archive hors ligne de sept jours. **Sans publicité, compte, quiz, API ni analyse de données embarqués dans l'APK.**
 
 ## Architecture
 
 - `android/` — application native Kotlin / Jetpack Compose ; lecture locale d'éditions statiques JSON validées par SHA-256.
 - `generator/app/` — collecte RSS/Atom en français, arabe et anglais ; extraction du contenu public lorsque autorisée ; regroupement conservateur des informations et anti-doublons ; génération Groq (Cloudflare en secours) avec preuves, contrôles et comparaison des événements publiés sur les sept derniers jours.
-- `config/sources.json` — registre éditable des flux. Les échecs d'accès et les flux non vérifiés ne sont jamais cachés ; voir `site/health.json`.
+- `config/sources.json` — registre éditable des flux. Les échecs d'accès et les flux non vérifiés ne sont jamais cachés ; voir `site/v2/health.json`.
 - `site/` — données publiques sur GitHub Pages ; **aucune information privée**.
 - `.github/workflows/` — publication automatisée du journal à 17:05 (Europe/London) avec seconde tentative à 18:20, compilation signée.
 - `schema/edition.schema.json` — format public strict des éditions.
-- `generator/app/extras.py` et `schema/extras.schema.json` — compléments facultatifs et indépendants des articles : alertes graves et rubrique historique courte, publiés dans `site/extras.json`.
-- `generator/app/hadith.py`, `config/hadith-reviewed.json` et `schema/hadith.schema.json` — hadith quotidien issu d'une sélection vérifiée, publié séparément dans `site/hadith.json`, sans appel IA.
+- `generator/app/extras.py` et `schema/extras.schema.json` — compléments facultatifs et indépendants des articles : alertes graves et rubrique historique courte, publiés dans `site/v2/extras.json`.
+- `generator/app/hadith.py`, `config/hadith-reviewed.json` et `schema/hadith.schema.json` — hadith quotidien issu d'une sélection vérifiée, publié séparément dans `site/v2/hadith.json`, sans appel IA.
+- `generator/app/portraits.py`, `config/portraits-reviewed.json` et `schema/portraits.schema.json` — portraits de figures de l'histoire musulmane, vérifiés sur des sources savantes arabes et publiés dans `site/v2/portraits.json`, sans appel IA.
 
-## Cinq actualités et le hadith du jour — version 1.0.3
+## Actualités concises et rubriques quotidiennes — version 1.0.4
 
-- **Cinq actualités par défaut, six au maximum**, avec une date du jour toujours visible selon le fuseau Europe/London. La durée affichée est calculée sur les articles réellement présents. L'ancien objectif de vingt minutes ne provoque plus d'ajout d'articles.
-- **« Hadith du jour »** affiche le texte arabe, le rapporteur et la référence en arabe, le degré d'authenticité, une traduction du sens en français et une brève explication, avec un lien vers la source arabe et le nom du savant.
+- **Six actualités visées, sept au maximum**, avec une date du jour toujours visible selon le fuseau Europe/London. Une brève suffisamment documentée peut rester courte ; aucun minimum global de mots ou de durée de lecture n'est exigé. Les objectifs de rédaction sont indicatifs, et les répétitions de phrases sont contrôlées avant publication.
+- Les sujets issus de rédactions de presse passent avant les communiqués institutionnels. Les preuves, chiffres, dates et sources restent contrôlés ; les annonces d'organisations sont attribuées explicitement.
+- **« Hadith du jour »** affiche le texte arabe, le rapporteur et la référence en arabe, le degré d'authenticité, une traduction du sens en français et une explication développée en deux paragraphes, avec un lien vers la source arabe et le nom du savant.
 - La première sélection provient exclusivement des explications arabes d'**Ibn Bâz sur son site officiel**. Les références et les textes sont vérifiés lors de l'ajout au registre ; les traductions et les explications françaises sont des reformulations éditoriales, non des traductions officielles du site. Aucun modèle n'invente quotidiennement un hadith ni son degré d'authenticité.
 - Une entrée différente est choisie chaque jour dans ce registre, selon la date britannique, avec un cycle de rotation complet avant répétition. La collection peut être enrichie après vérification de nouvelles sources. La rubrique n'est pas une recherche Web nouvelle à chaque ouverture et ne consomme **aucun token Groq ou Cloudflare**.
 - Le hadith change indépendamment de l'édition d'actualité du soir : le contrôle des urgences actualise aussi cette rubrique, sans IA. Les sept derniers jours sont conservés hors ligne. Un fichier de compléments invalide ne remplace pas la copie saine et ne bloque pas la lecture du journal.
-- Installer **1.0.3** est nécessaire pour cette rubrique et pour lire une édition complète de cinq articles. Les anciennes archives de sept ou huit articles restent lisibles dans la nouvelle application. Les compléments historiques et les alertes gardent leur contrat séparé.
+- **« Une figure de l'islam »**, immédiatement sous le hadith, présente une personnalité en cinq ou six phrases : identité, rôle, contribution et transmission. La première sélection comporte 24 portraits, en commençant par Al-Arqam le 29 novembre 2026 ; elle privilégie des compagnons, savants et transmettrices moins souvent évoqués. Les notices sont tirées du *Siyar Aʿlām al-Nubalāʾ* d'al-Dhahabî en arabe, avec des liens vers les passages précis. La rotation suit la date britannique et ne répète aucun portrait avant la fin de la sélection. Elle pourra être enrichie après vérification de nouvelles notices.
+- Installer **1.0.4** est nécessaire pour lire les nouveaux formats et afficher les portraits. La nouvelle application utilise `/v2/`. Le contenu racine conservé pour les anciennes versions reste intact lors de la migration ; ses éditions déjà publiées restent lisibles. Les nouvelles publications sont produites dans `/v2/`. La mise à jour conserve les réglages et archives locales.
 
-## Urgences et « Ce jour-là » — version 1.0.2
+## Urgences et « Ce jour-là »
 
 - Les **alertes graves récentes** apparaissent en rouge tout en haut du fil, y compris pendant la consultation d'une archive. La sélection est prudente : événement grave, sources concordantes, exclusion des anniversaires, procès, menaces et exercices. Elle repose sur les flux français configurés et peut manquer un événement ou se tromper ; elle ne garantit pas une couverture exhaustive.
 - Une vérification des flux est programmée **toutes les quinze minutes**, sans appel Groq ni Cloudflare. L'application consulte le résultat à l'ouverture, à l'actualisation manuelle et toutes les soixante secondes lorsqu'elle est visible. Les alertes périmées disparaissent aussi hors ligne. Les tâches GitHub peuvent être retardées : ce dispositif n'est pas un service d'alerte instantanée.
-- **« Ce jour-là »** est un encadré après les articles : même jour et même mois que la date affichée, année passée, six à dix courtes phrases, date historique et sources consultables. La longueur affichée dépend de l'écran et de la taille de police. Cet encadré et le hadith s'ajoutent aux cinq ou six articles.
+- **« Ce jour-là »** est un encadré après les articles : même jour et même mois que la date affichée, année passée, deux ou trois courtes phrases, date historique et sources consultables. La longueur affichée dépend de l'écran et de la taille de police. Cet encadré, le hadith et le portrait s'ajoutent aux six ou sept actualités.
 - L'historique est conservé sept jours. Une note déjà produite est réutilisée ; une tentative de génération historique au maximum est autorisée par jour. Si les preuves ou le fournisseur manquent, aucune anecdote n'est inventée pour remplir l'encadré.
-- Les alertes graves et « Ce jour-là » sont disponibles depuis **1.0.2** ; **1.0.3** ajoute le hadith et la lecture des éditions de cinq articles. Les manifestes existants restent inchangés.
+- Les anciennes notes historiques déjà mises en cache sont raccourcies à partir de leurs phrases vérifiées, sans réécriture IA. Les anciens fichiers locaux restent compatibles avec le lecteur.
 
 ## Comprendre les limites de génération
 
-Le diagnostic public `health.json` distingue les rejets éditoriaux, les plafonds locaux et les erreurs des fournisseurs. Les codes d'erreur structurés reconnus permettent notamment de distinguer un JSON de génération refusé d'une erreur de quota. Un échec JSON récupérable consomme une des tentatives déjà prévues sans désactiver le fournisseur pour tous les articles suivants ; le contrôle des faits reste obligatoire. `extras-health.json` suit les alertes et l'histoire ; `hadith-health.json` indique la sélection quotidienne et sa consommation IA nulle. Aucun de ces fichiers ne contient de clé, de corps de requête ou d'extrait privé de source.
+Les diagnostics publics dans `/v2/` distinguent les rejets éditoriaux, les plafonds locaux et les erreurs des fournisseurs. Les codes d'erreur structurés reconnus permettent notamment de distinguer un JSON de génération refusé d'une erreur de quota. Un échec JSON récupérable consomme une des tentatives déjà prévues sans désactiver le fournisseur pour tous les articles suivants ; le contrôle des faits reste obligatoire. `extras-health.json` suit les alertes et l'histoire ; `hadith-health.json` et `portraits-health.json` indiquent les sélections quotidiennes et leur consommation IA nulle. Aucun de ces fichiers ne contient de clé, de corps de requête ou d'extrait privé de source.
+
+La version 1.0.4 réduit le budget de sortie selon les preuves disponibles : 1 200 à 2 200 tokens par article, 1 800 pour le tour de France et 450 pour l'histoire. Les textes utiles plus courts ne sont plus régénérés pour atteindre l'ancien seuil de 450 mots. Les limites et les reprises restent bornées.
 
 La rédaction utilise `openai/gpt-oss-120b` chez Groq, avec **18 tentatives maximum et un seuil local de 65 000 tokens consommés** par exécution. Le contrôle s'effectue entre les appels : une réponse peut dépasser légèrement le seuil avant l'arrêt suivant. Ces protections logicielles sont distinctes des quotas du compte. Un grand nombre de textes refusés peut donc produire une édition partielle sans aucune erreur de quota de Groq.
 
@@ -54,11 +59,11 @@ Le dépôt doit s'appeler exactement **`l-actu-du-jour`** sous le propriétaire 
 
 ## Journalisme : règles et limites
 
-- Objectif **cinq articles par jour, six au maximum**. Les nouveaux articles approfondis comptent 450–650 mots. Les rubriques historique et religieuse sont des compléments courts, distincts du nombre d'actualités.
-- Chaque édition complète comprend **un article consacré au Royaume-Uni** et **un unique Tour de l’actu en France de 300–400 mots**, regroupant trois ou quatre sujets français du jour.
+- Objectif **six articles par jour, sept au maximum**. Les nouvelles synthèses ont généralement 90–300 mots ; un sujet plus documenté peut être développé. L'acceptation technique couvre 80–550 mots, sans obligation de remplir la fourchette indicative. Les anciennes archives plus longues restent compatibles. Les compléments ne sont pas comptés comme actualités.
+- Chaque édition complète comprend **un article consacré au Royaume-Uni** et **un unique Tour de l’actu en France**, généralement 160–280 mots, regroupant trois ou quatre sujets français du jour.
 - **Au maximum un sujet principalement consacré au Maroc**, quelle que soit sa rubrique. Aucun sujet Maroc obligatoire : les autres actualités peuvent prendre sa place.
 - Contrôle des doublons par URL et par rapprochement des titres et textes français, pendant la sélection et après rédaction, dans la même édition et sur les sept jours précédents. Les sujets du tour de France sont mémorisés individuellement. Ce rapprochement automatique reste imparfait. Aucun remplissage artificiel.
-- Des articles peuvent manquer si les sources ou le quota gratuit ne permettent pas une édition complète. **Jamais de faux contenu pour compléter une édition** : toute édition ne satisfaisant pas le nombre, la profondeur et les rubriques requises est marquée *partielle*. Une relance complète ou corrige les articles existants sans cumuler plusieurs versions du même événement.
+- Des articles peuvent manquer si les sources ou le quota gratuit ne permettent pas une édition complète. **Jamais de faux contenu pour compléter une édition** : toute édition ne satisfaisant pas le nombre et les rubriques requises est marquée *partielle*. Une relance complète ou corrige les articles existants sans cumuler plusieurs versions du même événement. Une réécriture demandée avec `--rewrite-today` conserve l'édition saine précédente si la nouvelle tentative échoue, propose moins d'articles ou dégrade une édition complète.
 - Depuis la version Android **1.0.1**, le manifeste séparé `archive.json` permet de récupérer les corrections des sept jours conservés, même lorsque la dernière édition n’a pas changé. Les vérifications de date, de format et SHA-256 restent obligatoires ; un échec conserve la copie locale saine.
 - Pour les médias, des synthèses **originales** sont produites à partir de faits accessibles publiquement ; l'application ne reproduit pas le texte intégral ou les photos des médias protégés. Les articles et liens originaux restent cités.
 - Les articles publiés restent du contenu produit automatiquement : les filtres vérifient preuves citées, longueur, chiffres et provenance, **mais n'assurent pas une vérification humaine ou une exactitude parfaite**. La traduction depuis l'arabe peut contenir des erreurs ; le lecteur peut consulter les sources à la fin.

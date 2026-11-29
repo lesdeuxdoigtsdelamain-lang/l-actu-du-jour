@@ -93,15 +93,15 @@ fun valid(e: Edition): Edition {
     require(e.id == "$date-fr-FR" && e.status in listOf("complete","partielle"))
     OffsetDateTime.parse(e.generatedAt)
     require(e.articles.size in 1..8 && e.articles.map { it.id }.distinct().size == e.articles.size)
-    // New editions contain five (at most six) stories; seven/eight-story archives
-    // remain readable after installing the update.
+    // New editions aim for six/seven useful reports of variable length. Older
+    // complete five/eight-story editions remain readable in the local archive.
     if(e.status == "complete") require(e.articles.size >= 5)
     require(e.minutes == e.articles.sumOf { it.minutes })
     for(a in e.articles) {
         require(a.id.length in 12..64 && a.title.length in 18..180 && a.sources.isNotEmpty())
-        require(a.paragraphs.size in 4..13 && a.wordCount in 280..780)
+        require(a.paragraphs.size in 2..13 && a.wordCount in 80..780 && a.minutes in 1..7)
         require(a.paragraphs.joinToString(" ").trim().split(Regex("[\\s\\p{Z}]+")).size == a.wordCount)
-        require(a.paragraphs.all { it.split(Regex("[\\s\\p{Z}]+")).size in 18..160 && '<' !in it && '>' !in it })
+        require(a.paragraphs.all { it.split(Regex("[\\s\\p{Z}]+")).size in 12..160 && '<' !in it && '>' !in it })
         require(a.sources.size <= 5 && a.sources.all { safeUrl(it.url) })
         a.image?.let { require(safeUrl(it.url) && URI(it.url).host == "upload.wikimedia.org") }
     }

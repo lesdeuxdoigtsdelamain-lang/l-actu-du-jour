@@ -5,7 +5,7 @@ import json
 import pytest
 from pydantic import ValidationError
 
-from generator.app.extras import (ExtraSource, Extras, HistoricalNote, UrgentAlert,
+from generator.app.extras import (ExtraSource, Extras, HistoricalNote, UrgentAlert, compact_history,
     historical_note, load_history_event, reviewed_note, select_alerts, severe_kind, update_extras)
 from generator.app.ingest import Candidate
 from generator.app.sources import Feed
@@ -35,7 +35,7 @@ def note_packet():
 
 
 def output():
-    return {'lines': list(LINES), 'evidence': [[f'H{i + 1}'] for i in range(6)]}
+    return {'lines': list(LINES[:3]), 'evidence': [[f'H{i + 1}'] for i in range(3)]}
 
 
 def candidate(feed=FEED1, title=TITLE, stamp=None, url=None):
@@ -144,8 +144,10 @@ def test_history_event_is_the_same_day_and_month_in_a_past_year():
             HistoricalNote(edition_date='2026-11-25', event_date=invalid, lines=LINES, sources=[SOURCE])
 
 
-def test_history_requires_six_to_ten_short_plain_lines():
-    for lines in [LINES[:5], LINES + LINES, ['x' * 241, *LINES[1:]], ['<script>bad</script>', *LINES[1:]],
+def test_history_contract_keeps_legacy_lines_but_requires_bounded_plain_text():
+    assert len(HistoricalNote(edition_date='2026-11-25',event_date='1960-11-25',
+        lines=LINES[:2],sources=[SOURCE]).lines)==2
+    for lines in [LINES[:1], LINES + LINES, ['x' * 241, *LINES[1:]], ['<script>bad</script>', *LINES[1:]],
                   ['A line\nwith a control', *LINES[1:]], [''] + LINES[1:]]:
         with pytest.raises(ValidationError):
             HistoricalNote(edition_date='2026-11-25', event_date='1960-11-25', lines=lines, sources=[SOURCE])
@@ -168,7 +170,7 @@ def test_extra_contract_rejects_future_alerts_bad_sources_and_naive_times():
 
 
 def test_history_evidence_rejects_unknown_ids_and_invented_numbers():
-    assert len(historical_note(output(), note_packet(), [SOURCE]).lines) == 6
+    assert len(historical_note(output(), note_packet(), [SOURCE]).lines) == 3
     missing = output()
     missing['evidence'][1] = ['H99']
     with pytest.raises(ValueError, match='evidence'):
@@ -239,9 +241,30 @@ def test_expired_event_is_not_reissued_when_rss_rewrites_timestamp(tmp_path):
 
 def test_reviewed_november_24_entry_is_sourced_and_needs_no_model():
     note = reviewed_note(date(2026, 11, 24))
-    assert note.event_date == date(1969, 11, 24) and len(note.lines) == 6
+    assert note.event_date == date(1969, 11, 24) and 2 <= len(note.lines) <= 3
     assert any(source.publisher == 'NASA' for source in note.sources)
     assert reviewed_note(date(2026, 11, 25)) is None
+
+
+def test_new_history_cannot_expand_into_a_long_article():
+    long_output = {'lines': LINES, 'evidence': [[f'H{i+1}'] for i in range(6)]}
+    with pytest.raises(ValueError):
+        historical_note(long_output, note_packet(), [SOURCE])
+
+
+def test_cached_legacy_history_is_compacted_without_spending_another_attempt(tmp_path):
+    note = HistoricalNote(edition_date='2026-11-25',event_date='1960-11-25',
+        lines=LINES,sources=[SOURCE])
+    original = Extras(updated_at=NOW,history=[note])
+    (tmp_path/'extras.json').write_text(original.model_dump_json())
+    writer = Writer()
+    updated = update_extras(tmp_path,NOW,[],provider=writer,collector=no_feed,
+        history_loader=lambda day:pytest.fail('Cached history must not fetch another event'))
+    compact = updated.history[0]
+    assert 2 <= len(compact.lines) <= 3 and compact.lines == LINES[:len(compact.lines)]
+    assert compact.event_date == note.event_date and compact.sources == note.sources
+    assert writer.calls == 0
+    assert compact_history(compact) == compact
 
 
 def test_calendar_loader_checks_year_sources_and_context_before_generation():

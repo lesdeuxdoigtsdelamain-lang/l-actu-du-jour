@@ -51,8 +51,21 @@ class HadithTest {
             note.copy(translationFr="Texte avec \u202e contrôle invisible"),
             note.copy(authenticityFr="Statut d'authenticité inconnu"),
             note.copy(arabic="ع".repeat(1601)),note.copy(translationFr="x".repeat(1601)),
-            note.copy(explanationFr=List(101){"mot"}.joinToString(" ")),
+            note.copy(explanationFr=List(201){"mot"}.joinToString(" ")),
             note.copy(id="unexpected path!"))) rejects(feed().copy(hadiths=listOf(invalid)))
+    }
+
+    @Test fun readsExpandedExplanationAsSeparateParagraphsAndPreservesLegacyText() {
+        val first=List(55) { "explication" }.joinToString(" ")
+        val second=List(55) { "contexte" }.joinToString(" ")
+        val expanded=note.copy(explanationFr="$first\n\n$second")
+        assertEquals(listOf(first,second),hadithExplanationParagraphs(
+            parseHadith(raw(feed().copy(hadiths=listOf(expanded))),now).hadiths.single().explanationFr))
+        assertEquals(listOf(note.explanationFr),hadithExplanationParagraphs(note.explanationFr))
+        for(value in listOf("$first\n$second","$first\n\n\n$second","$first\n\n",
+            "$first\n\n$second\n\n$first\n\n$second", "$first\n\n$second\u202e")) {
+            rejects(feed().copy(hadiths=listOf(note.copy(explanationFr=value))))
+        }
     }
 
     @Test fun retainsSevenDistinctCalendarDatesAndRejectsFutureOrMalformedDates() {

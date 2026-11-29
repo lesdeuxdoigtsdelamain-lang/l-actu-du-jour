@@ -36,7 +36,7 @@ def put(site:Path,edition:Edition,now:datetime):
     atomic(site/'latest.json',(man.model_dump_json(indent=2)+'\n').encode())
     return man
 
-def validate(site:Path):
+def validate(site:Path, *, _include_versioned=True):
     # A separate optional contract preserves compatibility with installed v1
     # readers, which reject unknown fields inside the original edition JSON.
     extras = site / 'extras.json'
@@ -47,6 +47,10 @@ def validate(site:Path):
     if hadith.exists():
         from .hadith import HadithFeed
         HadithFeed.model_validate_json(hadith.read_bytes())
+    portraits = site / 'portraits.json'
+    if portraits.exists():
+        from .portraits import PortraitFeed
+        PortraitFeed.model_validate_json(portraits.read_bytes())
     for f in (site/'editions').glob('*.json'):
         e=Edition.model_validate_json(f.read_bytes())
         if f.name!=f'{e.edition_date}.json':raise ValueError('Mismatch edition filename')
@@ -68,6 +72,8 @@ def validate(site:Path):
             data=(site/m.path).read_bytes()
             if sha256(data).hexdigest()!=m.sha256:raise ValueError('Archive hash mismatch')
             if Edition.model_validate_json(data).edition_date!=m.date:raise ValueError('Archive date mismatch')
+    if _include_versioned and (site/'v2').is_dir():
+        validate(site/'v2', _include_versioned=False)
 
 def history(site,today,lookback=7):
     ids=set();titles=[]

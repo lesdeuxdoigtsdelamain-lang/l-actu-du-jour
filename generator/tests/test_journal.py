@@ -24,15 +24,21 @@ def rss(title='Le gouvernement annonce un plan de mesures',description='Le proje
     return (f'<rss><channel><item><title>{title}</title><description>{description}</description>'
             f'<link>{link}</link><pubDate>{stamp}</pubDate></item></channel></rss>').encode()
 
+
+def synthetic_paragraphs(key,count=240,paragraph_count=4):
+    vocabulary=[key+chr(97+(i//26)%26)+chr(97+i%26) for i in range(count)]
+    return [' '.join(vocabulary[i*count//paragraph_count:(i+1)*count//paragraph_count])
+            for i in range(paragraph_count)]
+
+
 def article(day=date(2026,11,17),i=1):
     # Synthetic fixture, never published as an actual news edition.
-    paragraph=' '.join(['Le texte de test reste volontairement fictif et ne décrit aucun événement réel.']*6)
-    ps=[paragraph]*6
+    ps=synthetic_paragraphs('fixture'+chr(97+i))
     count=len(' '.join(ps).split())
     src=Source(publisher='Exemple fictif',url=f'https://www.francetvinfo.fr/exemple{i}',
                language='fr',published_at=NOW)
     return Article(id=f'aaaa{i:018d}',category='Monde',title=f'Annonce fictive pour vérifier un article de démonstration {i}',
-                   paragraphs=ps,source_refs=[src],word_count=count,minutes=max(2,min(7,round(count/170))))
+                   paragraphs=ps,source_refs=[src],word_count=count,minutes=max(1,min(7,round(count/170))))
 
 def edition(day=date(2026,11,17),size=6):
     a=[article(i=i+1) for i in range(size)]
@@ -100,10 +106,9 @@ def test_article_quality_denies_half_line():
 
 def test_numbers_must_exist_in_source():
     facts=[{'id':'a','text':'Le montant annoncé est de 12 millions de dollars et le calendrier débute en novembre.'}]
-    p=' '.join(['Des données publiques sont discutées pour suivre les décisions et leurs conséquences concrètes.']*6)
-    ps=[p]*6
+    ps=synthetic_paragraphs('numerical',120,2)
     body={'titre':'Une annonce de dépenses concerne des services publics',
-          'paragraphes':ps,'preuves':[['a']]*6}
+          'paragraphes':ps,'preuves':[['a']]*2}
     assert verify(body,facts,[])
     body['paragraphes'][0] += ' Le projet coûte 999 millions.'
     assert not verify(body,facts,[])
@@ -202,28 +207,28 @@ def test_complete_pipeline_rejects_generated_duplicates(monkeypatch,tmp_path):
                 'published_at':NOW.isoformat()}
         facts=[{'id':str(i),'text':('Une institution a partagé des informations détaillées. '*12)} for i in range(7)]
         return facts,[source]
-    paragraph=' '.join(['Des données sont présentées par plusieurs acteurs et les décisions restent soumises à des vérifications indépendantes.']*6)
+    paragraphs=synthetic_paragraphs('repeatedevent',120,2)
     class Provider:
         def __init__(self):self.calls=0;self.max_calls=8;self.usage_neurons=0
         def run(self,packet):
             self.calls+=1
             return {'titre':'Une analyse détaillée des principales décisions et de leurs conséquences',
-                    'paragraphes':[paragraph]*6,
-                    'preuves':[['0','1']]*6}
+                    'paragraphes':paragraphs,
+                    'preuves':[['0'],['1']]}
     monkeypatch.setattr(runner,'collect',fake_collect)
     monkeypatch.setattr(runner,'make_facts',fake_facts)
     monkeypatch.setattr(runner,'find',lambda cat,http:None)
     p=Provider()
     edition,status,usage,why=runner.generate(tmp_path,NOW,p,feeds)
     assert edition is not None and len(edition.articles)==1 and edition.status=='partielle'
-    assert all(a.word_count>=280 and a.image is None and len(a.source_refs)>=1 for a in edition.articles)
+    assert all(a.word_count==120 and a.image is None and len(a.source_refs)>=1 for a in edition.articles)
     put(tmp_path,edition,NOW)
     validate(tmp_path)
 
 
 def test_ai_short_paragraphs_reflow_preserves_every_word_and_fact_reference():
     from generator.app.editor import reflow_paragraphs
-    fragments=[' '.join(['Les responsables ont expliqué les mesures et les conséquences attendues.']*2)]*24
+    fragments=[synthetic_paragraphs('fragment'+chr(97+i),20,1)[0]+'.' for i in range(24)]
     data={'titre':'Des responsables présentent une annonce nouvelle et détaillée',
           'paragraphes':fragments,
           'preuves':[[f'fact-{i}'] for i in range(len(fragments))]}
@@ -243,19 +248,19 @@ def test_ai_insufficient_total_words_still_rejected_after_reflow():
     assert not verify(data,[{'id':'fact-1','text':'Le sujet est très court.'}],[])
 
 
-def test_edition_length_target():
+def test_edition_completeness_uses_story_count_and_required_regions_without_padding_quota():
     from types import SimpleNamespace
     from generator.app.main import complete
-    short=[SimpleNamespace(word_count=372,minutes=2)]*5
-    assert not complete(short)
-    assert not complete([SimpleNamespace(word_count=350,minutes=2)]*8)
-    long=SimpleNamespace(word_count=500,minutes=3,title='Une annonce générale développée',paragraphs=[])
-    uk=SimpleNamespace(word_count=500,minutes=3,title='Le Royaume-Uni annonce une décision publique',paragraphs=[])
-    fr=SimpleNamespace(word_count=350,minutes=2,title='Tour de l’actu en France',paragraphs=[])
-    assert not complete([long]*7)
-    assert complete([long]*3+[uk,fr])
-    assert complete([long]*4+[uk,fr])
-    assert not complete([long]*5+[uk,fr])
+    short=SimpleNamespace(word_count=80,minutes=1,title='Une annonce générale documentée',paragraphs=[])
+    uk=SimpleNamespace(word_count=90,minutes=1,title='Le Royaume-Uni annonce une décision publique',paragraphs=[])
+    fr=SimpleNamespace(word_count=140,minutes=1,title='Tour de l’actu en France',paragraphs=[])
+    assert not complete([short]*3+[uk,fr])
+    assert complete([short]*4+[uk,fr])
+    assert complete([short]*5+[uk,fr])
+    assert not complete([short]*6+[uk,fr])
+    assert not complete([short]*6)
+    assert not complete([short]*5+[uk])
+    assert not complete([short]*5+[fr])
 
 def test_numeric_revision_reports_only_unsupported_values():
     from generator.app.editor import unsupported_numbers,allowed_numbers
@@ -264,7 +269,7 @@ def test_numeric_revision_reports_only_unsupported_values():
     assert allowed_numbers(facts,[])=={'12'}
     assert unsupported_numbers(output,facts,[])=={'777'}
 
-def test_legacy_partial_edition_reserves_required_slots_under_the_six_article_cap(monkeypatch,tmp_path):
+def test_legacy_partial_edition_reserves_required_slots_under_the_seven_article_cap(monkeypatch,tmp_path):
     from generator.app import main as runner
     from dataclasses import replace
     global_feed=replace(FEED,category='Monde')
@@ -278,10 +283,10 @@ def test_legacy_partial_edition_reserves_required_slots_under_the_six_article_ca
       'Navires ports marchandises cargaisons transport maritime conteneurs fret douanes commerciales.']
     updated=[]
     for a,phrase in zip(previous.articles,phrases):
-        paragraphs=[' '.join([phrase]*9)]*6
+        paragraphs=synthetic_paragraphs(phrase.split()[0].lower(),240,4)
         wc=len(' '.join(paragraphs).split())
         updated.append(a.model_copy(update={'title':'Dossier fictif : '+phrase,
-            'paragraphs':paragraphs,'word_count':wc,'minutes':max(2,min(7,round(wc/170)))}))
+            'paragraphs':paragraphs,'word_count':wc,'minutes':max(1,min(7,round(wc/170)))}))
     previous=previous.model_copy(update={'articles':updated,'minutes':sum(a.minutes for a in updated)})
     put(tmp_path,previous,NOW)
     titles=['Une annonce municipale concerne les transports des habitants',
@@ -300,15 +305,12 @@ def test_legacy_partial_edition_reserves_required_slots_under_the_six_article_ca
         calls=0
         usage_neurons=0
         def run(self,packet):
-            self.calls+=1
-            return {'titre':packet['event_title'],
-                    'paragraphes':['Des données sont présentées par plusieurs acteurs et les décisions restent soumises à des vérifications indépendantes. '*6]*6,
-                    'preuves':[['0','1']]*6}
+            pytest.fail('The two remaining places must stay available for France and UK')
     result,_,_,_=runner.generate(tmp_path,NOW,Provider(),[global_feed])
     assert result is not None
     assert result.status=='partielle'
-    assert [a.id for a in result.articles]==[a.id for a in previous.articles[:4]]
-    assert len(result.articles)+runner.slots_missing(result.articles)<=6
+    assert [a.id for a in result.articles]==[a.id for a in previous.articles]
+    assert len(result.articles)+runner.slots_missing(result.articles)==7
 
 
 def test_five_article_wire_contract_keeps_legacy_archives_readable():

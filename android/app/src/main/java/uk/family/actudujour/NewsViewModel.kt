@@ -13,10 +13,13 @@ class NewsViewModel(app: Application):AndroidViewModel(app) {
     val editions=repo.editions
     val extras=repo.extras
     val hadith=repo.hadith
+    val portraits=repo.portraits
     val clock=mutableStateOf(Instant.now())
     private var refreshingExtras=false
     private var refreshingHadith=false
     private var lastHadithCheck:Instant?=null
+    private var refreshingPortraits=false
+    private var lastPortraitsCheck:Instant?=null
     val readIds=repo.readIds
     val working=mutableStateOf(false)
     val message=mutableStateOf("")
@@ -41,9 +44,26 @@ class NewsViewModel(app: Application):AndroidViewModel(app) {
             finally { refreshingHadith=false;tick() }
         }
     }
-    fun refreshExtras(forceHadith:Boolean=false) {
+    fun refreshPortraits(force:Boolean=false) {
+        val now=clock.value
+        val today=now.atZone(london).toLocalDate()
+        val last=lastPortraitsCheck
+        val interval=if(portraitFor(portraits.value,today.toString(),today)==null)60L else 900L
+        if(refreshingPortraits || (!force && last!=null &&
+                last.atZone(london).toLocalDate()==today && now.isBefore(last.plusSeconds(interval))))return
+        refreshingPortraits=true
+        lastPortraitsCheck=now
+        viewModelScope.launch {
+            try { repo.refreshPortraits() }
+            catch(e:CancellationException) { throw e }
+            catch(_:Exception) { /* Preserve a validated portrait without blocking other publications. */ }
+            finally { refreshingPortraits=false;tick() }
+        }
+    }
+    fun refreshExtras(forceSupplements:Boolean=false) {
         tick()
-        refreshHadith(forceHadith)
+        refreshHadith(forceSupplements)
+        refreshPortraits(forceSupplements)
         if(refreshingExtras)return
         refreshingExtras=true
         viewModelScope.launch {
@@ -54,7 +74,7 @@ class NewsViewModel(app: Application):AndroidViewModel(app) {
         }
     }
     fun refresh() {
-        refreshExtras(forceHadith=true)
+        refreshExtras(forceSupplements=true)
         if(working.value)return
         working.value=true
         viewModelScope.launch {

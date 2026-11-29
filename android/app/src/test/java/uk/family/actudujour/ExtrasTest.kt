@@ -80,7 +80,7 @@ class ExtrasTest {
         rejects(withNote(note.copy(sources=emptyList())))
     }
 
-    @Test fun enforcesCardCountsUniqueIdsAndSixToTenHistoryLines() {
+    @Test fun enforcesCardCountsAndReadsShortHistoryAlongsideLegacyNotes() {
         rejects(extras().copy(alerts=List(4) { alert.copy(id="unique-test-123$it") }))
         rejects(extras().copy(alerts=listOf(alert,alert)))
         rejects(extras().copy(history=listOf(note,note)))
@@ -88,10 +88,12 @@ class ExtrasTest {
             val day=LocalDate.parse(note.editionDate).minusDays(index.toLong())
             note.copy(editionDate=day.toString(),eventDate=day.withYear(1900).toString())
         }))
-        rejects(withNote(note.copy(lines=List(5) { "Une phrase." })))
+        rejects(withNote(note.copy(lines=listOf("Une phrase."))))
         rejects(withNote(note.copy(lines=List(11) { "Une phrase." })))
-        val tenLines=withNote(note.copy(lines=List(10) { "Une phrase." }))
-        assertEquals(10,parseExtras(raw(tenLines),now).history.single().lines.size)
+        for(count in listOf(2,3,6,10)) {
+            val history=withNote(note.copy(lines=List(count) { "Une phrase." }))
+            assertEquals(count,parseExtras(raw(history),now).history.single().lines.size)
+        }
     }
 
     @Test fun rejectsInvalidTimestampsAndUnboundedLifetimes() {

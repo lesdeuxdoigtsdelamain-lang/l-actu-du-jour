@@ -1,4 +1,4 @@
-"""Strong quality gate: reject half-line summaries, hallucinated figures, or insufficient evidence.
+"""Source and quality gates for concise reports of evidence-dependent length.
 
 Limitations: semantic fact checking and cross-language transliteration are not perfect;
 automatic output cannot replace a human fact checker.
@@ -77,11 +77,12 @@ def count_words(s):return len(s.split())
 
 
 def strip_inline_fact_refs(result, facts):
-    """Remove only exact, proven internal IDs enclosed in citation brackets.
+    """Remove only exact, proven internal IDs in citation annotations.
 
     A model sometimes repeats evidence IDs in prose as well as in `preuves`.
     Their hash digits are not reported quantities. Do not remove unknown IDs,
     bare numbers or ordinary bracketed dates; the numeric gate remains strict.
+    Known trailing annotations are also removed without making another AI call.
     """
     paragraphs = result.get('paragraphes')
     proofs = result.get('preuves')
@@ -98,8 +99,16 @@ def strip_inline_fact_refs(result, facts):
             return text
         one = '(?:' + '|'.join(re.escape(q) for q in ids) + ')'
         group = r'(?:preuves?\s*:\s*|sources?\s*:\s*)?' + one + r'(?:\s*[,;]\s*' + one + r')*'
-        pattern = r'\[\s*' + group + r'\s*\]'
-        return re.sub(r'\s+([.,;:!?])', r'\1', ' '.join(re.sub(pattern, '', text).split()))
+        pattern = r'(?:\[\s*' + group + r'\s*\]|\(\s*' + group + r'\s*\))'
+        cleaned = re.sub(pattern, '', text)
+        # Aliases carry no factual content. Only remove known, cited aliases at
+        # the end; an unknown or prose-embedded marker still fails validation.
+        aliases = [ref for ref in ids if re.fullmatch(r'PREUVE_[A-Z]+', ref)]
+        if aliases:
+            one_alias = '(?:' + '|'.join(re.escape(ref) for ref in aliases) + ')'
+            tail = r'\s+(?:(?:preuves?|sources?)\s*:\s*)?' + one_alias + r'(?:\s*[,;]\s*' + one_alias + r')*\.?\s*$'
+            cleaned = re.sub(tail, '', cleaned)
+        return re.sub(r'\s+([.,;:!?])', r'\1', ' '.join(cleaned.split()))
 
     cleaned = dict(result)
     cleaned['paragraphes'] = [clean(p, refs) for p, refs in zip(paragraphs, proofs)]
@@ -118,10 +127,10 @@ def reflow_paragraphs(result):
         return result
     if not paragraphs or any(not isinstance(p,str) for p in paragraphs) or any(not isinstance(p,list) for p in proofs):
         return result
-    if all(22<=count_words(p)<=160 for p in paragraphs) and 4<=len(paragraphs)<=11:
+    if all(12<=count_words(p)<=160 for p in paragraphs) and 2<=len(paragraphs)<=11:
         return result
     total=count_words(' '.join(paragraphs))
-    if not 280<=total<=780:
+    if not 80<=total<=780:
         return result
     units=[]
     for paragraph,refs in zip(paragraphs,proofs):
@@ -129,8 +138,8 @@ def reflow_paragraphs(result):
             if sentence.strip():
                 if count_words(sentence)>150:return result
                 units.append((sentence.strip(),refs))
-    if len(units)<4:return result
-    target=max(48,min(110,round(total/6)))
+    if len(units)<2:return result
+    target=max(35,min(110,round(total/min(6,max(2,round(total/90))))))
     groups=[];current=[];current_refs=[];current_size=0
     for sentence,refs in units:
         length=count_words(sentence)
@@ -145,12 +154,12 @@ def reflow_paragraphs(result):
             current=[];current_refs=[];current_size=0
     if current:
         last=' '.join(current)
-        if groups and count_words(last)<22 and count_words(groups[-1][0])+count_words(last)<=160:
+        if groups and count_words(last)<12 and count_words(groups[-1][0])+count_words(last)<=160:
             prev_text,prev_refs=groups[-1]
             groups[-1]=(prev_text+' '+last,list(dict.fromkeys([*prev_refs,*current_refs])))
         else:
             groups.append((last,current_refs))
-    if not 4<=len(groups)<=11 or any(not 22<=count_words(p)<=160 for p,_ in groups):
+    if not 2<=len(groups)<=11 or any(not 12<=count_words(p)<=160 for p,_ in groups):
         return result
     corrected=dict(result)
     corrected['paragraphes']=[p for p,_ in groups]
@@ -188,6 +197,37 @@ def unsupported_numbers(result,facts,sources):
         used.add(value if value is not None else 'format ambigu: '+token)
     return used-allowed_numbers(facts,sources)
 
+
+def repetition_reason(result):
+    """Catch duplicated sentences and close restatements, without inventing edits.
+
+    This conservative lexical check complements the prompt, not a claim of full
+    semantic fact checking. Distinct reported quantities are never collapsed.
+    """
+    paragraphs = result.get('paragraphes', [])
+    if not isinstance(paragraphs, list) or any(not isinstance(p, str) for p in paragraphs):
+        return None
+    sentences = []
+    for paragraph in paragraphs:
+        for sentence in re.split(r'(?<=[.!?])\s+', paragraph.strip()):
+            tokens = re.findall(r"[\wÀ-ÿ]+", sentence.casefold())
+            if len(tokens) < 9:
+                continue
+            canonical = ' '.join(tokens)
+            content = set(tokens) - {'le','la','les','de','du','des','un','une','et','en','à','au','aux',
+                                      'qui','que','ce','ces','dans','pour','sur','par','avec','a','est','il','elle'}
+            numbers = set(NUMERIC.findall(sentence))
+            for prior, prior_content, prior_numbers in sentences:
+                if canonical == prior:
+                    return 'répétition d’une phrase déjà exposée'
+                if numbers != prior_numbers or min(len(content), len(prior_content)) < 9:
+                    continue
+                shared = content & prior_content
+                if len(shared) / len(content | prior_content) >= .86:
+                    return 'reformulation trop proche d’une information déjà exposée'
+            sentences.append((canonical, content, numbers))
+    return None
+
 def rejection_reason(result,facts,sources):
     """Structural + source-ID validation; numbers must occur in source evidence.
 
@@ -196,10 +236,10 @@ def rejection_reason(result,facts,sources):
     """
     title=result.get('titre');paragraphs=result.get('paragraphes');proofs=result.get('preuves')
     if not isinstance(title,str) or not 18<=len(title)<=180 or not isinstance(paragraphs,list):return 'titre ou paragraphes invalides'
-    if not isinstance(proofs,list) or len(proofs)!=len(paragraphs) or not 4<=len(paragraphs)<=11:return 'nombre de paragraphes ou preuves incoherent'
-    if any(not isinstance(p,str) or not 22<=count_words(p)<=160 for p in paragraphs):return 'paragraphe trop court ou trop long'
+    if not isinstance(proofs,list) or len(proofs)!=len(paragraphs) or not 2<=len(paragraphs)<=11:return 'nombre de paragraphes ou preuves incoherent'
+    if any(not isinstance(p,str) or not 12<=count_words(p)<=160 for p in paragraphs):return 'paragraphe trop court ou trop long'
     text=' '.join(paragraphs)
-    if not 280<=count_words(text)<=780:return 'article trop court ou trop long'
+    if not 80<=count_words(text)<=780:return 'article trop court ou trop long'
     if any('<' in x or '>' in x or '\x00' in x for x in [title,*paragraphs]):return 'balises interdites'
     ids={f['id'] for f in facts}
     if not all(isinstance(p,list) and p and all(isinstance(q,str) and q in ids for q in p) for p in proofs):return 'preuve absente ou reference inconnue'
@@ -218,7 +258,7 @@ def rejection_reason(result,facts,sources):
 def verify(result,facts,sources):
     return rejection_reason(result,facts,sources) is None
 
-def assemble(result,group,facts,sources,*,min_words=280,max_words=780,category=None):
+def assemble(result,group,facts,sources,*,min_words=80,max_words=780,category=None):
     result=reflow_paragraphs(result)
     if not verify(result,facts,sources):return None
     # Keep word counts compatible with older Android clients (ASCII whitespace).
@@ -228,4 +268,4 @@ def assemble(result,group,facts,sources,*,min_words=280,max_words=780,category=N
     refs=[Source(publisher=s['publisher'],url=s['url'],language=s['language'],
                  published_at=datetime.fromisoformat(s['published_at'])) for s in sources]
     return Article(id=group.id,category=category or categorize(group),title=result['titre'],paragraphs=paragraphs,
-                   source_refs=refs,word_count=wc,minutes=max(2,min(7,round(wc/170))))
+                   source_refs=refs,word_count=wc,minutes=max(1,min(7,round(wc/170))))

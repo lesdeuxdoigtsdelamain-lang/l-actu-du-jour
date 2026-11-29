@@ -5,6 +5,7 @@ import os
 import time
 import httpx
 from .cloudflare import (AiError, HISTORY_PROMPT, HISTORY_SCHEMA,
+                         article_schema, article_output_tokens,
                          SAFE_ERROR_CODES, SAFE_ERROR_TYPES,
                          http_error_category, configured as configured_cloudflare)
 
@@ -83,14 +84,11 @@ class Groq:
 
     def run(self,packet):
         prompt=Path(__file__).with_name('system_prompt.txt').read_text(encoding='utf-8')
-        count=4 if packet.get('mode_editorial')=='tour_france' else 6
-        schema={**SCHEMA,'properties':{**SCHEMA['properties'],
-            **{key:{**SCHEMA['properties'][key],'minItems':count,'maxItems':count}
-               for key in ('paragraphes','preuves')}}}
-        return self._run(packet,prompt,schema,'article_francais',2400,attempts=2)
+        schema=article_schema(SCHEMA,packet)
+        return self._run(packet,prompt,schema,'article_francais',article_output_tokens(packet),attempts=2)
 
     def run_history(self,packet):
-        return self._run(packet,HISTORY_PROMPT,HISTORY_SCHEMA,'ce_jour_la',1000,attempts=1)
+        return self._run(packet,HISTORY_PROMPT,HISTORY_SCHEMA,'ce_jour_la',450,attempts=1)
 
     def _run(self,packet,prompt,schema,schema_name,max_output_tokens,*,attempts):
         self._check_budget()

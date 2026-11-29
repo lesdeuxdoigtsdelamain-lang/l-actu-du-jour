@@ -14,7 +14,7 @@ from .fetch import Fetcher
 from .ingest import collect, cluster, rank, Candidate, EXCLUDE
 from .evidence import make_facts
 from .providers import configured, AiError
-from .editor import assemble, rejection_reason, reflow_paragraphs, allowed_numbers, unsupported_numbers, strip_inline_fact_refs
+from .editor import assemble, rejection_reason, repetition_reason, reflow_paragraphs, allowed_numbers, unsupported_numbers, strip_inline_fact_refs
 from .commons import find
 from .models import Edition
 from .publish import put, validate, history, health, atomic
@@ -23,11 +23,16 @@ from .briefing import prepare_roundup, is_roundup, topic_records
 
 ROOT = Path(__file__).resolve().parents[2]
 LONDON = ZoneInfo('Europe/London')
-# Five substantial reports leave room for the independent daily supplements.
-# A sixth can complete a shorter retained edition; never chase a time quota.
-MIN_COMPLETE_WORDS = 2100
-MAX_ARTICLES = 6
-MIN_ARTICLES = 5
+# A varied selection with length driven by the available facts, never a word quota.
+MAX_ARTICLES = 7
+MIN_ARTICLES = 6
+INSTITUTIONAL_FEEDS = {'gov-uk', 'un-fr', 'un-en', 'nasa', 'nsf', 'nps'}
+
+
+def has_press_reporting(candidate):
+    """Prefer reporting by newsrooms, while retaining attributed primary-source fallback."""
+    return any(item.feed.id not in INSTITUTIONAL_FEEDS
+               for item in [candidate, *candidate.clustered])
 
 
 def ai_usage(provider, errors=()):
@@ -47,10 +52,9 @@ def ai_usage(provider, errors=()):
 
 
 def complete(articles):
-    """Five reports normally suffice; required coverage and real depth remain."""
+    """Six distinct sourced reports suffice, without a total-word/time quota."""
     return (MIN_ARTICLES <= len(articles) <= MAX_ARTICLES
-            and sum(a.word_count for a in articles) >= MIN_COMPLETE_WORDS
-            and sum(is_roundup(a) and 300 <= a.word_count <= 400 for a in articles) == 1
+            and sum(is_roundup(a) and 140 <= a.word_count <= 400 for a in articles) == 1
             and any(article_region(a) == 'Royaume-Uni' for a in articles)
             and sum(is_morocco_article(a) for a in articles) <= 1)
 
@@ -97,7 +101,7 @@ def seed_articles(existing, previous):
     kept = [a for a in kept if not EXCLUDE.search(a.title)
             and all(s.published_at.astimezone(LONDON).date() <= existing.edition_date for s in a.source_refs)
             and (article_region(a) != 'France' or is_roundup(a))
-            and (not is_roundup(a) or 300 <= a.word_count <= 400)]
+            and (not is_roundup(a) or 140 <= a.word_count <= 400)]
     # Reserve the required slots when reducing an older seven/eight-item edition.
     while len(kept) + slots_missing(kept) > MAX_ARTICLES:
         index = next((i for i in reversed(range(len(kept)))
@@ -106,15 +110,8 @@ def seed_articles(existing, previous):
             break
         removed = kept.pop(index)
         reasons.append(f'{removed.id}: place réservée aux rubriques France et Royaume-Uni')
-    # Prefer five whenever those five already meet the editorial gate. Retain
-    # six only when removing another report would lose required coverage/depth.
-    while len(kept) > MIN_ARTICLES:
-        index = next((i for i in reversed(range(len(kept)))
-                      if complete(kept[:i] + kept[i+1:])), None)
-        if index is None:
-            break
-        removed = kept.pop(index)
-        reasons.append(f'{removed.id}: édition ramenée à cinq actualités')
+    # A valid seventh report may stay; neither existing articles nor new ones
+    # are inflated merely to reach a total reading time.
     # Show the country explicitly instead of hiding Morocco in health/business.
     kept = [a.model_copy(update={'category': article_region(a)})
             if article_region(a) in ('Maroc', 'Royaume-Uni') else a for a in kept]
@@ -157,8 +154,17 @@ def english_title(title):
 
 
 def draft(c, facts, sources, provider, seen, errors, *, mode='article', topics=()):
-    """Generate once, with at most one targeted revision; validate actual length."""
-    minimum, maximum = (300, 400) if mode == 'tour_france' else (450, 650)
+    """One evidence-sized report, at most one correction, and no padding retry."""
+    minimum, maximum = (140, 320) if mode == 'tour_france' else (80, 550)
+    evidence_words = sum(len(f['text'].split()) for f in facts)
+    if mode == 'tour_france':
+        guidance = 'Quatre brèves distinctes, en général 160 à 280 mots au total.'
+    elif evidence_words < 350:
+        guidance = 'Brève documentée, en général 90 à 180 mots, deux ou trois paragraphes.'
+    elif evidence_words < 750 or len(sources) < 2:
+        guidance = 'Synthèse concise, en général 160 à 300 mots, deux à quatre paragraphes.'
+    else:
+        guidance = 'Sujet documenté par plusieurs sources : 250 à 420 mots si chaque paragraphe apporte un fait nouveau.'
     # Long hexadecimal source IDs were sometimes copied into the prose, where
     # their digits triggered the quantity guard. Use readable, number-free
     # references only in the model packet; retain canonical IDs for validation
@@ -176,13 +182,13 @@ def draft(c, facts, sources, provider, seen, errors, *, mode='article', topics=(
     packet = {
         'event_title': c.title,
         'mode_editorial': mode, 'language': 'fr-FR',
-        'evidence_words': sum(len(f['text'].split()) for f in facts),
+        'evidence_words': evidence_words,
         'facts': presented_facts, 'sujets': presented_topics,
         'source_names': [s['publisher'] for s in sources],
         'chiffres_autorises': sorted(allowed_numbers(facts, sources)),
         'sujets_deja_traites': [getattr(a, 'title', a.get('title', '') if isinstance(a, dict) else '')
                                for a in seen][-60:],
-        'objectif_editorial': f'{minimum} à {maximum} mots réels, sans répétition ni ajout non sourcé.',
+        'objectif_editorial': guidance + ' Ces longueurs sont indicatives : arrête dès que les faits utiles sont exposés. Aucun remplissage ni conclusion répétitive.',
     }
     # Only a roundup has a prescribed (already French) title. Passing an English
     # source headline as titre_attendu caused the model to copy it verbatim.
@@ -209,6 +215,8 @@ def draft(c, facts, sources, provider, seen, errors, *, mode='article', topics=(
         repaired = reflow_paragraphs(strip_inline_fact_refs(output, facts))
         words = sum(len(p.split()) for p in repaired.get('paragraphes', []) if isinstance(p, str))
         reason = rejection_reason(repaired, facts, sources)
+        if reason is None:
+            reason = repetition_reason(repaired)
         if reason is None and any(re.search(r'\bPREUVE_[A-Z]+\b', text)
                                   for text in [repaired['titre'], *repaired['paragraphes']]):
             reason = 'les références techniques doivent figurer uniquement dans le champ preuves'
@@ -245,7 +253,7 @@ def draft(c, facts, sources, provider, seen, errors, *, mode='article', topics=(
             # A second wording cannot turn the same event into a new story.
             return None, []
         packet['revision_notice'] = (
-            f'Premier essai refusé : {reason}. Rédige une nouvelle version entre {minimum} et {maximum} mots. '
+            f'Premier essai refusé : {reason}. Corrige ce défaut et raccourcis les répétitions. '
             'Respecte le mode éditorial, les faits et leurs unités. Ne complète jamais avec un fait inventé.')
         packet['chiffres_refuses'] = sorted(unsupported_numbers(repaired, facts, sources))
         if packet['chiffres_refuses']:
@@ -253,13 +261,13 @@ def draft(c, facts, sources, provider, seen, errors, *, mode='article', topics=(
     return None, []
 
 
-def generate(site, now, provider, feeds, *, target_day=None, memory_sink=None):
+def generate(site, now, provider, feeds, *, target_day=None, memory_sink=None, rewrite=False):
     day = target_day or now.astimezone(LONDON).date()
     cutoff = min(now, datetime.combine(day, time.max, tzinfo=LONDON).astimezone(timezone.utc))
     existing = today_edition(site, day)
     memory = load_memory(site)
     previous = [*earlier_articles(site, day), *previous_topics(memory, day)]
-    articles, removals = seed_articles(existing, previous)
+    articles, removals = seed_articles(None if rewrite else existing, previous)
     errors = []
     candidates, status = collect(feeds, cutoff)
     reviewed = []
@@ -325,6 +333,8 @@ def generate(site, now, provider, feeds, *, target_day=None, memory_sink=None):
             uk = [c for c in ranked if candidate_region(c) == 'Royaume-Uni'
                   or (c.feed.category == 'Royaume-Uni' and candidate_region(c) not in ('Maroc', 'France'))]
             other = [c for c in ranked if c not in uk]
+            uk.sort(key=lambda c: not has_press_reporting(c))
+            other.sort(key=lambda c: not has_press_reporting(c))
             for c in [*uk, *other]:
                 if provider.calls >= provider.max_calls:
                     break
@@ -347,10 +357,10 @@ def generate(site, now, provider, feeds, *, target_day=None, memory_sink=None):
                 if c in uk and not uk_missing:
                     continue
                 facts, sources = make_facts(c, c.clustered, source_http)
-                facts = facts[:22]
-                while len(str(facts)) > 8500 and len(facts) > 3:
+                facts = facts[:14]
+                while sum(len(f['text']) for f in facts) > 5600 and len(facts) > 3:
                     facts.pop()
-                if sum(len(f['text'].split()) for f in facts) < 400 or len(facts) < 3:
+                if sum(len(f['text'].split()) for f in facts) < 100 or len(facts) < 2:
                     continue
                 article, _ = draft(c, facts, sources, provider, [*previous, *articles, *records], errors)
                 if article is None:
@@ -395,11 +405,15 @@ def generate(site, now, provider, feeds, *, target_day=None, memory_sink=None):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--output', type=Path, default=ROOT / 'site')
+    parser.add_argument('--output', type=Path, default=ROOT / 'site' / 'v2')
     parser.add_argument('--force', action='store_true')
+    parser.add_argument('--rewrite-today', action='store_true',
+                        help='Réécrire le jour courant depuis les sources, en conservant la publication saine en cas d’échec')
     parser.add_argument('--dry-run', action='store_true')
     parser.add_argument('--repair-dates', default='', help='Dates passées à corriger, séparées par des virgules')
     args = parser.parse_args()
+    if args.rewrite_today and args.repair_dates:
+        parser.error('La réécriture du jour ne peut pas modifier les archives.')
     now = datetime.now(timezone.utc)
     today = now.astimezone(LONDON).date()
     days = sorted({date.fromisoformat(s.strip()) for s in args.repair_dates.split(',') if s.strip()}) or [today]
@@ -414,13 +428,23 @@ def main():
         previous = today_edition(args.output, day)
         prior = [*earlier_articles(args.output, day), *previous_topics(memory, day)]
         cleaned, removals = seed_articles(previous, prior)
-        if previous and complete(cleaned) and not removals and len(cleaned) == len(previous.articles) and not args.force:
+        if previous and complete(cleaned) and not removals and len(cleaned) == len(previous.articles) and not args.force and not args.rewrite_today:
             print(f'Édition {day} déjà complète et conforme. Aucun nouvel appel IA.')
             continue
         if provider is None:
             provider = configured()
-        edition, source_status, usage, reason = generate(
-            args.output, now, provider, feeds, target_day=day if args.repair_dates else None, memory_sink=memory)
+        generation_options = {'target_day': day if args.repair_dates else None, 'memory_sink': memory}
+        if args.rewrite_today:
+            generation_options['rewrite'] = True
+        edition, source_status, usage, reason = generate(args.output, now, provider, feeds, **generation_options)
+        if args.rewrite_today and previous and (edition is None or len(edition.articles) < len(previous.articles)
+                or (previous.status == 'complete' and not complete(edition.articles))):
+            reason = 'Réécriture insuffisante : édition valide précédente conservée. ' + reason
+            if not args.dry_run:
+                health(args.output, now, 'retained', reason, source_status, usage)
+            print(reason, flush=True)
+            exit_code = 2
+            continue
         if edition is None:
             if not args.dry_run:
                 health(args.output, now, 'failed', reason, source_status, usage)

@@ -26,6 +26,20 @@ class ModelsTest {
         assertTrue(a.wordCount >= 280)
         assertEquals("2026-11-17-fr-FR", valid(edition(a)).id)
     }
+    @Test fun acceptsDocumentedBriefsAndRejectsArtificiallyShortOrMalformedEntries() {
+        val briefParagraph=List(40) { "élément" }.joinToString(" ")
+        val brief=article(listOf(briefParagraph,briefParagraph)).copy(minutes=1)
+        assertEquals(80,valid(edition(brief).copy(minutes=1)).articles.single().wordCount)
+        assertThrows(IllegalArgumentException::class.java) {
+            valid(edition(brief.copy(wordCount=79)))
+        }
+        for(minutes in listOf(0,8)) assertThrows(IllegalArgumentException::class.java) {
+            valid(edition(brief.copy(minutes=minutes)).copy(minutes=minutes))
+        }
+        val uneven=article(listOf(List(11) { "court" }.joinToString(" "),
+            List(80) { "élément" }.joinToString(" ")))
+        assertThrows(IllegalArgumentException::class.java) { valid(edition(uneven)) }
+    }
     @Test fun acceptsOnlyHttpsPublicSourceUrls() {
         assertTrue(safeUrl("https://www.gov.uk/news/test"))
         assertFalse(safeUrl("http://example.com/insecure"))

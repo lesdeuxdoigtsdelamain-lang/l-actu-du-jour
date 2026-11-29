@@ -11,9 +11,9 @@ android {
         applicationId = "uk.family.actudujour"
         minSdk = 28
         targetSdk = 36
-        versionCode = 4
-        versionName = "1.0.3"
-        buildConfigField("String", "PAGES_URL", "\"https://lesdeuxdoigtsdelamain-lang.github.io/l-actu-du-jour/\"")
+        versionCode = 5
+        versionName = "1.0.4"
+        buildConfigField("String", "PAGES_URL", "\"https://lesdeuxdoigtsdelamain-lang.github.io/l-actu-du-jour/v2/\"")
     }
     signingConfigs {
         create("permanent") {

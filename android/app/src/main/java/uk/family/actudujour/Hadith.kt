@@ -65,8 +65,10 @@ fun validHadith(feed: HadithFeed, now: Instant = Instant.now()): HadithFeed {
         require(arabicText(note.referenceAr, 2, 500))
         require(hadithText(note.authenticityFr, 10, 240) && note.authenticityFr.startsWith("Authentique"))
         require(hadithText(note.translationFr, 5, 1600))
-        require(hadithText(note.explanationFr, 10, 1000) &&
-            note.explanationFr.split(Regex("[\\s\\p{Z}]+")).size <= 100)
+        val explanation=hadithExplanationParagraphs(note.explanationFr)
+        require(note.explanationFr.length in 10..2400 && explanation.size in 1..3 &&
+            explanation.all { hadithText(it, 1, 2400) } &&
+            note.explanationFr.split(Regex("[\\s\\p{Z}]+")).size <= 200)
         require(note.sources.size in 1..3 &&
             note.sources.map { it.url }.distinct().size == note.sources.size)
         for (source in note.sources) {
@@ -82,6 +84,9 @@ fun validHadith(feed: HadithFeed, now: Instant = Instant.now()): HadithFeed {
 
 fun parseHadith(raw: ByteArray, now: Instant = Instant.now()): HadithFeed =
     validHadith(wire.decodeFromString<HadithFeed>(raw.decodeToString()), now)
+
+/** A double newline is the only permitted paragraph separator in reviewed explanations. */
+fun hadithExplanationParagraphs(value: String): List<String> = value.split("\n\n")
 
 /** Never relabel an old cached hadith as today's; archive notes keep their own day. */
 fun hadithFor(feed: HadithFeed?, date: String, today: LocalDate = ukToday()): HadithNote? {

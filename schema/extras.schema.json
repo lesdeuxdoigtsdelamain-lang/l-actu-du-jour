@@ -39,7 +39,7 @@
             "type": "string"
           },
           "maxItems": 10,
-          "minItems": 6,
+          "minItems": 2,
           "title": "Lines",
           "type": "array"
         },

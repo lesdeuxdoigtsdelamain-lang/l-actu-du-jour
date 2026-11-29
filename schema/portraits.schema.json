@@ -1,0 +1,131 @@
+{
+  "$defs": {
+    "PortraitNote": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 12,
+          "pattern": "^[a-z0-9_-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name_fr": {
+          "maxLength": 160,
+          "minLength": 2,
+          "title": "Name Fr",
+          "type": "string"
+        },
+        "name_ar": {
+          "maxLength": 160,
+          "minLength": 2,
+          "title": "Name Ar",
+          "type": "string"
+        },
+        "period_fr": {
+          "maxLength": 160,
+          "minLength": 2,
+          "title": "Period Fr",
+          "type": "string"
+        },
+        "lines": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 6,
+          "minItems": 5,
+          "title": "Lines",
+          "type": "array"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/PortraitSource"
+          },
+          "maxItems": 3,
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        },
+        "edition_date": {
+          "format": "date",
+          "title": "Edition Date",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name_fr",
+        "name_ar",
+        "period_fr",
+        "lines",
+        "sources",
+        "edition_date"
+      ],
+      "title": "PortraitNote",
+      "type": "object"
+    },
+    "PortraitSource": {
+      "additionalProperties": false,
+      "properties": {
+        "publisher": {
+          "maxLength": 90,
+          "minLength": 2,
+          "title": "Publisher",
+          "type": "string"
+        },
+        "scholar": {
+          "maxLength": 120,
+          "minLength": 2,
+          "title": "Scholar",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "language": {
+          "const": "ar",
+          "title": "Language",
+          "type": "string"
+        }
+      },
+      "required": [
+        "publisher",
+        "scholar",
+        "url",
+        "language"
+      ],
+      "title": "PortraitSource",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "updated_at": {
+      "format": "date-time",
+      "title": "Updated At",
+      "type": "string"
+    },
+    "portraits": {
+      "items": {
+        "$ref": "#/$defs/PortraitNote"
+      },
+      "maxItems": 7,
+      "minItems": 1,
+      "title": "Portraits",
+      "type": "array"
+    }
+  },
+  "required": [
+    "updated_at",
+    "portraits"
+  ],
+  "title": "PortraitFeed",
+  "type": "object"
+}

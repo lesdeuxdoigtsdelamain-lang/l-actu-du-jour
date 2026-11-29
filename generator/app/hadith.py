@@ -83,7 +83,7 @@ class ReviewedHadith(Wire):
     reference_ar: str = Field(min_length=2, max_length=500)
     authenticity_fr: str = Field(min_length=10, max_length=240)
     translation_fr: str = Field(min_length=5, max_length=1600)
-    explanation_fr: str = Field(min_length=10, max_length=1000)
+    explanation_fr: str = Field(min_length=10, max_length=2400)
     sources: list[HadithSource] = Field(min_length=1, max_length=3)
 
     @field_validator('arabic', 'narrator_ar', 'reference_ar')
@@ -91,7 +91,7 @@ class ReviewedHadith(Wire):
     def original_arabic(cls, value):
         return arabic_text(value)
 
-    @field_validator('authenticity_fr', 'translation_fr', 'explanation_fr')
+    @field_validator('authenticity_fr', 'translation_fr')
     @classmethod
     def french_text(cls, value):
         return text_only(value)
@@ -106,9 +106,18 @@ class ReviewedHadith(Wire):
 
     @field_validator('explanation_fr')
     @classmethod
-    def short_explanation(cls, value):
-        if len(value.split()) > 100:
-            raise ValueError('Hadith explanation must remain short')
+    def developed_explanation(cls, value):
+        # The versioned feed permits two short explanatory paragraphs. Keep
+        # single-paragraph legacy notes readable; all other controls stay banned.
+        paragraphs = value.split('\n\n')
+        if not 1 <= len(paragraphs) <= 3:
+            raise ValueError('Hadith explanation needs at most three paragraphs')
+        for paragraph in paragraphs:
+            if not paragraph or paragraph != paragraph.strip():
+                raise ValueError('Hadith explanation paragraphs must be nonempty')
+            text_only(paragraph)
+        if len(value.split()) > 200:
+            raise ValueError('Hadith explanation must remain concise')
         return value
 
     @model_validator(mode='after')
@@ -230,7 +239,7 @@ def update_hadith(site: Path, now: datetime | None = None, *,
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--site', type=Path, default=ROOT / 'site')
+    parser.add_argument('--site', type=Path, default=ROOT / 'site' / 'v2')
     args = parser.parse_args()
     update_hadith(args.site)
 

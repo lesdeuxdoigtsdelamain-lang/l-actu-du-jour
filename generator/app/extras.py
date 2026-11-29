@@ -89,7 +89,9 @@ class UrgentAlert(Wire):
 class HistoricalNote(Wire):
     edition_date: date
     event_date: date
-    lines: list[str] = Field(min_length=6, max_length=10)
+    # Existing archives may retain their former six/ten-line notes; new notes
+    # are restricted to two/three lines by the generation/publication path.
+    lines: list[str] = Field(min_length=2, max_length=10)
     sources: list[ExtraSource] = Field(min_length=1, max_length=5)
 
     @field_validator('edition_date', 'event_date', mode='before')
@@ -322,7 +324,8 @@ def historical_note(output, packet, sources):
     if not isinstance(output, dict) or set(output) != {'lines', 'evidence'}:
         raise ValueError('Invalid historical response')
     lines, evidence = output['lines'], output['evidence']
-    if not isinstance(lines, list) or not isinstance(evidence, list) or len(lines) != len(evidence):
+    if (not isinstance(lines, list) or not 2 <= len(lines) <= 3
+            or not isinstance(evidence, list) or len(lines) != len(evidence)):
         raise ValueError('Missing historical evidence')
     facts = {fact['id']: fact['text'] for fact in packet['facts']}
     for line, refs in zip(lines, evidence):
@@ -340,7 +343,7 @@ def historical_note(output, packet, sources):
     if len(content_tokens(lines[0]) & content_tokens(packet['event_summary'])) < 2:
         raise ValueError('Historical event omitted')
     text = ' '.join(lines)
-    if not 60 <= len(text.split()) <= 160:
+    if not 25 <= len(text.split()) <= 75:
         raise ValueError('Historical note must remain short')
     if re.search(r"\b(?:aujourd hui|hier|demain|cette annee|cette semaine)\b", norm(text)):
         raise ValueError('Use absolute historical dates')
@@ -352,13 +355,29 @@ def historical_note(output, packet, sources):
                           lines=lines, sources=sources)
 
 
+def compact_history(note):
+    """Shorten an already sourced legacy note without new facts or model calls.
+
+    The first line identifies the dated event, so retain it and the following
+    context. An optional third short line avoids an unusually terse fragment.
+    Every retained sentence is unchanged and keeps its existing source links.
+    """
+    if len(note.lines) <= 3:
+        return note
+    lines = note.lines[:2]
+    if (len(' '.join(lines).split()) < 30 and
+            len(' '.join(note.lines[:3]).split()) <= 65):
+        lines = note.lines[:3]
+    return note.model_copy(update={'lines': lines})
+
+
 def reviewed_note(day, path=None):
     """Optional editorially reviewed entries; never use another calendar date."""
     path = path or ROOT / 'config' / 'history-reviewed.json'
     if not path.exists():
         return None
     item = json.loads(path.read_text(encoding='utf-8')).get(f'{day:%m-%d}')
-    return HistoricalNote(edition_date=day, **item) if item else None
+    return compact_history(HistoricalNote(edition_date=day, **item)) if item else None
 
 
 def _read_health(path):
@@ -391,7 +410,8 @@ def update_extras(site, now, feeds, *, alerts_only=False, history_only=False,
     except (OSError, ValueError):
         previous = Extras(updated_at=now)
     alerts = [a for a in previous.alerts if a.published_at <= now < a.expires_at]
-    notes = [h for h in previous.history if 0 <= (day - h.edition_date).days <= 6]
+    notes = [compact_history(h) for h in previous.history
+             if 0 <= (day - h.edition_date).days <= 6]
     # A small public ledger remembers recently expired signals too. Updating an
     # RSS timestamp must not keep the same event red indefinitely after expiry.
     remembered = {a.id: a for a in previous.alerts}
@@ -470,7 +490,7 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--alerts-only', action='store_true', help='RSS only; no AI calls')
     mode.add_argument('--history-only', action='store_true', help='One cached historical note for today')
-    parser.add_argument('--site', type=Path, default=ROOT / 'site')
+    parser.add_argument('--site', type=Path, default=ROOT / 'site' / 'v2')
     args = parser.parse_args()
     extras = update_extras(args.site, datetime.now(timezone.utc), load(ROOT / 'config' / 'sources.json'),
                            alerts_only=args.alerts_only, history_only=args.history_only)

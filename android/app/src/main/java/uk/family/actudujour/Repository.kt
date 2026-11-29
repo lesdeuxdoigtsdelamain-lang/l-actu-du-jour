@@ -18,6 +18,7 @@ class NewsRepository(private val context: Context) {
     companion object {
         private val extrasLock = Mutex()
         private val hadithLock = Mutex()
+        private val portraitsLock = Mutex()
     }
     private val client = OkHttpClient.Builder()
         .connectTimeout(8,TimeUnit.SECONDS).readTimeout(17,TimeUnit.SECONDS)
@@ -26,8 +27,10 @@ class NewsRepository(private val context: Context) {
     private val settings = context.getSharedPreferences("reader",Context.MODE_PRIVATE)
     private val extrasFile = File(context.filesDir, "extras.json")
     private val hadithFile = File(context.filesDir, "hadith.json")
+    private val portraitsFile = File(context.filesDir, "portraits.json")
     val extras = MutableStateFlow(runCatching { parseExtras(extrasFile.readBytes()) }.getOrNull())
     val hadith = MutableStateFlow(runCatching { parseHadith(hadithFile.readBytes()) }.getOrNull())
+    val portraits = MutableStateFlow(runCatching { parsePortraits(portraitsFile.readBytes()) }.getOrNull())
     val editions = MutableStateFlow(loadLocal())
     val readIds = MutableStateFlow(settings.getStringSet("read",emptySet())?.toSet() ?: emptySet())
 
@@ -123,6 +126,31 @@ class NewsRepository(private val context: Context) {
                 require(tmp.renameTo(hadithFile)) { "Échec d'enregistrement du hadith" }
             } finally { tmp.delete() }
             hadith.value = parsed
+            old != parsed
+        }
+    }
+
+    /** Portrait errors are isolated from every other daily publication. */
+    suspend fun refreshPortraits(): Boolean = withContext(Dispatchers.IO) {
+        portraitsLock.withLock {
+            val raw = download("portraits.json", 100000)
+            val parsed = parsePortraits(raw)
+            val old = portraits.value
+            val disk = runCatching { parsePortraits(portraitsFile.readBytes()) }.getOrNull()
+            val latest = listOfNotNull(old, disk).maxByOrNull {
+                java.time.OffsetDateTime.parse(it.updatedAt).toInstant()
+            }
+            if (latest != null && java.time.OffsetDateTime.parse(parsed.updatedAt).toInstant()
+                    .isBefore(java.time.OffsetDateTime.parse(latest.updatedAt).toInstant())) {
+                portraits.value = latest
+                return@withLock false
+            }
+            val tmp = File.createTempFile("portraits-", ".tmp", context.filesDir)
+            try {
+                tmp.writeBytes(raw)
+                require(tmp.renameTo(portraitsFile)) { "Échec d'enregistrement du portrait" }
+            } finally { tmp.delete() }
+            portraits.value = parsed
             old != parsed
         }
     }

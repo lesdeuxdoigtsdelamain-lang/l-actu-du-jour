@@ -66,7 +66,9 @@ fun validExtras(extras: Extras, now: Instant = Instant.now()): Extras {
         val event = extraDate(note.eventDate)
         require(!edition.isAfter(today) && event.isBefore(edition))
         require(event.month == edition.month && event.dayOfMonth == edition.dayOfMonth)
-        require(note.lines.size in 6..10 && note.lines.all { plainText(it, 1, 240) })
+        // New notes use two/three short sentences; longer cached notes from
+        // earlier releases stay readable until their archive dates expire.
+        require(note.lines.size in 2..10 && note.lines.all { plainText(it, 1, 240) })
         validSources(note.sources)
     }
     return extras

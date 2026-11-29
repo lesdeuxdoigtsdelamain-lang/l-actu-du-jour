@@ -55,6 +55,7 @@ fun ReaderApp(model:NewsViewModel,onBrowser:(String)->Unit,onFullScreen:(Boolean
     val read by model.readIds.collectAsState()
     val extras by model.extras.collectAsState()
     val hadith by model.hadith.collectAsState()
+    val portraits by model.portraits.collectAsState()
     val alerts = activeAlerts(extras, model.clock.value)
     val today = model.clock.value.atZone(london).toLocalDate()
     var chosenDate by remember { mutableStateOf<String?>(null) }
@@ -191,6 +192,10 @@ fun ReaderApp(model:NewsViewModel,onBrowser:(String)->Unit,onFullScreen:(Boolean
                     if(dailyHadith!=null) item(key="hadith-${dailyHadith.editionDate}") {
                         HadithCard(dailyHadith,model.font.value,onBrowser)
                     }
+                    val portrait=portraitFor(portraits,supplementDay,today)
+                    if(portrait!=null) item(key="portrait-${portrait.editionDate}") {
+                        PortraitCard(portrait,model.font.value,onBrowser)
+                    }
                     if(model.message.value.isNotBlank()) item {
                         Text(model.message.value,style=MaterialTheme.typography.bodySmall,
                             color=MaterialTheme.colorScheme.onSurfaceVariant)
@@ -263,8 +268,36 @@ private fun HadithCard(note:HadithNote,font:Float,onBrowser:(String)->Unit) {
             HorizontalDivider()
             Text("Traduction du sens",fontSize=(14*font).sp,fontWeight=FontWeight.SemiBold)
             Text(note.translationFr,fontSize=(16*font).sp,lineHeight=(25*font).sp)
-            Text("Explication brève",fontSize=(14*font).sp,fontWeight=FontWeight.SemiBold)
-            Text(note.explanationFr,fontSize=(16*font).sp,lineHeight=(25*font).sp)
+            Text("Comprendre ce hadith",fontSize=(14*font).sp,fontWeight=FontWeight.SemiBold)
+            for(paragraph in hadithExplanationParagraphs(note.explanationFr)) {
+                Text(paragraph,fontSize=(16*font).sp,lineHeight=(25*font).sp)
+            }
+            for(source in note.sources) {
+                TextButton(onClick={onBrowser(source.url)},
+                    contentPadding=PaddingValues(horizontal=0.dp,vertical=4.dp)) {
+                    Text("Source arabe : ${source.scholar}\n${source.publisher}",
+                        fontSize=(13*font).sp,lineHeight=(20*font).sp)
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun PortraitCard(note:PortraitNote,font:Float,onBrowser:(String)->Unit) {
+    Surface(shape=RoundedCornerShape(12.dp),tonalElevation=1.dp) {
+        Column(Modifier.fillMaxWidth().padding(18.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
+            Text("Une figure de l’islam",style=MaterialTheme.typography.titleMedium,
+                fontWeight=FontWeight.Bold,color=MaterialTheme.colorScheme.primary)
+            Text(niceDate(note.editionDate),style=MaterialTheme.typography.labelMedium,
+                color=MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(note.nameFr,fontSize=(20*font).sp,lineHeight=(27*font).sp,fontWeight=FontWeight.SemiBold)
+            Text(note.nameAr,modifier=Modifier.fillMaxWidth(),fontSize=(20*font).sp,
+                lineHeight=(30*font).sp,textAlign=TextAlign.Right,
+                style=MaterialTheme.typography.bodyLarge.copy(textDirection=TextDirection.Rtl))
+            Text(note.periodFr,fontSize=(13*font).sp,lineHeight=(20*font).sp,
+                color=MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(note.lines.joinToString("\n"),fontSize=(16*font).sp,lineHeight=(25*font).sp)
             for(source in note.sources) {
                 TextButton(onClick={onBrowser(source.url)},
                     contentPadding=PaddingValues(horizontal=0.dp,vertical=4.dp)) {

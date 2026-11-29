@@ -41,7 +41,7 @@
           "type": "string"
         },
         "explanation_fr": {
-          "maxLength": 1000,
+          "maxLength": 2400,
           "minLength": 10,
           "title": "Explanation Fr",
           "type": "string"

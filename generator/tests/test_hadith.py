@@ -117,7 +117,10 @@ def test_only_reviewed_official_https_source_urls_are_allowed(url):
     ('arabic', '<b>نص عربي</b>'),
     ('translation_fr', 'Première ligne\nAutre ligne'),
     ('explanation_fr', 'Un texte\u202e masqué par un contrôle.'),
-    ('explanation_fr', 'mot ' * 101),
+    ('explanation_fr', 'mot ' * 201),
+    ('explanation_fr', 'Un paragraphe\nune ligne isolée'),
+    ('explanation_fr', 'Un paragraphe\n\n\nUn autre paragraphe'),
+    ('explanation_fr', '\n\n'.join(['Un paragraphe.'] * 4)),
     ('authenticity_fr', 'Faible, attribution non vérifiée'),
     ('id', 'INVALID_uppercase_id'),
 ])
@@ -135,6 +138,16 @@ def test_corpus_rejects_duplicates_even_when_vowel_marks_differ():
     data['entries'][1]['id'] = data['entries'][0]['id']
     with pytest.raises(ValidationError, match='Repeated hadith id'):
         ReviewedCorpus.model_validate(data)
+
+
+def test_expanded_explanation_keeps_two_readable_paragraphs_and_legacy_compatibility():
+    first = ' '.join(['Un texte fictif aide à vérifier les paragraphes du logiciel.'] * 5)
+    second = ' '.join(['Une autre phrase fictive vérifie la suite du commentaire technique.'] * 5)
+    explanation = first + '\n\n' + second
+    assert 85 <= len(explanation.split()) <= 130
+    note = ReviewedHadith.model_validate({**fixture_entry(), 'explanation_fr': explanation})
+    assert note.explanation_fr.split('\n\n') == [first, second]
+    assert ReviewedHadith.model_validate(fixture_entry()).explanation_fr
 
 
 def test_feed_rejects_future_old_and_duplicate_dates():
