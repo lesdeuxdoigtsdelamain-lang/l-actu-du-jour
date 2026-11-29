@@ -1,6 +1,7 @@
 name: Publier le journal quotidien
 on:
   # Marked releases can rewrite today's edition with the concise editorial policy.
+  # Reviewed content corrections can be redeployed while retaining healthy articles.
   push:
     branches: [main]
     paths: ['.github/workflows/publish-daily.yml']
@@ -57,7 +58,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          FORCE_REFRESH: ${{ inputs.force_refresh || github.event_name == 'push' }}
+          FORCE_REFRESH: ${{ inputs.force_refresh || false }}
           REWRITE_CONCISE: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[refresh concise]') }}
           REPAIR_DATES: ${{ inputs.repair_dates || (github.event_name == 'push' && contains(github.event.head_commit.message, '[repair editions]') && '2026-11-19,2026-11-20') || '' }}
         run: |

@@ -28,6 +28,7 @@ Rends un objet JSON contenant lines et evidence. lines contient 2 ou 3 phrases
 courtes, une phrase par ligne, sans titre ni article long, environ 30 à 65 mots au total.
 Dis ce qui s'est passé à cette date, où et avec qui. Ajoute une seule conséquence
 si elle est documentée. N'invente aucun chiffre, date ou détail et n'ajoute pas de conclusion.
+Le résumé doit être autonome : toute énumération annoncée doit être complète.
 Chaque ligne a une entrée evidence à la même position, contenant les identifiants
 exacts des faits qui la justifient. N'utilise que les identifiants présents dans facts.
 L'événement doit correspondre exactement à event_date, au jour et au mois d'edition_date.

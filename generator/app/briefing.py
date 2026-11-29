@@ -8,6 +8,7 @@ from dataclasses import replace
 from datetime import date
 import json
 import re
+from urllib.parse import unquote, urlsplit
 
 from .diversity import candidate_region, duplicates, normalize
 from .evidence import make_facts
@@ -22,12 +23,16 @@ _ABROAD = re.compile(
     r'syrie|syrien(?:ne)?s?|soudan|soudanais|senegal|senegalais|'
     r'chine|chinois(?:e)?s?|pekin|washington|etats\s+unis|americain(?:e)?s?|'
     r'royaume\s+uni|londres|britannique(?:s)?|allemagne|berlin|'
-    r'italie|rome|espagne|madrid|argentine|bresil|haiti|inde|pakistan|'
+    r'italie|rome|espagne|madrid|argentine|bresil|haiti(?:en(?:ne)?s?)?|'
+    r'salvador(?:ien(?:ne)?s?)?|chili|chilien(?:ne)?s?|inde|pakistan|'
     r'afghanistan|turquie|indonesie|algerie|tunisie|maroc|morocco)\b')
 _DOMESTIC = re.compile(
     r'\b(?:france|paris|lyon|marseille|'
     r'francais(?:e|es)?|francilien(?:ne)?s?|matignon|'
     r'sncf|ratp)\b')
+_WORLD_SECTION = re.compile(
+    r'/(?:monde|international|world|afrique|africa|ameriques|americas|'
+    r'asie|asia|moyen-orient|middle-east)(?:/|$)')
 _ENTERTAINMENT = re.compile(
     r'\b(?:gta(?:\s*(?:vi|6))?|grand\s+theft\s+auto|jeux?\s+video|'
     r'video\s+games?|gamers?|gaming|playstation|xbox|nintendo|'
@@ -58,14 +63,21 @@ def domestic_france(candidate):
     # There are separate article feeds for the underlying domestic news.
     if re.search(r'/(?:podcasts?|emissions?)/', candidate.url):
         return False
-    region = candidate_region(candidate)
-    if region in ('Maroc', 'Royaume-Uni'):
-        return False
     title = normalize(candidate.title)
-    # Diplomacy happening abroad does not use up one of the domestic briefs.
-    if _ABROAD.search(title) and not _DOMESTIC.search(title):
+    domestic_title = bool(_DOMESTIC.search(title))
+    # General French news feeds also publish foreign stories. Their world
+    # section outweighs the feed label, including places absent from our lexical
+    # hints. A French subject remains eligible abroad (e.g. climbers in Chile).
+    path = unquote(urlsplit(candidate.url).path).casefold()
+    if _WORLD_SECTION.search(path) and not domestic_title:
         return False
-    if _INTERNATIONAL_EVENT.search(title) and not _DOMESTIC.search(title):
+    region = candidate_region(candidate)
+    if region in ('Maroc', 'Royaume-Uni') and not domestic_title:
+        return False
+    # Diplomacy happening abroad does not use up one of the domestic briefs.
+    if _ABROAD.search(title) and not domestic_title:
+        return False
+    if _INTERNATIONAL_EVENT.search(title) and not domestic_title:
         return False
     return region == 'France' or candidate.feed.category == 'France'
 

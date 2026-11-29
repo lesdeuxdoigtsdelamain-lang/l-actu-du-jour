@@ -2,6 +2,8 @@ from datetime import date, datetime, timezone
 import json
 from types import SimpleNamespace
 
+import pytest
+
 from generator.app.briefing import (
     domestic_france, is_roundup, prepare_roundup, topic_records, same_roundup_subject,
 )
@@ -104,6 +106,53 @@ def test_france_feed_does_not_allow_foreign_or_morocco_news_in_digest():
                       'https://news.example.net/world', NOW, world_feed)
     assert not domestic_france(world)
     assert all(domestic_france(c) for c in selected)
+
+
+@pytest.mark.parametrize('path',['/monde/ameriques/actualite.html','/actualites/actualite.html'])
+def test_salvador_haiti_headline_is_foreign_even_in_a_feed_labeled_france(path):
+    foreign=Candidate('salvador-haiti',
+        'Le président salvadorien Nayib Bukele met de nouveau en garde les gangs haïtiens et leur demande de déposer les armes',
+        'Le chef de l’État lance un nouvel avertissement aux groupes armés.',
+        'https://www.franceinfo.fr'+path,NOW,FEED)
+    assert not domestic_france(foreign)
+
+
+@pytest.mark.parametrize('url',[
+    'https://www.franceinfo.fr/monde/ameriques/actualite.html',
+    'https://www.lemonde.fr/international/article/actualite.html',
+    'https://news.example.net/fr/world/actualite.html',
+    'https://news.example.net/%6donde/ameriques/actualite.html',
+])
+def test_international_section_excludes_foreign_story_without_a_known_country_name(url):
+    foreign=Candidate('neutral-world-headline',
+        'Le président lance un nouvel avertissement aux groupes armés',
+        'Des responsables interrogés à Paris commentent cette crise.',url,NOW,FEED)
+    # A passing French location in the lead cannot turn a world headline into
+    # a domestic brief, nor can the publisher's nationality or its feed label.
+    assert not domestic_france(foreign)
+
+
+@pytest.mark.parametrize('path',['/monde/ameriques/expedition.html','/escalade/expedition.html'])
+def test_french_subject_abroad_remains_eligible_despite_foreign_location_or_section(path):
+    french=Candidate('french-climbers-chile',
+        'Des alpinistes français ouvrent une nouvelle voie au Chili',
+        'Cette équipe détaille les étapes de son expédition et les difficultés rencontrées.',
+        'https://www.franceinfo.fr'+path,NOW,FEED)
+    assert domestic_france(french)
+
+
+def test_foreign_story_is_skipped_before_extraction_and_never_enters_france_roundup():
+    foreign=Candidate('salvador-haiti',
+        'Le président salvadorien Nayib Bukele met de nouveau en garde les gangs haïtiens et leur demande de déposer les armes',
+        TEXTS[0],'https://www.franceinfo.fr/monde/ameriques/actualite.html',NOW,FEED)
+    extracted=[]
+    def tracked_facts(c,others,http):
+        extracted.append(c.id)
+        return fake_facts(c,others,http)
+    prepared=prepare_roundup([foreign,*candidates()],None,DAY,make_facts_fn=tracked_facts)
+    assert prepared is not None and len(prepared[3])==4
+    assert foreign.id not in extracted
+    assert foreign.id not in {topic['id'] for topic in prepared[3]}
 
 
 def test_previous_sources_and_rephrased_duplicate_topics_are_skipped():
