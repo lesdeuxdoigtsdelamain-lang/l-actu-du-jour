@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T23:08:41.829356Z",
+  "updated_at": "2026-11-29T00:02:24.817398Z",
   "hadiths": [
+    {
+      "id": "hadith-not-deprived-of-kindness",
+      "arabic": "مَنْ يُحْرَمِ الرِّفْقَ يُحْرمِ الخيْرَ كُلَّهُ",
+      "narrator_ar": "جرير بن عبدالله",
+      "reference_ar": "رواه مسلم.",
+      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
+      "translation_fr": "Celui qui est privé de douceur est privé de tout bien.",
+      "explanation_fr": "Ibn Bâz souligne le rôle de la douceur dans les conseils, la réconciliation et la vie familiale. En cultivant la sagesse, l'humilité et la patience, on favorise les voies du bien dans ses relations.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/2540/217-من-حديث-ان-الله-رفيق-يحب-الرفق-ويعطي-على-الرفق-ما-لا-يعطي-على-العنف",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-11-29"
+    },
     {
       "id": "hadith-respect-others-seat",
       "arabic": "لَا يُقِيمُ الرَّجُلُ الرَّجُلَ مِنْ مَجْلِسِهِ ثم يَجْلِسُ فِيهِ، ولَكِنْ تَفَسَّحُوا وتَوَسَّعُوا.",
@@ -109,24 +127,6 @@
         }
       ],
       "edition_date": "2026-11-23"
-    },
-    {
-      "id": "hadith-follow-commands",
-      "arabic": "ما نهيتُكم عنه فاجتنبوه، وما أمرتُكم به فأتوا منه ما استطعتُم، فإنما أهلك الذين من قبلكم كثرةُ مسائلهم واختلافُهم على أنبيائهم.",
-      "narrator_ar": "أبو هريرة عبدالرحمن بن صخر",
-      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
-      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
-      "translation_fr": "Évitez ce que je vous ai interdit, et accomplissez de ce que je vous ai ordonné ce dont vous êtes capables. Ceux qui vous ont précédés ont été perdus par la multiplication de leurs questions et leurs divergences envers leurs prophètes.",
-      "explanation_fr": "Ibn Bâz explique que les devoirs s'accomplissent selon la capacité réelle. Le hadith invite aussi à poser des questions utiles pour comprendre sa religion, en évitant les disputes et les questions obstinées sans besoin.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/1846/09-من-حديث-ما-نهيتكم-عنه-فاجتنبوه",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-11-22"
     }
   ]
 }
