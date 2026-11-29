@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-11-29T11:52:16.069876+00:00",
+  "checked_at": "2026-11-29T12:45:09.192962+00:00",
   "feeds": {
-    "hespress-fr": {
-      "ok": 10
-    },
-    "france24": {
-      "ok": 24
-    },
-    "france24-france": {
-      "ok": 5
-    },
     "rfi": {
       "ok": 23
     },
     "rfi-france": {
       "ok": 7
+    },
+    "hespress-fr": {
+      "ok": 10
+    },
+    "france24": {
+      "error": "HTTP 403"
+    },
+    "france24-france": {
+      "error": "HTTP 403"
     },
     "franceinfo": {
       "ok": 25
