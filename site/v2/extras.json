@@ -1,32 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T19:13:42.010603Z",
+  "updated_at": "2026-11-29T19:18:13.349190Z",
   "alerts": [],
   "history": [
     {
       "edition_date": "2026-11-29",
       "event_date": "1947-11-29",
       "lines": [
-        "Le 29 novembre 1947, l'Assemblée générale des Nations unies a voté la résolution 181.",
-        "Cette résolution prévoyait la partition de la Palestine mandataire en trois entités.",
-        "Un État juif devait être créé, ainsi qu’un État arabe."
+        "Le 29 novembre 1947, l’Assemblée générale de l’ONU adopte la résolution 181, qui recommande le partage de la Palestine sous mandat britannique.",
+        "Le plan prévoit un État arabe et un État juif, avec un régime international spécial pour Jérusalem.",
+        "Il prévoit également une union économique entre les deux États."
       ],
       "sources": [
         {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/29_novembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Arabe"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/J%C3%A9rusalem"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Corpus_separatum_(J%C3%A9rusalem)"
+          "publisher": "ONU — Assemblée générale",
+          "url": "https://unispal.un.org/pdfs/7F0AF2BD897689B785256C330061D253.pdf"
         }
       ]
     },

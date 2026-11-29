@@ -2,7 +2,7 @@
   "schema_version": 1,
   "edition_id": "2026-11-29-fr-FR",
   "edition_date": "2026-11-29",
-  "generated_at": "2026-11-29T19:05:27.379316Z",
+  "generated_at": "2026-11-29T19:18:13.349190Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
   "status": "complete",
@@ -14,7 +14,6 @@
       "title": "Tour de l’actu en France — 29 novembre 2026",
       "paragraphs": [
         "Le corps de l’ancien ministre du Travail Robert Boulin, décédé en 1979, a été exhumé le 26 novembre à Nanterre et autopsié le 27 novembre, selon le pôle « cold cases » du parquet de Nanterre. Les expertises toxicologiques et anatomopathologiques sont en cours, a indiqué le PCSNE dans un communiqué du 29 novembre.",
-        "Le président du Salvador, Nayib Bukele, a de nouveau menacé les gangs haïtiens, les invitant à déposer les armes sous peine de « conséquences désagréables ». Il a rappelé que le Salvador a déployé 2 000 soldats en Haïti pour retrouver quatre militaires capturés le 18 octobre, dans le cadre d’une force multinationale mandatée par l’ONU.",
         "Lors d’un rassemblement du parti de Marine Le Pen à Vanves, en banlieue parisienne, la police a interpellé 12 personnes après que des manifestants masqués ont lancé des projectiles sur les forces de l’ordre, blessant un policier à la mâchoire et deux membres de la sécurité du parti de blessures légères.",
         "Quatorze sportifs français ont été arrêtés à Calama, au Chili, après avoir pénétré illégalement sur la colline Unita, site archéologique protégé où se trouve le géoglyphe du Géant de Tarapacá, un dessin anthropomorphe de 86 m de haut. La police locale a confirmé que les coureurs avaient publié des images du sommet, provoquant l’indignation des autorités."
       ],
@@ -25,12 +24,6 @@
           "url": "https://www.rfi.fr/fr/france/20261129-france-le-corps-de-l-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9",
           "language": "fr",
           "published_at": "2026-11-29T13:08:00Z"
-        },
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/monde/ameriques/le-president-salvadorien-nayib-bukele-met-de-nouveau-en-garde-les-gangs-haitiens-et-leur-demande-de-deposer-les-armes_8306046.html",
-          "language": "fr",
-          "published_at": "2026-11-29T17:38:42Z"
         },
         {
           "publisher": "Hespress",
@@ -45,13 +38,13 @@
           "published_at": "2026-11-29T16:35:13Z"
         }
       ],
-      "word_count": 217,
+      "word_count": 161,
       "minutes": 1
     },
     {
       "id": "526be673665230334f9654",
       "category": "Royaume-Uni",
-      "title": "Le watchdog écossais examine les certificats de décès d’un hôpital d’Aberdeen après des erreurs de cause de décès",
+      "title": "Écosse : des certificats de décès réexaminés dans un hôpital d’Aberdeen",
       "paragraphs": [
         "Le service de surveillance de la santé en Écosse a lancé une révision de plusieurs certificats de décès émis par l’hôpital Aberdeen Royal Infirmary, après avoir constaté qu’une cause de décès avait été enregistrée de façon incorrecte pour un patient décédé lors d’une chirurgie hépatobiliaire.",
         "Une semaine plus tard, le chirurgien consultant Dr Mohammed Habib a divulgué un rapport indiquant 19 décès évitables parmi 45 patients opérés pour des affections du foie et du pancréas, tandis que la police a achevé une première revue des décès et collabore avec le Bureau du Procureur Fiscal écossais pour les étapes suivantes.",
@@ -153,7 +146,7 @@
     {
       "id": "e7f957c7b9f6c8a6dcf7e6",
       "category": "Monde musulman",
-      "title": "Le rial iranien dépasse les 3 millions de rials par dollar aux États‑Unis",
+      "title": "En Iran, il faut désormais plus de 3 millions de rials pour un dollar américain",
       "paragraphs": [
         "Le taux de change du rial a franchi le seuil de 3 millions de rials pour un dollar, bien au‑delà du niveau d’environ 1,15 million il y a un an et des moins de 40 000 il y a neuf ans, selon les données du marché ouvert de Téhéran.",
         "Le gouverneur de la Banque centrale, Abdolnaser Hemmati, a déclaré que les autorités tentaient de préserver la stabilité du marché, tandis que l’analyste économique Ashkan Bahrami a rappelé que l’impression massive de monnaie pour combler les déficits budgétaires alimente l’inflation et la perte de valeur du rial.",
