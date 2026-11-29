@@ -1,8 +1,38 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T17:23:53.220052Z",
+  "updated_at": "2026-11-29T17:59:46.052241Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-11-29",
+      "event_date": "1947-11-29",
+      "lines": [
+        "Le 29 novembre 1947, l'Assemblée générale des Nations unies a voté la résolution 181.",
+        "Cette résolution prévoyait la partition de la Palestine mandataire en trois entités.",
+        "Un État juif devait être créé, ainsi qu’un État arabe.",
+        "Jérusalem et sa proche banlieue devaient être placées sous contrôle international.",
+        "Cette proposition d’internationalisation était désignée par le terme latin « corpus separatum ».",
+        "Le plan de partage a été adopté à une majorité des deux tiers des votes."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/29_novembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Arabe"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/J%C3%A9rusalem"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Corpus_separatum_(J%C3%A9rusalem)"
+        }
+      ]
+    },
     {
       "edition_date": "2026-11-28",
       "event_date": "2023-11-28",

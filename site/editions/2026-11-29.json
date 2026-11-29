@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-11-29-fr-FR",
+  "edition_date": "2026-11-29",
+  "generated_at": "2026-11-29T17:44:47.408720Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "partielle",
+  "minutes": 8,
+  "articles": [
+    {
+      "id": "france-tour-2026-11-29",
+      "category": "France",
+      "title": "Tour de l’actu en France — 29 novembre 2026",
+      "paragraphs": [
+        "Lors d’un déplacement à la foire des Hérolles à Vienne, Marine Le Pen a réagi aux accusations qui pèsent sur le président du Rassemblement national, Jordan Bardella, soupçonné d’avoir rédigé des écrits antisémites. Elle a déclaré que « des enquêtes, j’en ai vu un certain nombre tomber dans les poubelles » et a insisté sur le fait que les polémiques ne doivent pas détourner le débat de fond. Le parti a également été visé par des révélations concernant d’éventuelles fuites d’informations au profit du RN, que Le Pen a qualifiées d’enquêtes en cours.",
+        "Dans la soirée du samedi 28 novembre, une péniche de 38 mètres a percuté le pont de Bir‑Hakeim, à deux pas de la tour Eiffel, provoquant une brèche dans sa coque. Les pompiers‑plongeurs sont intervenus rapidement pour colmater la fuite et empêcher la barge, chargée de métal, de couler. Un barrage antipollution a été déployé afin de contenir d’éventuelles émissions de carburant. La péniche, très endommagée, a ensuite été tractée jusqu’au port du Gros‑Caillou où elle est restée à l’arrêt le dimanche matin, suscitant l’étonnement des riverains.",
+        "Le parquet de Nanterre a annoncé l’exhumation du corps de l’ancien ministre du Travail Robert Boulin, décédé en 1979 dans des circonstances jamais élucidées. L’opération, réalisée le 26 novembre, a été suivie d’une autopsie le 27 novembre, avec la participation de trois magistrats instructeurs, du parquet, de la brigade criminelle, de la partie civile et des avocats de la famille. Les expertises toxicologiques et anatomopathologiques sont désormais en cours, marquant une étape importante dans l’enquête qui vise à éclaircir les raisons de ce décès controversé.",
+        "Quatorze sportifs français ont été arrêtés au Chili après avoir pénétré illégalement sur le site archéologique du Géant de Tarapacá, un géoglyphe de 86 mètres de haut situé sur la colline Unita dans le désert d’Atacama. La police locale a indiqué que le groupe, engagé dans une course dans le désert, avait publié des images depuis le sommet, provoquant l’indignation des autorités et des habitants. Les autorités chiliennes ont rappelé que l’accès à ce site protégé est strictement interdit, soulignant la gravité de l’infraction commise par les athlètes."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html",
+          "language": "fr",
+          "published_at": "2026-11-29T13:45:49Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/je-n-ai-jamais-vu-ca-une-peniche-heurte-un-pont-sur-la-seine-a-paris_8305749.html",
+          "language": "fr",
+          "published_at": "2026-11-29T12:31:31Z"
+        },
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261129-france-le-corps-de-l-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9",
+          "language": "fr",
+          "published_at": "2026-11-29T13:08:00Z"
+        },
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261129-chili-14-sportifs-fran%C3%A7ais-arr%C3%AAt%C3%A9s-pour-la-profanation-d-un-site-arch%C3%A9ologique",
+          "language": "fr",
+          "published_at": "2026-11-29T16:35:13Z"
+        }
+      ],
+      "word_count": 353,
+      "minutes": 2
+    },
+    {
+      "id": "363585e1483e5c04f7910f",
+      "category": "Royaume-Uni",
+      "title": "Réforme du programme scolaire britannique : un enseignement modernisé pour préparer les jeunes à l’avenir numérique",
+      "paragraphs": [
+        "Le gouvernement britannique vient d’annoncer une refonte majeure du programme national, présentée comme la première depuis une génération. Cette modernisation vise à doter les élèves des connaissances, compétences et savoir‑faire nécessaires pour évoluer dans un monde technologique en constante évolution, en intégrant la littératie numérique, médiatique et financière dès le primaire. Le nouveau cadre met également l’accent sur la communication orale et la lecture, afin que chaque enfant puisse développer des bases solides pour réussir dans les étapes suivantes de son parcours scolaire.",
+        "Parmi les mesures phares figure l’instauration d’une évaluation statutaire de l’oratoire en fin de primaire, destinée à garantir que chaque élève maîtrise l’expression orale, l’écoute et la communication confiante. Cette évaluation s’inscrit dans la volonté de renforcer les fondations en lecture, écriture et oratoire, considérées comme essentielles pour une transition réussie vers le secondaire et pour soutenir les élèves les plus brillants. Le ministère de l’Éducation souligne que ces changements visent à laisser aucun enfant de côté.",
+        "Le programme révisé introduit également la littératie numérique et médiatique à tous les niveaux, du premier au quatrième cycle. Les élèves apprendront à identifier les informations trompeuses, à comprendre les biais et à reconnaître l’influence des algorithmes et du contenu généré par l’IA. Cette approche progressive, du repérage de contenus mensongers au secondaire, vise à former des citoyens capables de naviguer de façon critique dans l’environnement informationnel contemporain.",
+        "Le nouveau GCSE de Computing sera élargi pour inclure des bases rigoureuses en programmation ainsi que des compétences pratiques en données, intelligence artificielle et création de produits numériques. Cette réforme place l’informatique au cœur du curriculum, tout en offrant davantage de voies techniques, professionnelles et créatives. Les élèves pourront ainsi appliquer leurs connaissances aux technologies qui façonnent le marché du travail, tout en développant un sens plus clair de leur orientation future.",
+        "Le redécoupage du Key Stage 3 en une phase distincte de trois ans permettra aux élèves de profiter d’un enseignement plus riche et plus approfondi avant de choisir leurs options de GCSE. Le programme renforcera les arts, le sport, les langues, les matières techniques et numériques, tout en mettant l’accent sur la lecture fluide et le plaisir de lire quotidiennement. Cette organisation vise à élargir les horizons des jeunes et à cultiver une passion durable pour l’apprentissage.",
+        "Pour soutenir la mise en œuvre de ces réformes, un nouveau cadre d’oratoire primaire sera publié, proposant des méthodes concrètes pour développer les compétences de parole, d’écoute et de communication dans toutes les matières. Des experts tels que Amy Gaunt, directrice de Voice21, et Geoff Barton, ancien secrétaire général de l’ASCL, ont contribué à ce document, soulignant que l’oratoire constitue aujourd’hui le « quatrième R » aux côtés de la lecture, de l’écriture et du calcul. Ils insistent sur le rôle de l’oratoire dans la justice sociale, en permettant à chaque enfant, quel que soit son milieu, de devenir un citoyen engagé et informé."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap",
+          "language": "en",
+          "published_at": "2026-11-29T08:52:41Z"
+        }
+      ],
+      "word_count": 481,
+      "minutes": 3
+    },
+    {
+      "id": "402ef26564bae8a95d5a86",
+      "category": "Maroc",
+      "title": "Santé au travail : la BPCO mise en avant lors de la 13ᵉ journée de la CMIM",
+      "paragraphs": [
+        "La 13ᵉ édition de la Journée Santé au Travail de la Caisse Mutualiste Interprofessionnelle Marocaine s’est tenue le 25 novembre à l’hôtel Sofitel Casablanca Tour Blanche. Placée sous le thème « Repenser le travail. Protéger l’humain. La santé mentale au cœur des nouvelles organisations », la rencontre a rassemblé des acteurs du monde professionnel autour de la santé mentale. Le laboratoire dirigé par Amine Sekhri a profité de cet événement pour introduire un volet dédié aux maladies respiratoires, soulignant ainsi l’interconnexion entre bien‑être psychologique et santé physique.",
+        "Le programme s’est articulé autour de trois axes: les risques psychosociaux et leurs signaux d’alerte, la santé mentale au travail, de la prévention à la prise en charge, et la contribution de l’activité physique à l’équilibre psychologique. AstraZeneca a apporté son soutien à l’événement, affirmant vouloir faire progresser la sensibilisation aux répercussions des maladies chroniques sur le quotidien des patients. Le président de la CMIM, Abdelaziz Alaoui, a rappelé que la santé des adhérents ne peut se concevoir sans tenir compte de leur bien‑être psychologique et de leur environnement professionnel.",
+        "Dans le cadre de ce partenariat, AstraZeneca a choisi de mettre en avant la bronchopneumopathie chronique obstructive (BPCO), une pathologie dont les conséquences dépassent les seules manifestations respiratoires. Au‑delà de la dyspnée, la BPCO peut affecter les activités quotidiennes, l’autonomie, les relations sociales et le bien‑être psychologique des patients. Cette approche vise à encourager une prise en charge globale, qui ne se limite pas aux symptômes respiratoires mais intègre également les dimensions sociales et mentales de la maladie.",
+        "Amine Sekhri, directeur général d’AstraZeneca Maroc, a souligné que la BPCO est encore souvent diagnostiquée à un stade avancé, malgré son impact majeur sur la qualité de vie et l’équilibre psychologique des patients. Il a plaidé pour la prévention, le dépistage précoce et une prise en charge globale, estimant que la sensibilisation, l’identification précoce et l’accès à des soins adaptés constituent les leviers essentiels d’une amélioration du parcours de soins. Le laboratoire se propose d’œuvrer aux côtés des institutions, des entreprises et des professionnels de santé pour atteindre cet objectif.",
+        "Le président de la CMIM a rappelé que la prévention est « l’affaire de tous », insistant sur la nécessité d’une mobilisation collective pour protéger la santé des travailleurs. Cette déclaration s’inscrit dans la ligne directrice de l’événement, qui vise à instaurer un dialogue entre les partenaires sociaux, les employeurs et les acteurs de la santé afin de développer des stratégies de prévention intégrées. AstraZeneca a ainsi présenté son rôle comme catalyseur d’un dialogue élargi, visant à renforcer la protection sociale en prenant en compte la globalité de la personne.",
+        "En conclusion, la journée a permis de lier les enjeux de santé mentale et de maladies chroniques comme la BPCO, rappelant que la santé au travail doit être appréhendée de façon holistique. Les interventions d’AstraZeneca et les engagements de la CMIM illustrent une volonté commune de placer le bien‑être des salariés au centre des nouvelles organisations, en misant sur la prévention, le dépistage précoce et une prise en charge globale. Cette dynamique devrait contribuer à une meilleure reconnaissance des impacts psychologiques des pathologies respiratoires dans le monde professionnel."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "TelQuel",
+          "url": "https://telquel.ma/2026/11/28/sante-au-travail-la-bpco-sinvite-a-la-journee-de-la-cmim_2020416",
+          "language": "fr",
+          "published_at": "2026-11-28T13:51:26Z"
+        }
+      ],
+      "word_count": 523,
+      "minutes": 3
+    }
+  ]
+}
