@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-11-30-fr-FR",
+  "edition_date": "2026-11-30",
+  "generated_at": "2026-11-30T18:02:40.767224Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "partielle",
+  "minutes": 6,
+  "articles": [
+    {
+      "id": "ddb32e9c44b7ebc587e882",
+      "category": "Royaume-Uni",
+      "title": "Andy Burnham alerte sur un point de bascule de l'IA et appelle à de nouvelles garde‑fous mondiaux",
+      "paragraphs": [
+        "Le ministre britannique de l'Intelligence artificielle, Andy Burnham, a déclaré que l'IA approche d'un « point de bascule » où elle pourrait causer des dommages importants, et a annoncé qu'il pousserait les dirigeants mondiaux à convenir de nouvelles mesures de sécurité dès l'année prochaine. Il a évoqué la probabilité qu'une cyber‑attaque contre le Department for Work and Pensions (DWP) ait été réalisée à l'aide d'outils d'IA, selon les propos tenus devant le comité de liaison de la Chambre des communes.",
+        "Burnham a précisé les axes de la « nouvelle conversation » qu'il souhaite ouvrir: le contrôle humain de l'IA, la transparence des entreprises technologiques, l'accès des experts à des moyens de surveillance des risques, et la maximisation des bénéfices. Il a rappelé que le nombre d'attaques cyber‑assistées par l'IA signalées au National Cyber Security Centre en novembre était supérieur à celui des six mois précédents combinés.",
+        "Dans le cadre de la présidence britannique du G20 l'an prochain, Burnham veut initier dès maintenant des travaux visant à obtenir un accord qui pourrait être ratifié lors du sommet des dirigeants à Manchester, en s'appuyant sur les recommandations d'un groupe d'experts de l'AI Security Institute."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC UK",
+          "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o",
+          "language": "en",
+          "published_at": "2026-11-30T17:47:08Z"
+        }
+      ],
+      "word_count": 192,
+      "minutes": 1
+    },
+    {
+      "id": "7a9b863e0d76607ed065b5",
+      "category": "Monde",
+      "title": "Ulf Kristersson reconduit Premier ministre à la tête d’un gouvernement minoritaire dépendant de l’extrême droite",
+      "paragraphs": [
+        "Après deux mois et demi d’impasse, le conservateur Ulf Kristersson a été réélu Premier ministre le 30 novembre 2026, à la tête d’un gouvernement minoritaire, grâce au changement d’alliance du Parti du Centre qui a apporté les voix nécessaires.",
+        "Le Parti du Centre, ayant basculé du camp de gauche à la droite la veille, a suscité de fortes émotions au sein de ses membres, selon sa dirigeante Elisabeth Thand Ringqvist, qui a décrit le processus comme « très dur ».",
+        "La cheffe des sociaux‑démocrates, Magdalena Andersson, a dénoncé une trahison, affirmant que le gouvernement formé ne correspond pas à la volonté des électeurs et sera historiquement faible et instable.",
+        "En l’absence de majorité parlementaire, le nouveau gouvernement sera très dépendant de l’extrême droite, rendant les prochains débats au Parlement suédois tendus et les compromis difficiles."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Monde",
+        "credit": "NASA Earth Observatory",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261130-su%C3%A8de-ulf-kristersson-reconduit-%C3%A0-la-t%C3%AAte-d-un-gouvernement-d%C3%A9pendant-de-l-extr%C3%AAme-droite",
+          "language": "fr",
+          "published_at": "2026-11-30T16:25:45Z"
+        }
+      ],
+      "word_count": 135,
+      "minutes": 1
+    },
+    {
+      "id": "6d44c7f54e55d5e6223c7b",
+      "category": "Maroc",
+      "title": "Étude marocaine : l’impact variable des chocs pétroliers et géopolitiques sur l’inflation",
+      "paragraphs": [
+        "Une étude publiée en novembre dans The Journal of Economic Asymmetries, réalisée par les chercheurs Amine El Kandri et Hafid El Hassani, analyse les données mensuelles du Maroc de juin 2007 à décembre 2025 pour examiner les liens entre prix du pétrole, tensions géopolitiques et inflation.",
+        "Les auteurs constatent que les chocs pétroliers de faible ou moyenne intensité n’ont pas d’effet statistiquement significatif sur l’inflation, tandis que les chocs de forte intensité entraînent une hausse notable des prix à la consommation. Ils soulignent également que la combinaison des chocs pétroliers et géopolitiques est devenue plus perceptible depuis la pandémie de Covid‑19.",
+        "L’étude propose plusieurs leviers pour renforcer la résilience de l’économie marocaine: diversification des sources d’énergie, politique monétaire anticipative et gestion flexible du taux de change. Elle rappelle que le Maroc vise à porter la part des énergies renouvelables à plus de 52 % du mix électrique d’ici 2030, tout en reconnaissant la persistance de la dépendance aux hydrocarbures dans les secteurs du transport et de l’industrie."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Hespress Français",
+          "url": "https://fr.hespress.com/498570-petrole-et-tensions-geopolitiques-une-equation-a-risque-pour-linflation-au-maroc.html",
+          "language": "fr",
+          "published_at": "2026-11-30T14:03:02Z"
+        }
+      ],
+      "word_count": 167,
+      "minutes": 1
+    },
+    {
+      "id": "4cbddf33b2ea68b8b89761",
+      "category": "Économie",
+      "title": "Des images IA utilisées dans des demandes de remboursement frauduleuses ciblent les petites entreprises de céramique",
+      "paragraphs": [
+        "Mollie Warrington, fondatrice de Naetive Studio, a reçu une demande de remboursement accompagnée d’une photo d’une tasse en céramique prétendument cassée, qu’elle estime générée par IA, ce qui l’a poussée à qualifier la situation de « blood was boiling ». L’entreprise, spécialisée dans la fabrication artisanale de mugs nécessitant jusqu’à huit semaines de production, connaît précisément l’apparence de ses produits, même lorsqu’ils sont endommagés.",
+        "Face à ces images suspectes, la créatrice a indiqué qu’elle vérifie désormais chaque photo reçue et demande des preuves supplémentaires aux clients. Elle souligne que les fausses réclamations peuvent entraîner des pertes financières importantes pour les petites structures, déjà fragilisées par les aléas de la production céramique.",
+        "L’assureur Admiral a confirmé que des dossiers contenant des images retouchées ou entièrement fabriquées sont régulièrement soumis, et que les gestionnaires de sinistres constatent une hausse de l’usage de l’IA pour exagérer les dommages. Un exemple fourni par l’assureur montrait une réclamation pour des chaussures endommagées par du ciment provenant d’un voisin.",
+        "Des experts, dont Dr Hannah Marriott de la Cardiff Business School, recommandent d’analyser les métadonnées des photos et d’utiliser des outils d’IA pour détecter d’éventuelles falsifications, tout en rappelant que la détection n’est pas infaillible et que les entreprises doivent rester vigilantes pour éviter d’endommager leur réputation."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/The_Stock_Exchange_Building%2C_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Économie",
+        "credit": "Rharris",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Stock_Exchange_Building%2C_Brussels.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o",
+          "language": "en",
+          "published_at": "2026-11-30T06:07:45Z"
+        }
+      ],
+      "word_count": 210,
+      "minutes": 1
+    },
+    {
+      "id": "3bbc3abc18bd6be0cbb808",
+      "category": "Environnement",
+      "title": "Climat : désaccords à la COP31 mais investissements croissants dans l’énergie propre",
+      "paragraphs": [
+        "Lors de la conférence annuelle des Nations Unies sur le climat, la COP31, les débats ont révélé des divergences marquées entre les États, certains affirmant que la coopération internationale était insuffisante pour répondre aux menaces environnementales, tandis que d’autres, même fortement dépendants des énergies fossiles, ont annoncé des investissements massifs dans les énergies propres, selon le scientifique Michael Dorsey.",
+        "Le politologue Todd La Porte a déclaré que les intérêts commerciaux avaient relégué la science au second plan, mais a souligné que des mouvements citoyens mondiaux s’opposent à la domination des entreprises sur le pouvoir politique, ce qui, selon lui, constitue un signe positif pour l’avenir."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/the-bottom-line/2026/11/30/new-trend-in-climate-policy-every-country-for-itself",
+          "language": "en",
+          "published_at": "2026-11-30T12:08:41Z"
+        }
+      ],
+      "word_count": 105,
+      "minutes": 1
+    },
+    {
+      "id": "024eaed6243c9538530d7f",
+      "category": "Monde",
+      "title": "Le PP espagnol envisage une coalition avec Vox après la démission de Pedro Sánchez",
+      "paragraphs": [
+        "Le Parti populaire (PP) d'Alberto Núñez Feijóo a obtenu la majorité parlementaire en Espagne grâce à une alliance avec le parti anti‑immigration Vox, les deux formations cumulant plus de 48,6 % des suffrages, largement devant le bloc progressiste du Premier ministre sortant Pedro Sánchez.",
+        "Les négociations de coalition restent en cours; le leader de Vox, Santiago Abascal, a indiqué que son parti souhaitait exploiter les voix obtenues pour imposer des priorités telles que la déréglementation économique, la réforme de la politique migratoire, des baisses d’impôts et la « reconquête » de Ceuta, suite à l’afflux de 70 000 personnes en juillet.",
+        "Suite à la défaite, Pedro Sánchez a annoncé sa démission du poste de secrétaire général du PSOE et a déclaré ne pas prendre place au nouveau Congrès, tandis que Feijóo a déclaré que le respect était la seule réponse à cette démission et a appelé à tourner la page."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Monde",
+        "credit": "NASA Earth Observatory",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
+          "language": "en",
+          "published_at": "2026-11-30T15:46:43Z"
+        }
+      ],
+      "word_count": 150,
+      "minutes": 1
+    }
+  ]
+}

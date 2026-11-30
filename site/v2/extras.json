@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T17:35:52.311930Z",
+  "updated_at": "2026-11-30T18:10:07.455794Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-11-30",
+      "event_date": "2023-11-30",
+      "lines": [
+        "Le 30 novembre 2023, la COP28 a débuté à Dubaï, aux Émirats arabes unis, et se poursuivra jusqu'au 12 décembre.",
+        "Elle réunit les représentants des pays signataires de la convention-cadre des Nations unies sur les changements climatiques (CCNUCC)."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/30_novembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Convention-cadre_des_Nations_unies_sur_les_changements_climatiques"
+        }
+      ]
+    },
     {
       "edition_date": "2026-11-29",
       "event_date": "1947-11-29",
