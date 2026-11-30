@@ -2,11 +2,11 @@
   "schema_version": 1,
   "edition_id": "2026-11-30-fr-FR",
   "edition_date": "2026-11-30",
-  "generated_at": "2026-11-30T18:02:40.767224Z",
+  "generated_at": "2026-11-30T19:24:55.050408Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
-  "status": "partielle",
-  "minutes": 6,
+  "status": "complete",
+  "minutes": 7,
   "articles": [
     {
       "id": "ddb32e9c44b7ebc587e882",
@@ -151,6 +151,46 @@
         }
       ],
       "word_count": 150,
+      "minutes": 1
+    },
+    {
+      "id": "france-tour-2026-11-30",
+      "category": "France",
+      "title": "Tour de l’actu en France — 30 novembre 2026",
+      "paragraphs": [
+        "L’ex‑président Nicolas Sarkozy a fait appel de sa condamnation à cinq ans de prison ferme dans l’affaire du financement libyen de sa campagne de 2007; la cour d’appel de Paris a confirmé le verdict le 30 novembre, tandis que le parquet avait requis sept ans de prison, une amende de 300 000 euros et une interdiction de cinq ans d’activité politique.",
+        "L’eurodéputée Rima Hassan (La France insoumise) a été condamnée à six mois de prison avec sursis pour apologie du terrorisme, sans peine d’inéligibilité, après qu’un tweet citant l’auteur d’un attentat meurtrier en Israël a été jugé incriminant; le texte a été publié le 30 novembre après l’audience du tribunal correctionnel de Paris.",
+        "Le député Renaissance Eric Bothorel, rapporteur du projet de loi sur la cybersécurité adopté le 17 novembre, a été proposé par le président Emmanuel Macron pour présider l’Arcep, autorité de régulation des communications électroniques, des postes et de la distribution de la presse, selon une annonce de l’Élysée le 30 novembre.",
+        "Quinze salariés français d’une société minière internationale ont été arrêtés à Kolwezi, en République démocratique du Congo, le 9 novembre; l’ambassade de France à Kinshasa a effectué une visite consulaire le 20 novembre et fourni des biens de première nécessité, le Quai d’Orsay restant en contact avec leurs familles."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261130-direct-proc%C3%A8s-du-financement-libyen-nicolas-sarkozy-suspendu-%C3%A0-la-d%C3%A9cision-de-la-cour-d-appel",
+          "language": "fr",
+          "published_at": "2026-11-30T11:09:47Z"
+        },
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261130-france-l-eurod%C3%A9put%C3%A9e-rima-hassan-condamn%C3%A9e-%C3%A0-six-de-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme",
+          "language": "fr",
+          "published_at": "2026-11-30T10:15:09Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/le-depute-eric-bothorel-propose-par-emmanuel-macron-pour-etre-president-de-l-arcep-gendarme-des-telecoms_8307348.html",
+          "language": "fr",
+          "published_at": "2026-11-30T18:52:46Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/quinze-salaries-francais-d-un-groupe-minier-international-arretes-en-republique-democratique-du-congo_8307147.html",
+          "language": "fr",
+          "published_at": "2026-11-30T15:55:39Z"
+        }
+      ],
+      "word_count": 213,
       "minutes": 1
     }
   ]
