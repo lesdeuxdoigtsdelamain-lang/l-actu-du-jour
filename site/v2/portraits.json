@@ -1,7 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T23:44:22.016338Z",
+  "updated_at": "2026-12-01T00:52:45.844030Z",
   "portraits": [
+    {
+      "id": "portrait-musab-ibn-umayr",
+      "name_fr": "Mus‘ab ibn ‘Umayr",
+      "name_ar": "مصعب بن عمير",
+      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
+      "lines": [
+        "Mus‘ab ibn ‘Umayr était un jeune Mecquois de Quraysh, devenu musulman dès les premiers temps.",
+        "Le Prophète ﷺ l’envoya à Médine pour enseigner le Coran et les principes de l’islam.",
+        "Il logeait chez As‘ad ibn Zurâra et dirigeait aussi la prière des nouveaux musulmans.",
+        "Cette mission d’enseignement contribua à établir la communauté médinoise avant l’arrivée du Prophète ﷺ.",
+        "Il participa à Badr, puis mourut à Uhud, où il portait l’étendard des musulmans."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://www.islamweb.net/ar/library/index.php?ID=13&bk_no=60&flag=1&page=bookcontents",
+          "language": "ar"
+        },
+        {
+          "publisher": "مكتبة إسلام ويب — السيرة النبوية",
+          "scholar": "الإمام عبد الملك بن هشام، عن محمد بن إسحاق",
+          "url": "https://islamweb.net/ar/library/content/58/511/إرسال-الرسول-مصعبا-مع-وفد-العقبة",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-01"
+    },
     {
       "id": "portrait-umm-atiyya",
       "name_fr": "Umm ‘Atiyya al-Ansâriyya",
@@ -134,28 +162,6 @@
         }
       ],
       "edition_date": "2026-11-25"
-    },
-    {
-      "id": "portrait-al-daraqutni",
-      "name_fr": "Al-Dâraqutnî",
-      "name_ar": "الدارقطني",
-      "period_fr": "Xe siècle — Savant du hadith à Bagdad",
-      "lines": [
-        "Al-Dâraqutnî était un savant de Bagdad, spécialiste des hadiths, de leurs narrateurs et des lectures du Coran.",
-        "Il examina les différences entre les transmissions pour identifier les erreurs parfois cachées dans les récits.",
-        "Son recueil des Sunan témoigne également de son intérêt pour les questions de droit.",
-        "Son élève al-Barqânî recueillit ses analyses sur les défauts des hadiths, diffusées sous le titre des ‘Ilal.",
-        "Il contribua aussi à organiser l’étude des lectures coraniques en présentant d’abord leurs règles générales."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://www.islamweb.net/ar/library/content/60/3731/الدارقطني",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-11-24"
     }
   ]
 }
