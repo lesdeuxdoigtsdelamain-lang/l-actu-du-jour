@@ -1,8 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T16:58:19.779696Z",
+  "updated_at": "2026-12-01T19:05:44.940345Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-01",
+      "event_date": "0800-12-01",
+      "lines": [
+        "Charlemagne entame le procès contre les fomenteurs de l'attentat de 799 perpétré contre le pape Léon III, le 1 décembre 800.",
+        "Léon III, pape depuis 795, avait couronné Charlemagne l’an précédent."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/1_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Charlemagne"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_III_(pape)"
+        }
+      ]
+    },
     {
       "edition_date": "2026-11-30",
       "event_date": "2023-11-30",

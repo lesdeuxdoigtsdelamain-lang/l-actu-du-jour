@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-01-fr-FR",
+  "edition_date": "2026-12-01",
+  "generated_at": "2026-12-01T18:56:15.448118Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "complete",
+  "minutes": 6,
+  "articles": [
+    {
+      "id": "france-tour-2026-12-01",
+      "category": "France",
+      "title": "Tour de l’actu en France — 1 décembre 2026",
+      "paragraphs": [
+        "À l'occasion de la journée mondiale de lutte contre le sida, l'association Sida info service signale une hausse des demandes adressées à l'intelligence artificielle sur le VIH et les IST, tout en rappelant que certaines situations nécessitent un accompagnement humain et que l'IA renvoie parfois les usagers vers leurs services.",
+        "Pour marquer ses 20 ans, les journalistes de France 24 racontent les difficultés rencontrées pour couvrir la guerre à Gaza, où l'accès au territoire reste très limité, et évoquent les contraintes techniques rencontrées lors de la diffusion de leurs reportages.",
+        "Des fouilles ont repris mardi à Sérignac-sur-Garonne, à une dizaine de kilomètres d'Agen, dans le cadre de l'enquête sur la disparition de Marion Wagon en 1996. Elles se déroulent sur la propriété d'un agriculteur de 76 ans, présent sur les lieux mais non placé en garde à vue.",
+        "L'Inserm a publié une modélisation de l'épidémie d'Ebola en République démocratique du Congo, identifiant notamment onze pays africains à haut risque d'importation du virus et rappelant qu'un cas a été détecté en France le 24 juin 2026."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/sida/on-va-beaucoup-plus-loin-l-intelligence-artificielle-peut-repondre-aux-questions-sur-le-vih-mais-n-offre-pas-d-accompagnement-souligne-sida-info-service_8309643.html",
+          "language": "fr",
+          "published_at": "2026-12-01T16:56:16Z"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-20-ans-de-france-24-nos-journalistes-racontent-la-guerre-%C3%A0-gaza",
+          "language": "fr",
+          "published_at": "2026-12-01T15:37:47Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-ce-que-l-on-sait-de-l-agriculteur-qui-possede-la-propriete-sur-laquelle-des-fouilles-sont-menees_8309697.html",
+          "language": "fr",
+          "published_at": "2026-12-01T18:34:57Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-inserm-a-mene-une-modelisation-du-virus-ebola-pour-freiner-l-epidemie-en-republique-democratique-du-congo_8309883.html",
+          "language": "fr",
+          "published_at": "2026-12-01T17:30:35Z"
+        }
+      ],
+      "word_count": 175,
+      "minutes": 1
+    },
+    {
+      "id": "bd13adc731715e2c611658",
+      "category": "Royaume-Uni",
+      "title": "Un couple britannique en détention en Iran reprend la grève de la faim",
+      "paragraphs": [
+        "Lindsay et Craig Foreman, originaires de l'East Sussex, sont incarcérés à la prison d'Evin depuis janvier 2025 et ont repris une grève de la faim, selon leurs proches.",
+        "Leur première grève, qui a duré 93 jours pour Craig et 84 jours pour Lindsay, avait déjà suscité l'intervention d'un porte-parole du Foreign, Commonwealth & Development Office, qui a déclaré que leur santé était une « priorité absolue ».",
+        "La famille, dont le fils Joe Bennett, dénonce les conditions de détention et réclame davantage de pression du gouvernement britannique, qui, d'après le même porte-parole, fournit une assistance consulaire et suit le dossier de près."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC UK",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9d2edmm3o",
+          "language": "en",
+          "published_at": "2026-12-01T15:18:21Z"
+        },
+        {
+          "publisher": "Sky News UK",
+          "url": "https://news.sky.com/story/british-couple-detained-in-iran-resume-hunger-strike-13618727",
+          "language": "en",
+          "published_at": "2026-12-01T12:38:00Z"
+        }
+      ],
+      "word_count": 102,
+      "minutes": 1
+    },
+    {
+      "id": "88f19b26eb5085869bf16f",
+      "category": "Monde",
+      "title": "L'ONU accuse Israël de crimes de guerre et de crimes contre l'humanité au Liban",
+      "paragraphs": [
+        "Le Haut‑Commissariat des Nations unies aux droits de l'homme a indiqué qu'il existe des motifs raisonnables de croire qu'Israël a commis des crimes de guerre et que certains de ses agissements pourraient constituer des crimes contre l'humanité lors de sa campagne militaire au Liban lancée en mars, appelant à des enquêtes et à une action internationale pour mettre fin à l'impunité.",
+        "Dans le même communiqué, l'ONU a également décrit des attaques « indiscriminées et ciblées » du Hezbollah contre des civils dans le nord d'Israël, les qualifiant potentiellement de crimes de guerre.",
+        "Le ministère des Affaires étrangères israélien a rejeté le rapport, le qualifiant de biaisé et d'erroné, tout en affirmant que le gouvernement doit procéder à un examen très sérieux des événements."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Monde",
+        "credit": "NASA Earth Observatory",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-liban-l-onu-d%C3%A9nonce-de-probables-crimes-contre-l-humanit%C3%A9-commis-par-isra%C3%ABl",
+          "language": "fr",
+          "published_at": "2026-12-01T16:55:25Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-au-liban-et-appelle-a-une-action-internationale-pour-mettre-fin-a-l-impunite_8308272.html",
+          "language": "fr",
+          "published_at": "2026-12-01T11:14:42Z"
+        }
+      ],
+      "word_count": 123,
+      "minutes": 1
+    },
+    {
+      "id": "21ca259c1c1e0ec0651bd5",
+      "category": "Maroc",
+      "title": "Le Cercle Sénégal‑Maroc d’amitié présente ses priorités à Dakar",
+      "paragraphs": [
+        "Le 30 novembre, le ministre sénégalais des Affaires étrangères, Cheikh Niang, a reçu à Dakar les membres du bureau du Cercle Sénégal‑Maroc d’amitié et de fraternité (CESEMAF), dont l’ambassadeur du Maroc, Hassan Naciri. Le groupe a exposé son plan d’action axé sur la santé, le logement et la circulation des capitaux entre les deux pays.",
+        "Le vice‑président chargé des affaires sociales, Ibrahima Eloi Sarr, a annoncé l’organisation de caravanes médicales dans les villages de reclassement social du Sénégal et le soutien à des activités génératrices de revenus pour les femmes, tandis que le président Amadou Kane a souligné l’importance d’octroyer des bourses et d’assurer l’accès aux soins pour les populations défavorisées.",
+        "Au Maroc, le Cercle prévoit de participer à la réhabilitation de la Maison du Sénégal à Fès, en mobilisant les partenaires de l’association et en s’appuyant sur la convention d’établissement de 1964 pour faciliter les flux d’investissements entre les deux pays."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "TelQuel",
+          "url": "https://telquel.ma/instant-t/2026/12/01/sante-solidarite-et-investissements-les-grands-chantiers-du-cercle-senegal-maroc_2020802",
+          "language": "fr",
+          "published_at": "2026-12-01T12:00:45Z"
+        }
+      ],
+      "word_count": 152,
+      "minutes": 1
+    },
+    {
+      "id": "70981b4f3f7afda2d0e2cd",
+      "category": "Monde",
+      "title": "Le président polonais Karol Nawrocki oppose son veto à deux projets de loi sur l'avortement",
+      "paragraphs": [
+        "Le 1ᵉʳ décembre 2026, le président polonais Karol Nawrocki a opposé son veto à deux lois votées le 20 octobre par la majorité de centre‑droit, qui prévoyaient la dépénalisation partielle de l’aide à l’avortement et l’autorisation de l’IVG en cas d’anomalies fœtales graves.",
+        "Dans une allocution publiée sur X le 30 novembre, le président a déclaré choisir « toujours la vie », affirmant que chaque enfant à naître possède une dignité inaliénable et que le système juridique doit le protéger, tout en accusant les projets de loi d’avoir été rédigés pour satisfaire un « lobby idéologique agressif » des organisations pro‑avortement.",
+        "Des centaines de manifestants se sont rassemblés à Varsovie le samedi précédant le veto, redoutant déjà la décision présidentielle et dénonçant, selon le président, que la dépénalisation de la complicité d’avortement ne protégerait pas les proches mais étendrait la protection de l’État aux structures du trafic d’avortement."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Monde",
+        "credit": "NASA Earth Observatory",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261201-en-pologne-le-pr%C3%A9sident-bloque-deux-lois-en-faveur-de-l-avortement",
+          "language": "fr",
+          "published_at": "2026-12-01T16:10:26Z"
+        }
+      ],
+      "word_count": 148,
+      "minutes": 1
+    },
+    {
+      "id": "8ba57f2fcc5ac9f121e213",
+      "category": "Science et technologie",
+      "title": "Jensen Huang témoigne devant le Congrès américain et nie toute fuite d’informations sensibles",
+      "paragraphs": [
+        "Le PDG de Nvidia, Jensen Huang, s’est présenté devant deux commissions du Congrès à Washington, affirmant ne pas avoir transmis d’informations confidentielles à Alice Huang, présumée espionne chinoise avec qui il aurait eu une liaison; il a déclaré ne jamais avoir reçu de briefing de renseignement défensif à son sujet.",
+        "Huang a souligné que, selon ses connaissances, Nvidia n’a pas vendu de puces restreintes à des clients susceptibles de les détourner vers la Chine et que l’entreprise respecte l’ensemble des lois nationales de sécurité et de contrôle des exportations, ajoutant que la société renforce désormais ses programmes de conformité et crée de nouveaux postes de direction en matière de sécurité nationale.",
+        "Après l’audition, les actions de Nvidia ont progressé d’environ 3 % en séance matinale, tandis que le président des États‑Unis a qualifié la déclaration de Huang de « très véridique » et a indiqué que, si tout se passe bien, le dirigeant pourra rapidement reprendre ses fonctions."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+          "language": "en",
+          "published_at": "2026-12-01T17:00:47Z"
+        }
+      ],
+      "word_count": 158,
+      "minutes": 1
+    }
+  ]
+}
