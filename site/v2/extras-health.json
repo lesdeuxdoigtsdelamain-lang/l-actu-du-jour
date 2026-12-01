@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-01T19:05:44.940345+00:00",
+  "checked_at": "2026-12-01T19:06:31.166082+00:00",
   "feeds": {
-    "france24": {
-      "ok": 24
-    },
-    "rfi": {
-      "ok": 23
-    },
     "hespress-fr": {
       "ok": 10
+    },
+    "france24": {
+      "ok": 24
     },
     "france24-france": {
       "ok": 10
     },
     "franceinfo": {
       "ok": 28
+    },
+    "rfi": {
+      "ok": 23
     },
     "rfi-france": {
       "ok": 13
