@@ -24,6 +24,10 @@ on:
         description: "Revoir les deux dernières éditions depuis leurs sources (maintenance explicite)"
         type: boolean
         default: false
+      publish_existing:
+        description: "Republier les éditions déjà validées sans les réécrire"
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -63,12 +67,15 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           FORCE_REFRESH: ${{ inputs.force_refresh || false }}
+          PUBLISH_EXISTING: ${{ inputs.publish_existing || (github.event_name == 'push' && contains(github.event.head_commit.message, '[publish existing]')) }}
           REWRITE_CONCISE: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[refresh concise]') }}
           REWRITE_RECENT: ${{ inputs.rewrite_recent || (github.event_name == 'push' && contains(github.event.head_commit.message, '[rewrite recent]')) }}
           REVIEW_EXISTING: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[review existing]') }}
           REPAIR_DATES: ${{ inputs.repair_dates || (github.event_name == 'push' && contains(github.event.head_commit.message, '[repair editions]') && '2026-11-19,2026-11-20') || '' }}
         run: |
-          if [ "$REWRITE_RECENT" = "true" ]; then
+          if [ "$PUBLISH_EXISTING" = "true" ]; then
+            python -m generator.app.verify_site site
+          elif [ "$REWRITE_RECENT" = "true" ]; then
             revision_options=()
             if [ "$REVIEW_EXISTING" = "true" ]; then revision_options+=(--review-existing); fi
             python -m generator.app.revise --recent 2 --site site/v2 "${revision_options[@]}"
