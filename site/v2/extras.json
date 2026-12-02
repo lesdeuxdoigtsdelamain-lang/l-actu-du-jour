@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T22:47:48.471201Z",
+  "updated_at": "2026-12-02T00:24:00.357542Z",
   "alerts": [],
   "history": [
     {
@@ -123,29 +123,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Chine"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-11-25",
-      "event_date": "1830-11-25",
-      "lines": [
-        "Le 25 novembre 1830, la France crée le premier poste d’inspecteur des monuments historiques.",
-        "Ce poste est attribué à Ludovic Vitet, premier à exercer cette fonction.",
-        "La mission consiste à identifier et protéger les biens classés monuments historiques."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/25_novembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/France"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Monument_historique_(France)"
         }
       ]
     }

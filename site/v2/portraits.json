@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T22:47:54.736786Z",
+  "updated_at": "2026-12-02T00:24:05.946643Z",
   "portraits": [
+    {
+      "id": "portrait-khabbab-ibn-al-aratt",
+      "name_fr": "Khabbâb ibn al-Aratt",
+      "name_ar": "خباب بن الأرت",
+      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
+      "lines": [
+        "Khabbâb ibn al-Aratt était un artisan qui travaillait le fer à La Mecque.",
+        "Il fit partie des premiers musulmans à déclarer ouvertement leur foi, malgré les persécutions.",
+        "Un client refusa même de lui payer son travail s’il ne reniait pas le Prophète ﷺ.",
+        "Khabbâb resta musulman, participa à Badr et transmit ensuite des hadiths à plusieurs élèves.",
+        "Parmi eux figuraient Masrûq et Abû Wâ’il, qui contribuèrent à transmettre son témoignage aux générations suivantes."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://islamweb.net/ar/library/index.php?ID=195&bk_no=60&flag=1&page=bookcontents",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-02"
+    },
     {
       "id": "portrait-musab-ibn-umayr",
       "name_fr": "Mus‘ab ibn ‘Umayr",
@@ -140,28 +162,6 @@
         }
       ],
       "edition_date": "2026-11-26"
-    },
-    {
-      "id": "portrait-karima-al-marwaziyya",
-      "name_fr": "Karîma al-Marwaziyya",
-      "name_ar": "كريمة المروزية",
-      "period_fr": "XIe siècle — Savante installée à La Mecque",
-      "lines": [
-        "Karîma al-Marwaziyya était une savante installée auprès du sanctuaire de La Mecque.",
-        "Elle reçut le Sahîh d’al-Bukhârî auprès d’Abû al-Haytham al-Kushmîhanî et le transmit à de nombreux élèves.",
-        "Elle comparait soigneusement les lectures et les copies avec son propre exemplaire du recueil.",
-        "Al-Khatîb al-Baghdâdî figure parmi les savants qui étudièrent ce texte auprès d’elle.",
-        "Cette attention portée à la vérification des copies fit de son enseignement un relais important dans la transmission du Sahîh."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://islamweb.net/ar/library/index.php?ID=4255&bk_no=60&idfrom=4395&idto=4395&page=bookcontents",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-11-25"
     }
   ]
 }

@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T22:47:54.540467Z",
+  "updated_at": "2026-12-02T00:24:05.774622Z",
   "hadiths": [
+    {
+      "id": "hadith-sincere-advice",
+      "arabic": "الدِّين النَّصيحة، قلنا: لمَن؟ قال: لله، ولكتابه، ولرسوله، ولأئمَّة المسلمين وعامَّتهم.",
+      "narrator_ar": "تميم بن أوس الداري",
+      "reference_ar": "رواه مسلم.",
+      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
+      "translation_fr": "La religion, c'est la sincérité et le conseil loyal. Nous demandâmes : « Envers qui ? » Il répondit : « Envers Allah, Son Livre, Son Messager, les dirigeants des musulmans et l'ensemble des musulmans. »",
+      "explanation_fr": "Ibn Bâz explique la nasîha comme une loyauté sincère qui embrasse les droits d’Allah et ceux des personnes. Envers Allah, elle implique l’adoration exclusive et la sincérité. Envers le Coran, elle demande de l’étudier, de le méditer et de l’appliquer. Envers le Messager, elle se traduit par le suivi de son enseignement.\n\nEnvers les responsables musulmans, le commentaire évoque le conseil, la coopération dans le bien et l’obéissance dans ce qui est convenable. Envers les autres musulmans, il insiste sur l’enseignement, l’entraide et l’honnêteté. Conseiller véritablement suppose ainsi de chercher leur bien, notamment en s’abstenant de les tromper dans les transactions.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/1844/07-من-حديث-الدين-النصيحة",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-02"
+    },
     {
       "id": "hadith-small-kindness",
       "arabic": "لا تَحقِرَنَّ مِنَ المَعْرُوف شَيْئًا، وَلَو أنْ تَلقَى أخَاكَ بوجهٍ طليقٍ",
@@ -121,30 +139,6 @@
         }
       ],
       "edition_date": "2026-11-26"
-    },
-    {
-      "id": "hadith-no-hurtful-whispers",
-      "arabic": "إِذَا كُنْتُمْ ثَلَاثَةً فَلَا يَتَنَاجَى اثْنَانِ دُونَ الْآخَرِ، حَتَّى تَخْتَلِطُوا بِالنَّاسِ؛ مِنْ أَجْلِ أَنَّ ذَلِكَ يُحْزِنُهُ.",
-      "narrator_ar": "عبدالله بن مسعود",
-      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
-      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
-      "translation_fr": "Lorsque vous êtes trois, que deux d'entre vous ne s'entretiennent pas à voix basse en laissant le troisième à l'écart, jusqu'à ce que vous vous mêliez à d'autres personnes, car cela l'attriste.",
-      "explanation_fr": "Ibn Bâz explique que cette règle protège la personne laissée seule à l’écart d’une conversation. Lorsque deux personnes chuchotent devant une troisième, celle-ci peut se sentir rejetée ou croire qu’on parle d’elle. Le commentaire applique aussi ce principe à une langue que cette seule personne ne comprend pas.\n\nLa même attention vaut dans un groupe plus grand si une seule personne reste exclue. Une conversation privée pour un besoin légitime demeure possible lorsque cette situation d’isolement disparaît. Ibn Bâz évoque notamment le cas où plusieurs personnes restent ensemble : l’objectif est de préserver les sentiments et les relations entre les présents.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/2262/503-من-باب-النهي-عن-تناجي-اثنين-دون-الثالث-بغير-اذنه-الا-لحاجة",
-          "language": "ar"
-        },
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/151/1--من-حديث-حق-المسلم-على-المسلم-ست-اذا-لقيته-فسلم-عليه",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-11-25"
     }
   ]
 }
