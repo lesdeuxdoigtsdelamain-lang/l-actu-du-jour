@@ -2,20 +2,22 @@
   "schema_version": 1,
   "edition_id": "2026-11-30-fr-FR",
   "edition_date": "2026-11-30",
-  "generated_at": "2026-11-30T19:24:55.050408Z",
+  "generated_at": "2026-12-02T00:36:05.003434Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
   "status": "complete",
-  "minutes": 7,
+  "minutes": 13,
   "articles": [
     {
       "id": "ddb32e9c44b7ebc587e882",
       "category": "Royaume-Uni",
-      "title": "Andy Burnham alerte sur un point de bascule de l'IA et appelle à de nouvelles garde‑fous mondiaux",
+      "title": "Andy Burnham alerte sur un point de bascule de l'IA et lance un appel à de nouveaux garde‑fous mondiaux",
       "paragraphs": [
-        "Le ministre britannique de l'Intelligence artificielle, Andy Burnham, a déclaré que l'IA approche d'un « point de bascule » où elle pourrait causer des dommages importants, et a annoncé qu'il pousserait les dirigeants mondiaux à convenir de nouvelles mesures de sécurité dès l'année prochaine. Il a évoqué la probabilité qu'une cyber‑attaque contre le Department for Work and Pensions (DWP) ait été réalisée à l'aide d'outils d'IA, selon les propos tenus devant le comité de liaison de la Chambre des communes.",
-        "Burnham a précisé les axes de la « nouvelle conversation » qu'il souhaite ouvrir: le contrôle humain de l'IA, la transparence des entreprises technologiques, l'accès des experts à des moyens de surveillance des risques, et la maximisation des bénéfices. Il a rappelé que le nombre d'attaques cyber‑assistées par l'IA signalées au National Cyber Security Centre en novembre était supérieur à celui des six mois précédents combinés.",
-        "Dans le cadre de la présidence britannique du G20 l'an prochain, Burnham veut initier dès maintenant des travaux visant à obtenir un accord qui pourrait être ratifié lors du sommet des dirigeants à Manchester, en s'appuyant sur les recommandations d'un groupe d'experts de l'AI Security Institute."
+        "Le ministre britannique de l'Intelligence artificielle, Andy Burnham, a déclaré que l'IA approche d'un « point de bascule » où elle pourrait engendrer des dommages importants, et il veut que les dirigeants mondiaux s’accordent sur de nouveaux garde‑fous dès l’an prochain. Il a rappelé qu’une lettre d’experts de l’AI Security Institute (AISI) indique que, même si l’incertitude reste élevée, les capacités de l’IA pourraient progresser plus vite que les moyens de les surveiller, avec des conséquences potentiellement graves. Burnham insiste sur la nécessité d’un contrôle humain, d’une transparence accrue des entreprises technologiques et d’un accès des experts aux risques afin de maximiser les bénéfices de l’IA.",
+        "Ces propos interviennent après que Burnham a informé le Parlement d’une cyber‑attaque contre le Department for Work and Pensions (DWP) qui, selon lui, aurait été facilitée par des outils d’IA. La dirigeante conservatrice Kemi Badenoch a contesté l’idée que l’IA puisse agir seule, rappelant que l’attaque a été menée par des humains, et a demandé à Burnham de se concentrer davantage sur la menace des acteurs humains et des États hostiles.",
+        "Le Royaume-Uni, qui prendra la présidence de la coalition du G20 l’an prochain, veut préparer dès maintenant un accord qui pourrait être ratifié lors du sommet des dirigeants à Manchester. Burnham a cité dans son audition devant le House of Commons Liaison Committee des extraits d’une lettre d’experts de l’AISI, soulignant que le nombre d’attaques cyber‑assistées par l’IA signalées au National Cyber Security Centre en novembre était supérieur à celui des six mois précédents combinés.",
+        "Dans un essai en ligne, le co‑fondateur d’Anthropic, Dario Amodei, a présenté quatre principes pour la législation de l’IA, dont le maintien de l’humain dans la boucle, des tests de sécurité plus poussés et le renforcement de la sécurité. Burnham a indiqué que ces principes devraient servir de point de départ à la conversation internationale sur les garde‑fous, et il a mentionné que les dirigeants d’OpenAI (Sam Altman) et de Tesla/SpaceX (Elon Musk) soutiennent déjà ces propositions. Un ancien chercheur d’OpenAI et d’Anthropic, Jacob Coxon, prévoit une hausse importante d’incidents de hacking l’an prochain, certains facilités par des agents d’IA autonomes.",
+        "Le Premier ministre britannique a souligné qu’il ne cherche pas à créer la panique, mais qu’il estime que des décisions décisives devront être prises dans les prochains mois. Il a déclaré que le gouvernement trace « une ligne dans le sable » en affirmant que les humains doivent rester maîtres de la technologie. Cette position s’inscrit dans un contexte où plusieurs démissions de cadres chez Anthropic et OpenAI ont mis en lumière des inquiétudes internes sur la sécurité des modèles avancés, renforçant la pression sur les gouvernements pour que la régulation suive le rythme des avancées technologiques."
       ],
       "image": null,
       "source_refs": [
@@ -26,18 +28,18 @@
           "published_at": "2026-11-30T17:47:08Z"
         }
       ],
-      "word_count": 192,
-      "minutes": 1
+      "word_count": 450,
+      "minutes": 3
     },
     {
       "id": "7a9b863e0d76607ed065b5",
       "category": "Monde",
       "title": "Ulf Kristersson reconduit Premier ministre à la tête d’un gouvernement minoritaire dépendant de l’extrême droite",
       "paragraphs": [
-        "Après deux mois et demi d’impasse, le conservateur Ulf Kristersson a été réélu Premier ministre le 30 novembre 2026, à la tête d’un gouvernement minoritaire, grâce au changement d’alliance du Parti du Centre qui a apporté les voix nécessaires.",
-        "Le Parti du Centre, ayant basculé du camp de gauche à la droite la veille, a suscité de fortes émotions au sein de ses membres, selon sa dirigeante Elisabeth Thand Ringqvist, qui a décrit le processus comme « très dur ».",
-        "La cheffe des sociaux‑démocrates, Magdalena Andersson, a dénoncé une trahison, affirmant que le gouvernement formé ne correspond pas à la volonté des électeurs et sera historiquement faible et instable.",
-        "En l’absence de majorité parlementaire, le nouveau gouvernement sera très dépendant de l’extrême droite, rendant les prochains débats au Parlement suédois tendus et les compromis difficiles."
+        "Après deux mois et demi d’impasse politique, la Suède a formé un nouveau gouvernement le 30 novembre 2026. Le conservateur Ulf Kristersson a été réélu Premier ministre pour un second mandat, à la tête d’un gouvernement minoritaire rendu possible par le changement d’alliance du Parti du Centre, qui a apporté les voix nécessaires au bloc de droite alors que le bloc de gauche était arrivé en tête des élections.",
+        "Ce revirement a suscité de vives réactions. La cheffe des sociaux‑démocrates, Magdalena Andersson, a dénoncé une trahison, rappelant que les engagements pris avant le scrutin doivent être respectés et qualifiant le nouveau gouvernement d’« historiquement faible et instable ». De nombreux électeurs, interrogés dans les rues de Stockholm, expriment à la fois satisfaction et déception, reflétant la division du pays.",
+        "Le Parti du Centre, qui n’est pas présent au sein du gouvernement, détient néanmoins un poids décisif au Parlement avec ses 7 % des suffrages. Son rôle pivot rend le futur exécutif très dépendant de l’extrême droite, ce qui annonce des débats parlementaires tendus et des compromis difficiles pour faire avancer la législation.",
+        "Les analystes soulignent que ce scénario illustre une tendance mondiale où les discours politiques deviennent plus agressifs, rappelant des dynamiques observées aux États‑Unis. La situation suédoise laisse présager quatre années de gouvernance difficile, marquées par la nécessité de gérer la dépendance à l’extrême droite tout en tentant de répondre aux attentes populaires."
       ],
       "image": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -54,17 +56,18 @@
           "published_at": "2026-11-30T16:25:45Z"
         }
       ],
-      "word_count": 135,
+      "word_count": 234,
       "minutes": 1
     },
     {
       "id": "6d44c7f54e55d5e6223c7b",
       "category": "Maroc",
-      "title": "Étude marocaine : l’impact variable des chocs pétroliers et géopolitiques sur l’inflation",
+      "title": "Étude marocaine : impact variable des chocs pétroliers et géopolitiques sur l’inflation",
       "paragraphs": [
-        "Une étude publiée en novembre dans The Journal of Economic Asymmetries, réalisée par les chercheurs Amine El Kandri et Hafid El Hassani, analyse les données mensuelles du Maroc de juin 2007 à décembre 2025 pour examiner les liens entre prix du pétrole, tensions géopolitiques et inflation.",
-        "Les auteurs constatent que les chocs pétroliers de faible ou moyenne intensité n’ont pas d’effet statistiquement significatif sur l’inflation, tandis que les chocs de forte intensité entraînent une hausse notable des prix à la consommation. Ils soulignent également que la combinaison des chocs pétroliers et géopolitiques est devenue plus perceptible depuis la pandémie de Covid‑19.",
-        "L’étude propose plusieurs leviers pour renforcer la résilience de l’économie marocaine: diversification des sources d’énergie, politique monétaire anticipative et gestion flexible du taux de change. Elle rappelle que le Maroc vise à porter la part des énergies renouvelables à plus de 52 % du mix électrique d’ici 2030, tout en reconnaissant la persistance de la dépendance aux hydrocarbures dans les secteurs du transport et de l’industrie."
+        "Les chercheurs Amine El Kandri et Hafid El Hassani ont analysé des données mensuelles de juin 2007 à décembre 2025 pour mesurer l’influence des fluctuations du prix du pétrole et des tensions géopolitiques sur l’inflation marocaine. Leur approche statistique, présentée dans The Journal of Economic Asymmetries, permet de distinguer les effets selon l’intensité des chocs et d’intégrer le taux directeur comme facteur accélérant la correction des déséquilibres.",
+        "L’étude révèle que les chocs pétroliers de faible ou moyenne intensité n’ont pas d’effet statistiquement significatif sur l’inflation. En revanche, lorsque l’intensité du choc atteint un niveau élevé, l’impact devient nettement plus important dans plusieurs spécifications du modèle, montrant ainsi une relation variable entre les prix du pétrole, les tensions géopolitiques et les prix à la consommation.",
+        "Ces résultats soulignent la vulnérabilité de certains secteurs marocains, notamment ceux dépendants des importations de pétrole, aux variations des cours énergétiques. Une hausse du prix du pétrole ou une perturbation des chaînes d’approvisionnement peut augmenter les coûts d’importation, de production et de transport, mais la transmission de ces hausses aux prix à la consommation dépend du taux de change, des marges des entreprises et de la demande intérieure.",
+        "Les auteurs proposent plusieurs leviers pour renforcer la résilience de l’économie: diversification des sources d’énergie, politique monétaire anticipative et gestion flexible du taux de change. Ils insistent aussi sur l’importance de la transition énergétique, avec l’objectif de porter la part des énergies renouvelables à plus de 52 % du mix électrique d’ici 2030, tout en maintenant des alternatives aux hydrocarbures pour les secteurs du transport et de l’industrie."
       ],
       "image": null,
       "source_refs": [
@@ -75,18 +78,19 @@
           "published_at": "2026-11-30T14:03:02Z"
         }
       ],
-      "word_count": 167,
-      "minutes": 1
+      "word_count": 260,
+      "minutes": 2
     },
     {
       "id": "4cbddf33b2ea68b8b89761",
       "category": "Économie",
-      "title": "Des images IA utilisées dans des demandes de remboursement frauduleuses ciblent les petites entreprises de céramique",
+      "title": "Des images générées par IA utilisées dans des demandes de remboursement frauduleuses ciblent les petites entreprises de céramique",
       "paragraphs": [
-        "Mollie Warrington, fondatrice de Naetive Studio, a reçu une demande de remboursement accompagnée d’une photo d’une tasse en céramique prétendument cassée, qu’elle estime générée par IA, ce qui l’a poussée à qualifier la situation de « blood was boiling ». L’entreprise, spécialisée dans la fabrication artisanale de mugs nécessitant jusqu’à huit semaines de production, connaît précisément l’apparence de ses produits, même lorsqu’ils sont endommagés.",
-        "Face à ces images suspectes, la créatrice a indiqué qu’elle vérifie désormais chaque photo reçue et demande des preuves supplémentaires aux clients. Elle souligne que les fausses réclamations peuvent entraîner des pertes financières importantes pour les petites structures, déjà fragilisées par les aléas de la production céramique.",
-        "L’assureur Admiral a confirmé que des dossiers contenant des images retouchées ou entièrement fabriquées sont régulièrement soumis, et que les gestionnaires de sinistres constatent une hausse de l’usage de l’IA pour exagérer les dommages. Un exemple fourni par l’assureur montrait une réclamation pour des chaussures endommagées par du ciment provenant d’un voisin.",
-        "Des experts, dont Dr Hannah Marriott de la Cardiff Business School, recommandent d’analyser les métadonnées des photos et d’utiliser des outils d’IA pour détecter d’éventuelles falsifications, tout en rappelant que la détection n’est pas infaillible et que les entreprises doivent rester vigilantes pour éviter d’endommager leur réputation."
+        "Mollie Warrington, fondatrice de Naetive Studio, a reçu une demande de remboursement accompagnée d’une image supposée montrer ses mugs faits main brisés. Elle a décrit sa réaction comme un « blood was boiling », soulignant que les marges de son entreprise sont très serrées et que la fraude menace sa viabilité. L’image, selon elle, ne correspondait même pas à la forme d’un mug, les fragments ne s’assemblant pas correctement.",
+        "L’entreprise, qui consacre jusqu’à huit semaines à la fabrication de chaque pièce, connaît parfaitement l’apparence de ses produits, ce qui lui a permis de repérer l’anomalie. Après avoir demandé des photos supplémentaires au client, aucune réponse n’est venue, poussant Mollie à alerter le public via les réseaux sociaux pour prévenir d’autres artisans.",
+        "L’assureur Admiral a confirmé que des documents et images falsifiés sont régulièrement soumis dans le cadre de réclamations d’assurance. Un exemple cité par l’assureur montre une photo prétendument endommagée de chaussures de créateur, dont les métadonnées ont révélé une manipulation numérique, illustrant la difficulté de détecter ces fraudes.",
+        "Des experts, dont le Dr Hannah Marriott de la Cardiff Business School, estiment que l’IA peut à la fois créer de fausses preuves et aider à les identifier, par exemple en analysant les métadonnées ou en soumettant l’image à un modèle d’IA pour détecter une génération artificielle. Cependant, ils reconnaissent les limites de ces outils et le risque de faux positifs.",
+        "Les organisations professionnelles, comme la Federation of Small Businesses (FSB) au Pays de Galles, alertent que la plupart des petites entreprises craignent l’impact de l’IA sur leurs activités. Elles recommandent des mesures préventives, telles que la vérification physique des articles avant le remboursement et la formation du personnel à la détection de contenus numériques manipulés."
       ],
       "image": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/The_Stock_Exchange_Building%2C_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -103,16 +107,16 @@
           "published_at": "2026-11-30T06:07:45Z"
         }
       ],
-      "word_count": 210,
-      "minutes": 1
+      "word_count": 285,
+      "minutes": 2
     },
     {
       "id": "3bbc3abc18bd6be0cbb808",
       "category": "Environnement",
       "title": "Climat : désaccords à la COP31 mais investissements croissants dans l’énergie propre",
       "paragraphs": [
-        "Lors de la conférence annuelle des Nations Unies sur le climat, la COP31, les débats ont révélé des divergences marquées entre les États, certains affirmant que la coopération internationale était insuffisante pour répondre aux menaces environnementales, tandis que d’autres, même fortement dépendants des énergies fossiles, ont annoncé des investissements massifs dans les énergies propres, selon le scientifique Michael Dorsey.",
-        "Le politologue Todd La Porte a déclaré que les intérêts commerciaux avaient relégué la science au second plan, mais a souligné que des mouvements citoyens mondiaux s’opposent à la domination des entreprises sur le pouvoir politique, ce qui, selon lui, constitue un signe positif pour l’avenir."
+        "La récente COP31 a révélé des divergences marquées entre les gouvernements, qui peinent à s’unir face aux menaces environnementales, tandis que même les pays les plus dépendants des énergies fossiles augmentent leurs investissements dans les technologies propres, selon le scientifique Michael Dorsey.",
+        "Le politologue Todd La Porte souligne que la science a été reléguée au second plan au profit d’intérêts économiques à court terme, mais il note également une dynamique positive: une mobilisation mondiale contre la prise de contrôle politique par les entreprises, ce qui pourrait favoriser des politiques plus favorables à la transition énergétique."
       ],
       "image": null,
       "source_refs": [
@@ -123,17 +127,19 @@
           "published_at": "2026-11-30T12:08:41Z"
         }
       ],
-      "word_count": 105,
+      "word_count": 95,
       "minutes": 1
     },
     {
       "id": "024eaed6243c9538530d7f",
       "category": "Monde",
-      "title": "Le PP espagnol envisage une coalition avec Vox après la démission de Pedro Sánchez",
+      "title": "Le Parti Populaire espagnol prépare une coalition avec Vox après la démission de Pedro Sánchez",
       "paragraphs": [
-        "Le Parti populaire (PP) d'Alberto Núñez Feijóo a obtenu la majorité parlementaire en Espagne grâce à une alliance avec le parti anti‑immigration Vox, les deux formations cumulant plus de 48,6 % des suffrages, largement devant le bloc progressiste du Premier ministre sortant Pedro Sánchez.",
-        "Les négociations de coalition restent en cours; le leader de Vox, Santiago Abascal, a indiqué que son parti souhaitait exploiter les voix obtenues pour imposer des priorités telles que la déréglementation économique, la réforme de la politique migratoire, des baisses d’impôts et la « reconquête » de Ceuta, suite à l’afflux de 70 000 personnes en juillet.",
-        "Suite à la défaite, Pedro Sánchez a annoncé sa démission du poste de secrétaire général du PSOE et a déclaré ne pas prendre place au nouveau Congrès, tandis que Feijóo a déclaré que le respect était la seule réponse à cette démission et a appelé à tourner la page."
+        "Les élections législatives espagnoles ont donné la majorité du vote à la droite, le Parti Populaire (PP) mené par Alberto Núñez Feijóo et le parti d’extrême droite Vox obtenant ensemble plus de 48,6 % des suffrages, soit une avance décisive sur le bloc progressiste de Pedro Sánchez. Cette victoire ouvre la perspective d’une coalition gouvernementale entre le PP et Vox, une première depuis la fin de la dictature de Franco en 1975, où un parti nationaliste d’extrême droite n’avait jamais accédé au pouvoir national.",
+        "Pedro Sánchez a annoncé sa démission du poste de secrétaire général du PSOE et son refus de siéger au nouveau Congrès, déclarant que son « bloc progressiste » n’était pas assez fort. Feijóo a réagi en affirmant que le respect était la seule réponse à cette démission et a appelé à tourner la page, tout en promettant de gouverner « sans peur » et « pour tous », quels que soient les votes exprimés.",
+        "Vox, qui détient 52 sièges, se positionne comme le partenaire junior de la coalition. Son leader, Santiago Abascal, a exposé plusieurs priorités: dérégulation économique, réforme de la politique migratoire, baisses d’impôts et la revendication de « reprendre Ceuta » après l’afflux de 70 000 personnes en provenance du Maroc en juillet. Il a toutefois indiqué ne pas vouloir préciser les modalités de la coalition à ce stade.",
+        "Le contexte électoral montre un fort désenchantement des jeunes électeurs, avec plus de 1,6 million de nouveaux votants, dont beaucoup ont tourné le dos aux socialistes, dénonçant la hausse du coût de la vie et une augmentation de 108 % des prix de l’immobilier depuis 2013. Les sondages indiquent que le PP a gagné plus d’un million de voix supplémentaires par rapport à l’élection de 2023, renforçant son mandat de « bonne gestion, sérieux et travail acharné ».",
+        "Au niveau européen, la victoire de la droite espagnole est observée de près, notamment par les partis similaires au sein du groupe des Patriotes pour l’Europe, dont le Rassemblement National français. Des dirigeants comme Marine Le Pen et Giorgia Meloni ont exprimé leurs vœux de succès à la nouvelle coalition, soulignant l’impact potentiel sur les orientations politiques de l’Union européenne."
       ],
       "image": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -150,18 +156,18 @@
           "published_at": "2026-11-30T15:46:43Z"
         }
       ],
-      "word_count": 150,
-      "minutes": 1
+      "word_count": 363,
+      "minutes": 2
     },
     {
       "id": "france-tour-2026-11-30",
       "category": "France",
       "title": "Tour de l’actu en France — 30 novembre 2026",
       "paragraphs": [
-        "L’ex‑président Nicolas Sarkozy a fait appel de sa condamnation à cinq ans de prison ferme dans l’affaire du financement libyen de sa campagne de 2007; la cour d’appel de Paris a confirmé le verdict le 30 novembre, tandis que le parquet avait requis sept ans de prison, une amende de 300 000 euros et une interdiction de cinq ans d’activité politique.",
-        "L’eurodéputée Rima Hassan (La France insoumise) a été condamnée à six mois de prison avec sursis pour apologie du terrorisme, sans peine d’inéligibilité, après qu’un tweet citant l’auteur d’un attentat meurtrier en Israël a été jugé incriminant; le texte a été publié le 30 novembre après l’audience du tribunal correctionnel de Paris.",
-        "Le député Renaissance Eric Bothorel, rapporteur du projet de loi sur la cybersécurité adopté le 17 novembre, a été proposé par le président Emmanuel Macron pour présider l’Arcep, autorité de régulation des communications électroniques, des postes et de la distribution de la presse, selon une annonce de l’Élysée le 30 novembre.",
-        "Quinze salariés français d’une société minière internationale ont été arrêtés à Kolwezi, en République démocratique du Congo, le 9 novembre; l’ambassade de France à Kinshasa a effectué une visite consulaire le 20 novembre et fourni des biens de première nécessité, le Quai d’Orsay restant en contact avec leurs familles."
+        "L’ancien président Nicolas Sarkozy, accompagné de Claude Guéant et Brice Hortefeux, a été reconnu coupable d’association de malfaiteurs dans l’affaire du financement libyen de la campagne de 2007 par la cour d’appel de Paris. Condamné à cinq ans de prison ferme, il ne sera pas incarcéré immédiatement car aucun mandat de dépôt n’a été prononcé, en attendant un éventuel arrêt de la Cour de cassation. Le parquet avait pourtant requis sept ans de prison, 300 000 euros d’amende et cinq ans d’interdiction d’activité politique, rappelant la condamnation de 2025 pour « pacte de corruption » avec la Libye.",
+        "L’eurodéputée Rima Hassan (La France insoumise) a été condamnée à six mois de prison avec sursis pour apologie du terrorisme, sans peine d’inéligibilité, après qu’un tweet citant l’auteur d’un attentat meurtrier en Israël a été jugé incriminant. Le tweet, publié en mars sur le réseau X, faisait référence à Kozo Okamoto, survivant du commando‑suicide de 1972 à l’aéroport de Tel‑Aviv, et avait été vu plus de 250 000 fois en moins de vingt‑quatre heures avant d’être supprimé.",
+        "Le député Renaissance Eric Bothorel, connu pour ses prises de position sur le numérique, a été proposé par le président Emmanuel Macron pour présider l’Arcep. Bothorel, qui a été l’un des rapporteurs du projet de loi renforçant les obligations de cybersécurité adopté le 17 novembre, voit ainsi son rôle s’étendre de la législation à la régulation des communications électroniques, postes et presse.",
+        "Quinze salariés français d’une société minière internationale ont été arrêtés le 9 novembre à Kolwezi, en République démocratique du Congo. L’ambassade de France à Kinshasa a effectué une visite consulaire le 20 novembre, fourni des biens de première nécessité et maintient un contact étroit avec les familles, tandis que le Quai d’Orsay suit attentivement la situation et veille à la protection consulaire de ces ressortissants."
       ],
       "image": null,
       "source_refs": [
@@ -190,8 +196,8 @@
           "published_at": "2026-11-30T15:55:39Z"
         }
       ],
-      "word_count": 213,
-      "minutes": 1
+      "word_count": 302,
+      "minutes": 2
     }
   ]
 }

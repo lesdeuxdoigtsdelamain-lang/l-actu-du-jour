@@ -1,92 +1,18 @@
 {
-  "checked_at": "2026-12-01T18:56:15.448118+00:00",
+  "checked_at": "2026-12-02T00:36:05.003434+00:00",
   "state": "success",
-  "reason": "Édition complete: 6 articles, 6 min; Maroc au maximum une fois, contrôle des événements sur sept jours.",
-  "feeds": {
-    "france24": {
-      "ok": 24
-    },
-    "rfi": {
-      "ok": 23
-    },
-    "franceinfo": {
-      "ok": 28
-    },
-    "sky-world": {
-      "ok": 5
-    },
-    "aljazeera-en": {
-      "ok": 25
-    },
-    "bbc-world": {
-      "ok": 21
-    },
-    "bbc-uk": {
-      "ok": 24
-    },
-    "hespress-ar": {
-      "ok": 12
-    },
-    "bbc-business": {
-      "ok": 23
-    },
-    "hespress-fr": {
-      "ok": 10
-    },
-    "aljazeera-ar": {
-      "ok": 25
-    },
-    "bbc-science": {
-      "ok": 9
-    },
-    "gov-uk": {
-      "ok": 20
-    },
-    "nasa": {
-      "ok": 5
-    },
-    "bbc-ar": {
-      "ok": 13
-    },
-    "nsf": {
-      "ok": 1
-    },
-    "nps": {
-      "error": "Payload too large"
-    },
-    "france24-france": {
-      "ok": 10
-    },
-    "alarabiya": {
-      "error": "HTTP 403"
-    },
-    "sky-uk": {
-      "ok": 9
-    },
-    "globalvoices": {
-      "ok": 4
-    },
-    "globalvoices-ar": {
-      "ok": 0
-    },
-    "rfi-france": {
-      "ok": 13
-    },
-    "telquel": {
-      "ok": 54
-    },
-    "un-en": {
-      "error": "HTTP 404"
-    },
-    "un-fr": {
-      "error": "HTTP 404"
-    }
-  },
+  "reason": "Révision documentée du 2026-12-01: 6 articles revus, 6 articles conservés au total.",
+  "feeds": {},
   "ai_usage": {
-    "calls": 10,
+    "calls": 6,
     "neurons": 0.0,
-    "groq_requests": 10,
-    "groq_tokens": 46427,
+    "groq_requests": 6,
+    "groq_tokens": 18781,
+    "groq_prompt_tokens": 15553,
+    "groq_completion_tokens": 3228,
+    "groq_usage_breakdown_complete": true,
+    "groq_usage_breakdown_calls": 6,
+    "groq_usage_breakdown_missing_calls": 0,
     "cloudflare_requests": 0,
     "providers": [
       "groq"
@@ -101,14 +27,62 @@
     },
     "groq_rate_limits": {
       "requests_limit_per_day": 1000,
-      "requests_remaining_per_day": 990,
+      "requests_remaining_per_day": 994,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 3544
+      "tokens_remaining_per_minute": 4928
     },
     "diagnostics": [],
-    "quality_rejections": {
-      "chiffre sans preuve dans les sources": 4
-    },
-    "quality_rejections_total": 4
+    "quality_rejections": {},
+    "quality_rejections_total": 0,
+    "revision_details": [
+      {
+        "id": "france-tour-2026-12-01",
+        "before_words": 175,
+        "after_words": 188,
+        "state": "revised",
+        "format": "tour_france",
+        "evidence_words": 616
+      },
+      {
+        "id": "bd13adc731715e2c611658",
+        "before_words": 102,
+        "after_words": 159,
+        "state": "revised",
+        "format": "synthese",
+        "evidence_words": 435
+      },
+      {
+        "id": "88f19b26eb5085869bf16f",
+        "before_words": 123,
+        "after_words": 253,
+        "state": "revised",
+        "format": "synthese",
+        "evidence_words": 463
+      },
+      {
+        "id": "21ca259c1c1e0ec0651bd5",
+        "before_words": 152,
+        "after_words": 207,
+        "state": "revised",
+        "format": "synthese",
+        "evidence_words": 364
+      },
+      {
+        "id": "70981b4f3f7afda2d0e2cd",
+        "before_words": 148,
+        "after_words": 239,
+        "state": "revised",
+        "format": "synthese",
+        "evidence_words": 657
+      },
+      {
+        "id": "8ba57f2fcc5ac9f121e213",
+        "before_words": 158,
+        "after_words": 258,
+        "state": "revised",
+        "format": "analyse",
+        "evidence_words": 804
+      }
+    ]
   }
 }

@@ -1,0 +1,87 @@
+{
+  "checked_at": "2026-12-02T00:36:05.003434+00:00",
+  "date": "2026-12-01",
+  "state": "revised",
+  "ai_usage": {
+    "calls": 6,
+    "neurons": 0.0,
+    "groq_requests": 6,
+    "groq_tokens": 18781,
+    "groq_prompt_tokens": 15553,
+    "groq_completion_tokens": 3228,
+    "groq_usage_breakdown_complete": true,
+    "groq_usage_breakdown_calls": 6,
+    "groq_usage_breakdown_missing_calls": 0,
+    "cloudflare_requests": 0,
+    "providers": [
+      "groq"
+    ],
+    "disabled_providers": [],
+    "limits": {
+      "writer_calls": 18,
+      "groq_calls": 18,
+      "groq_tokens": 65000,
+      "cloudflare_calls": 4,
+      "cloudflare_neurons": 3800
+    },
+    "groq_rate_limits": {
+      "requests_limit_per_day": 1000,
+      "requests_remaining_per_day": 994,
+      "tokens_limit_per_minute": 8000,
+      "tokens_remaining_per_minute": 4928
+    },
+    "diagnostics": [],
+    "quality_rejections": {},
+    "quality_rejections_total": 0,
+    "revision_details": [
+      {
+        "id": "france-tour-2026-12-01",
+        "before_words": 175,
+        "after_words": 188,
+        "state": "revised",
+        "format": "tour_france",
+        "evidence_words": 616
+      },
+      {
+        "id": "bd13adc731715e2c611658",
+        "before_words": 102,
+        "after_words": 159,
+        "state": "revised",
+        "format": "synthese",
+        "evidence_words": 435
+      },
+      {
+        "id": "88f19b26eb5085869bf16f",
+        "before_words": 123,
+        "after_words": 253,
+        "state": "revised",
+        "format": "synthese",
+        "evidence_words": 463
+      },
+      {
+        "id": "21ca259c1c1e0ec0651bd5",
+        "before_words": 152,
+        "after_words": 207,
+        "state": "revised",
+        "format": "synthese",
+        "evidence_words": 364
+      },
+      {
+        "id": "70981b4f3f7afda2d0e2cd",
+        "before_words": 148,
+        "after_words": 239,
+        "state": "revised",
+        "format": "synthese",
+        "evidence_words": 657
+      },
+      {
+        "id": "8ba57f2fcc5ac9f121e213",
+        "before_words": 158,
+        "after_words": 258,
+        "state": "revised",
+        "format": "analyse",
+        "evidence_words": 804
+      }
+    ]
+  }
+}
