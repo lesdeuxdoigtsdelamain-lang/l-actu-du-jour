@@ -29,6 +29,11 @@ import java.time.OffsetDateTime
     val alerts: List<BreakingAlert>,
     val history: List<HistoryNote>
 )
+@Serializable data class PreparedHistory(
+    @SerialName("schema_version") val schemaVersion: Int,
+    @SerialName("updated_at") val updatedAt: String,
+    val history: List<HistoryNote>
+)
 
 private fun plainText(value: String, minimum: Int, maximum: Int): Boolean =
     value.length in minimum..maximum && value == value.trim() &&
@@ -44,6 +49,15 @@ private fun extraDate(value: String): LocalDate {
 private fun validSources(sources: List<ExtraSource>) {
     require(sources.size in 1..5 && sources.map { it.url }.distinct().size == sources.size)
     require(sources.all { plainText(it.publisher, 2, 90) && it.url.length <= 2048 && safeUrl(it.url) })
+}
+
+private fun validHistoryNote(note: HistoryNote, latestDay: LocalDate) {
+    val edition=extraDate(note.editionDate)
+    val event=extraDate(note.eventDate)
+    require(!edition.isAfter(latestDay) && event.isBefore(edition))
+    require(event.month==edition.month && event.dayOfMonth==edition.dayOfMonth)
+    require(note.lines.size in 2..10 && note.lines.all { plainText(it,1,240) })
+    validSources(note.sources)
 }
 
 fun validExtras(extras: Extras, now: Instant = Instant.now()): Extras {
@@ -62,20 +76,41 @@ fun validExtras(extras: Extras, now: Instant = Instant.now()): Extras {
     require(extras.history.size <= 7 && extras.history.map { it.editionDate }.distinct().size == extras.history.size)
     val today = now.atZone(london).toLocalDate()
     for (note in extras.history) {
-        val edition = extraDate(note.editionDate)
-        val event = extraDate(note.eventDate)
-        require(!edition.isAfter(today) && event.isBefore(edition))
-        require(event.month == edition.month && event.dayOfMonth == edition.dayOfMonth)
         // New notes use two/three short sentences; longer cached notes from
         // earlier releases stay readable until their archive dates expire.
-        require(note.lines.size in 2..10 && note.lines.all { plainText(it, 1, 240) })
-        validSources(note.sources)
+        validHistoryNote(note,today)
     }
     return extras
 }
 
 fun parseExtras(raw: ByteArray, now: Instant = Instant.now()): Extras =
     validExtras(wire.decodeFromString<Extras>(raw.decodeToString()), now)
+
+/** Tomorrow's verified note may be cached, but remains separate from visible extras. */
+fun validPreparedHistory(feed: PreparedHistory, now: Instant=Instant.now()): PreparedHistory {
+    require(feed.schemaVersion==1)
+    val updated=OffsetDateTime.parse(feed.updatedAt).toInstant()
+    require(!updated.isAfter(now.plusSeconds(300)))
+    val publicationDay=updated.atZone(london).toLocalDate()
+    val permitted=setOf(publicationDay,publicationDay.plusDays(1))
+    require(feed.history.size in 1..2 &&
+        feed.history.map { it.editionDate }.distinct().size==feed.history.size)
+    feed.history.forEach {
+        require(extraDate(it.editionDate) in permitted)
+        validHistoryNote(it,publicationDay.plusDays(1))
+    }
+    return feed
+}
+
+fun parsePreparedHistory(raw: ByteArray, now: Instant=Instant.now()): PreparedHistory =
+    validPreparedHistory(wire.decodeFromString<PreparedHistory>(raw.decodeToString()),now)
+
+fun preparedHistoryFor(feed: PreparedHistory?, date: String,
+    today: LocalDate=ukToday()): HistoryNote? {
+    val day=runCatching { extraDate(date) }.getOrNull() ?: return null
+    if(day.isAfter(today) || day.isBefore(today.minusDays(6))) return null
+    return feed?.history?.firstOrNull { it.editionDate==date }
+}
 
 /** Apply time filtering at display time, including when the phone is offline. */
 fun activeAlerts(extras: Extras?, now: Instant = Instant.now()): List<BreakingAlert> =

@@ -40,8 +40,8 @@ def article(key,title=None,category='Monde',count=500,day=TODAY,paragraph_count=
                    word_count=count,minutes=max(1,min(7,round(count/170))))
 
 
-def france(key='francebrief',day=TODAY,count=240):
-    return article(key,'Tour de l’actu en France — actualités du jour','France',count,day,4)
+def france(key='francebrief',day=TODAY,count=240,paragraph_count=4):
+    return article(key,'Tour de l’actu en France — actualités du jour','France',count,day,paragraph_count)
 
 
 def uk(key='britishnews',day=TODAY,count=500):
@@ -158,29 +158,57 @@ def test_generated_morocco_story_cannot_bypass_cap_with_foreign_rss_category(mon
     assert len(result.articles)==6
 
 
-def roundup_inputs(count):
+def roundup_inputs(count,topic_count=4):
     c=candidate('roundup','Tour de l’actu en France — actualités du jour','France')
     facts=[];sources=[];topics=[]
-    for i in range(4):
+    for i in range(topic_count):
         source_id=f'topic-{i}'
         fact_id=f'{source_id}:0'
         facts.append({'id':fact_id,'source_id':source_id,'text':' '.join(words('source'+chr(97+i),80))})
         sources.append({'id':source_id,'publisher':'Source fictive','url':f'https://www.rfi.fr/fr/topic/{i}',
                         'language':'fr','published_at':NOW.isoformat()})
         topics.append({'id':source_id,'title':f'Sujet fictif {i}','fact_ids':[fact_id],'source_ids':[source_id]})
-    output_article=france(count=count)
+    output_article=france(count=count,paragraph_count=topic_count)
     output={'titre':c.title,'paragraphes':output_article.paragraphs,
-            'preuves':[[f'topic-{i}:0'] for i in range(4)]}
+            'preuves':[[f'topic-{i}:0'] for i in range(topic_count)]}
     return c,facts,sources,topics,output
 
 
-def test_france_roundup_over_320_words_is_revised_and_never_published_oversized():
-    c,facts,sources,topics,too_long=roundup_inputs(321)
-    _,_,_,_,corrected=roundup_inputs(320)
+def test_france_roundup_over_400_words_is_revised_and_never_published_oversized():
+    c,facts,sources,topics,too_long=roundup_inputs(401)
+    _,_,_,_,corrected=roundup_inputs(400)
     provider=Provider([too_long,corrected])
     result,records=runner.draft(c,facts,sources,provider,[],[],mode='tour_france',topics=topics)
     assert provider.calls==2
-    assert result is not None and result.word_count==320 and len(records)==4
+    assert result is not None and result.word_count==400 and len(records)==4
+
+
+@pytest.mark.parametrize('topic_count',[3,4])
+def test_france_roundup_uses_one_paragraph_per_available_topic_without_padding(topic_count):
+    c,facts,sources,topics,output=roundup_inputs(400,topic_count)
+    packets=[]
+    class CapturingProvider(Provider):
+        def run(self,packet):
+            packets.append(dict(packet))
+            return super().run(packet)
+    provider=CapturingProvider([output])
+    result,records=runner.draft(c,facts,sources,provider,[],[],mode='tour_france',topics=topics)
+    assert result is not None and result.word_count==400 and provider.calls==1
+    assert len(result.paragraphs)==len(records)==topic_count
+    assert {record['id'] for record in records}=={topic['id'] for topic in topics}
+    assert packets[0]['paragraph_min']==packets[0]['paragraph_max']==topic_count
+    assert packets[0]['format_editorial']=='tour_france'
+
+
+@pytest.mark.parametrize('topic_count',[3,4])
+def test_france_roundup_rejects_a_paragraph_that_mixes_two_distinct_topics(topic_count):
+    c,facts,sources,topics,output=roundup_inputs(240,topic_count)
+    mixed={**output,'preuves':[[facts[0]['id'],facts[1]['id']],*output['preuves'][1:]]}
+    errors=[]
+    provider=Provider([mixed,mixed])
+    result,records=runner.draft(c,facts,sources,provider,[],errors,mode='tour_france',topics=topics)
+    assert result is None and records==[] and provider.calls==2
+    assert all('chaque sujet distinct' in error for error in errors)
 
 
 def test_model_packet_uses_readable_fact_refs_and_restores_canonical_roundup_memory():
@@ -237,7 +265,7 @@ def test_known_reference_without_a_matching_paragraph_proof_is_rejected():
     assert any('références techniques' in error for error in errors)
 
 
-@pytest.mark.parametrize('count,paragraph_count',[(80,2),(120,2),(260,3),(420,4),(550,6)])
+@pytest.mark.parametrize('count,paragraph_count',[(80,2),(120,2),(260,3),(420,4),(550,6),(700,7)])
 def test_documented_ordinary_report_is_accepted_without_padding_retry(count,paragraph_count):
     c=candidate('concise','Une découverte scientifique fait avancer les observations astronomiques')
     facts,sources=facts_for(c)
@@ -250,6 +278,57 @@ def test_documented_ordinary_report_is_accepted_without_padding_retry(count,para
     assert result is not None and provider.calls==1 and errors==[]
     assert result.paragraphs==report.paragraphs and result.word_count==count
     assert result.minutes==max(1,round(count/170))
+
+
+@pytest.mark.parametrize('block_count,block_words,shape,count,paragraphs',[
+    (2,60,'bref',120,2),
+    (4,100,'synthese',270,3),
+    (6,160,'analyse',80,2),
+])
+def test_draft_passes_its_evidence_plan_without_enforcing_the_indicated_length(
+        block_count,block_words,shape,count,paragraphs):
+    c=candidate('scopeplan','Une équipe publie des observations scientifiques documentées')
+    facts,sources=facts_for(c)
+    facts=[{**fact,'text':'Depuis '+ ' '.join(words('document'+chr(97+i),block_words-1))}
+           for i,fact in enumerate(facts[:block_count])]
+    report=article('plannedoutput',count=count,paragraph_count=paragraphs)
+    output={'titre':report.title,'paragraphes':report.paragraphs,
+            'preuves':[[facts[i%block_count]['id']] for i in range(paragraphs)]}
+    packets=[]
+    class CapturingProvider(Provider):
+        def run(self,packet):
+            packets.append(dict(packet))
+            return super().run(packet)
+    provider=CapturingProvider([output])
+    errors=[]
+    result,_=runner.draft(c,facts,sources,provider,[],errors)
+    assert result is not None and result.word_count==count and provider.calls==1 and errors==[]
+    packet=packets[0]
+    assert packet['format_editorial']==shape
+    assert packet['evidence_words']==block_count*block_words
+    assert packet['source_names']==[FEED.publisher]  # A single rich newsroom source is sufficient.
+    assert packet['paragraph_min']==2
+    assert 'ni un minimum ni un quota' in packet['objectif_editorial']
+    assert packet['pistes_documentees']['contexte et chronologie']
+    assert all(ref.startswith('PREUVE_') for refs in packet['pistes_documentees'].values() for ref in refs)
+    if shape=='analyse':
+        # A short but useful result remains valid even when more source material exists.
+        assert packet['longueur_indicative_propre_au_sujet']>count
+
+
+@pytest.mark.parametrize('count',[79,701])
+def test_ordinary_draft_keeps_absolute_word_limits_independent_of_its_writing_plan(count):
+    c=candidate('hardlimit','Des chercheurs présentent une observation scientifique étayée')
+    facts,sources=facts_for(c)
+    report=article('boundedoutput',count=max(80,count),paragraph_count=2 if count<100 else 7)
+    paragraphs=report.paragraphs
+    if count==79:
+        paragraphs=[' '.join(paragraphs[0].split()[:-1]),*paragraphs[1:]]
+    output={'titre':report.title,'paragraphes':paragraphs,
+            'preuves':[[facts[i%len(facts)]['id']] for i in range(len(paragraphs))]}
+    provider=Provider([output,output])
+    result,records=runner.draft(c,facts,sources,provider,[],[])
+    assert result is None and records==[] and provider.calls==2
 
 
 def test_live_draft_rejects_repeated_sentences_instead_of_accepting_padding():
@@ -289,7 +368,7 @@ def test_repeated_recoverable_response_failure_never_exceeds_two_editorial_attem
     assert result is None and provider.calls==2
 
 
-@pytest.mark.parametrize('count',[139,321])
+@pytest.mark.parametrize('count',[139,401])
 def test_france_roundup_outside_real_word_limits_is_rejected_after_bounded_retries(count):
     c,facts,sources,topics,output=roundup_inputs(count)
     provider=Provider([output,output])

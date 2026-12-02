@@ -13,7 +13,7 @@ def groq_response(req):
     payload=json.loads(req.content)
     assert payload['model']==MODEL
     assert payload['response_format']['json_schema']['strict'] is True
-    assert payload['max_completion_tokens']==1800
+    assert 1200<=payload['max_completion_tokens']<=3800
     assert req.headers['Authorization']=='Bearer TEST_ONLY'
     return httpx.Response(200,headers={'x-ratelimit-remaining-tokens':'7000'},
         json={'choices':[{'finish_reason':'stop','message':{'content':json.dumps(ARTICLE)}}],
@@ -23,6 +23,148 @@ def test_groq_json_and_usage():
     g=Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(groq_response)),sleeper=lambda x:None)
     assert g.run({'facts':[]})==ARTICLE
     assert g.calls==1 and g.tokens==1234
+
+
+def usage_response(usage, *, result=ARTICLE, finish_reason='stop'):
+    return httpx.Response(200,json={
+        'choices':[{'finish_reason':finish_reason,'message':{'content':json.dumps(result)}}],
+        'usage':usage})
+
+
+def test_groq_records_complete_input_and_output_usage_across_articles_and_history():
+    responses=iter([
+        usage_response({'prompt_tokens':1200,'completion_tokens':40,'total_tokens':1240}),
+        usage_response({'prompt_tokens':300,'completion_tokens':60,'total_tokens':360},
+                       result={'lines':['Fait fictif.','Conséquence fictive.'],
+                               'evidence':[['h1'],['h1']]}),
+    ])
+    groq=Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(lambda _:next(responses))),
+              sleeper=lambda _:None)
+    providers=Providers(groq)
+    assert providers.run({})==ARTICLE
+    assert providers.run_history({})['evidence']==[['h1'],['h1']]
+    stats=providers.usage_stats()
+    assert stats['groq_tokens']==1600
+    assert stats['groq_prompt_tokens']==1500
+    assert stats['groq_completion_tokens']==100
+    assert stats['groq_usage_breakdown_complete'] is True
+    assert stats['groq_usage_breakdown_calls']==stats['groq_requests']==2
+    assert stats['groq_usage_breakdown_missing_calls']==0
+
+
+def test_partial_usage_preserves_known_counts_without_inventing_missing_components():
+    responses=iter([
+        usage_response({'prompt_tokens':1000,'total_tokens':1200}),
+        usage_response({'completion_tokens':70,'total_tokens':270}),
+        usage_response({'prompt_tokens':10,'completion_tokens':5,'total_tokens':15}),
+    ])
+    providers=Providers(Groq('TEST_ONLY',httpx.Client(
+        transport=httpx.MockTransport(lambda _:next(responses))),sleeper=lambda _:None))
+    for _ in range(3):assert providers.run({})==ARTICLE
+    stats=providers.usage_stats()
+    assert stats['groq_tokens']==1485
+    assert stats['groq_prompt_tokens']==1010
+    assert stats['groq_completion_tokens']==75
+    assert stats['groq_usage_breakdown_complete'] is False
+    assert stats['groq_usage_breakdown_calls']==1
+    assert stats['groq_usage_breakdown_missing_calls']==2
+
+
+@pytest.mark.parametrize('usage,prompt,completion,total,complete',[
+    (None,0,0,0,False),
+    ([],0,0,0,False),
+    ('SECRET_DO_NOT_LOG',0,0,0,False),
+    ({},0,0,0,False),
+    ({'prompt_tokens':1000,'completion_tokens':234},1000,234,0,False),
+    ({'total_tokens':1234},0,0,1234,False),
+    ({'prompt_tokens':1000,'completion_tokens':200,'total_tokens':1234},1000,200,1234,False),
+    ({'prompt_tokens':1000,'completion_tokens':'234','total_tokens':1234},1000,0,1234,False),
+    ({'prompt_tokens':False,'completion_tokens':1.25,'total_tokens':True},0,0,0,False),
+    ({'prompt_tokens':-10,'completion_tokens':10**9,'total_tokens':100000},0,0,0,False),
+    ({'prompt_tokens':{'debug':'SECRET_DO_NOT_LOG'},
+      'completion_tokens':['PRIVATE_SOURCE_DO_NOT_LOG'],'total_tokens':'1234'},0,0,0,False),
+    ({'prompt_tokens':0,'completion_tokens':0,'total_tokens':0},0,0,0,True),
+])
+def test_absent_or_malformed_usage_does_not_break_content_or_claim_complete_counts(
+        usage,prompt,completion,total,complete,capsys):
+    providers=Providers(Groq('PRIVATE_KEY_DO_NOT_LOG',httpx.Client(transport=httpx.MockTransport(
+        lambda _:usage_response(usage)))))
+    assert providers.run({'facts':['PRIVATE_SOURCE_DO_NOT_LOG']})==ARTICLE
+    stats=providers.usage_stats()
+    assert stats['groq_prompt_tokens']==prompt
+    assert stats['groq_completion_tokens']==completion
+    assert stats['groq_tokens']==total
+    assert stats['groq_usage_breakdown_complete'] is complete
+    assert stats['groq_usage_breakdown_calls']==int(complete)
+    assert stats['groq_usage_breakdown_missing_calls']==int(not complete)
+    public=json.dumps(stats)+' '.join(providers.errors)+capsys.readouterr().out
+    assert 'SECRET_DO_NOT_LOG' not in public
+    assert 'PRIVATE_SOURCE_DO_NOT_LOG' not in public
+    assert 'PRIVATE_KEY_DO_NOT_LOG' not in public
+
+
+def test_truncated_generation_still_counts_its_reported_usage():
+    providers=Providers(Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(
+        lambda _:usage_response({'prompt_tokens':600,'completion_tokens':400,'total_tokens':1000},
+                                finish_reason='length')))))
+    with pytest.raises(AiError):providers.run({})
+    stats=providers.usage_stats()
+    assert stats['groq_tokens']==1000
+    assert stats['groq_prompt_tokens']==600 and stats['groq_completion_tokens']==400
+    assert stats['groq_usage_breakdown_complete'] is True
+    assert stats['groq_usage_breakdown_calls']==1
+
+
+def test_http_error_usage_is_numeric_only_and_is_counted_once(capsys):
+    def respond(_):
+        return httpx.Response(400,json={
+            'error':{'code':'json_validate_failed','message':'SECRET_DO_NOT_LOG',
+                     'failed_generation':'PRIVATE_SOURCE_DO_NOT_LOG'},
+            'usage':{'prompt_tokens':100,'completion_tokens':50,'total_tokens':150,
+                     'debug':'PRIVATE_KEY_DO_NOT_LOG'}})
+    providers=Providers(Groq('PRIVATE_KEY_DO_NOT_LOG',httpx.Client(transport=httpx.MockTransport(respond))))
+    with pytest.raises(AiError):providers.run({'facts':['PRIVATE_SOURCE_DO_NOT_LOG']})
+    stats=providers.usage_stats()
+    assert stats['groq_tokens']==150
+    assert stats['groq_prompt_tokens']==100 and stats['groq_completion_tokens']==50
+    assert stats['groq_usage_breakdown_complete'] is True
+    assert stats['groq_usage_breakdown_calls']==1
+    public=json.dumps(stats)+' '.join(providers.errors)+capsys.readouterr().out
+    assert 'SECRET_DO_NOT_LOG' not in public
+    assert 'PRIVATE_SOURCE_DO_NOT_LOG' not in public
+    assert 'PRIVATE_KEY_DO_NOT_LOG' not in public
+
+
+@pytest.mark.parametrize('failure',['network','rate_limit'])
+def test_retry_without_usage_keeps_the_run_breakdown_incomplete(failure):
+    attempts=[]
+    def respond(req):
+        attempts.append(req)
+        if len(attempts)==1:
+            if failure=='network':raise httpx.ReadTimeout('SECRET_DO_NOT_LOG',request=req)
+            return httpx.Response(429,headers={'retry-after':'2'})
+        return usage_response({'prompt_tokens':100,'completion_tokens':20,'total_tokens':120})
+    providers=Providers(Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(respond)),
+                             sleeper=lambda _:None))
+    if failure=='network':
+        with pytest.raises(AiError):providers.run({})
+    assert providers.run({})==ARTICLE
+    stats=providers.usage_stats()
+    assert stats['groq_tokens']==120
+    assert stats['groq_prompt_tokens']==100 and stats['groq_completion_tokens']==20
+    assert stats['groq_usage_breakdown_complete'] is False
+    assert stats['groq_usage_breakdown_calls']==1
+    assert stats['groq_usage_breakdown_missing_calls']==1
+    assert stats['groq_requests']==2
+
+
+def test_no_groq_calls_have_a_complete_zero_usage_breakdown():
+    for providers in (Providers(),Providers(Groq('TEST_ONLY',httpx.Client(
+            transport=httpx.MockTransport(lambda _:pytest.fail('No request expected')))))):
+        stats=providers.usage_stats()
+        assert stats['groq_tokens']==stats['groq_prompt_tokens']==stats['groq_completion_tokens']==0
+        assert stats['groq_usage_breakdown_complete'] is True
+        assert stats['groq_usage_breakdown_calls']==stats['groq_usage_breakdown_missing_calls']==0
 
 def test_groq_rate_limit_waits_then_recovers():
     seen=[]
@@ -77,7 +219,9 @@ def test_cloudflare_schema_follows_editorial_mode_without_mutating_default():
     cf=Cloudflare('a'*32,'TEST_ONLY',client=httpx.Client(transport=httpx.MockTransport(respond)))
     assert len(cf.run({'mode_editorial':'tour_france'})['paragraphes'])==4
     assert len(cf.run({'mode_editorial':'article'})['paragraphes'])==2
-    for schema,(minimum,maximum) in zip(schemas,[(4,4),(2,6)]):
+    assert len(cf.run({'mode_editorial':'tour_france','paragraph_min':3})['paragraphes'])==3
+    assert len(cf.run({'mode_editorial':'article','paragraph_max':9})['paragraphes'])==2
+    for schema,(minimum,maximum) in zip(schemas,[(4,4),(2,7),(3,3),(2,9)]):
         for key in ('paragraphes','preuves'):
             assert schema['properties'][key]['minItems']==minimum
             assert schema['properties'][key]['maxItems']==maximum
@@ -150,7 +294,9 @@ def test_groq_schema_follows_editorial_mode_without_mutating_default():
     g=Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(respond)),sleeper=lambda _:None)
     g.run({'mode_editorial':'tour_france'})
     g.run({'mode_editorial':'article'})
-    for schema,(minimum,maximum) in zip(schemas,[(4,4),(2,6)]):
+    g.run({'mode_editorial':'tour_france','paragraph_min':3})
+    g.run({'mode_editorial':'article','paragraph_max':9})
+    for schema,(minimum,maximum) in zip(schemas,[(4,4),(2,7),(3,3),(2,9)]):
         for key in ('paragraphes','preuves'):
             assert schema['properties'][key]['minItems']==minimum
             assert schema['properties'][key]['maxItems']==maximum
@@ -158,13 +304,27 @@ def test_groq_schema_follows_editorial_mode_without_mutating_default():
 
 
 @pytest.mark.parametrize('packet,expected_tokens',[
-    ({},1800),
-    ({'evidence_words':349,'source_names':['Source A']},1200),
-    ({'evidence_words':350,'source_names':['Source A']},1800),
-    ({'evidence_words':749,'source_names':['Source A','Source B']},1800),
-    ({'evidence_words':750,'source_names':['Source A','Source B']},2200),
-    ({'evidence_words':1000,'source_names':['Source A']},1800),
-    ({'mode_editorial':'tour_france','evidence_words':300,'source_names':['Source A','Source B']},1800),
+    ({},2800),
+    ({'evidence_words':349,'source_names':['Source A']},1800),
+    ({'evidence_words':350,'source_names':['Source A']},2800),
+    ({'evidence_words':799,'source_names':['Source A','Source B']},2800),
+    ({'evidence_words':800,'source_names':['Source A','Source B']},3800),
+    ({'evidence_words':1000,'source_names':['Source A']},3800),
+    ({'evidence_words':True},2800),
+    ({'evidence_words':False},2800),
+    ({'mode_editorial':'tour_france','evidence_words':300,'source_names':['Source A','Source B']},2600),
+    ({'output_token_budget':-100},1200),
+    ({'output_token_budget':1199},1200),
+    ({'output_token_budget':1200},1200),
+    ({'output_token_budget':2500,'evidence_words':1000},2500),
+    ({'output_token_budget':3800},3800),
+    ({'output_token_budget':3801},3800),
+    ({'output_token_budget':True},2800),
+    ({'output_token_budget':False},2800),
+    ({'output_token_budget':'3800'},2800),
+    ({'output_token_budget':3800.0},2800),
+    ({'output_token_budget':None},2800),
+    ({'output_token_budget':1200,'mode_editorial':'tour_france'},1200),
 ])
 def test_completion_budget_matches_available_evidence_in_both_providers(packet,expected_tokens):
     requests=[]
@@ -177,12 +337,34 @@ def test_completion_budget_matches_available_evidence_in_both_providers(packet,e
     def cloudflare_respond(req):
         payload=json.loads(req.content)
         requests.append(payload)
-        assert payload['max_tokens']==expected_tokens
+        # Keep Cloudflare's existing constructor ceiling even when the shared
+        # editorial profile permits a larger Groq completion.
+        assert payload['max_tokens']==min(3300,expected_tokens)
         return httpx.Response(200,json={'success':True,'result':{'response':ARTICLE}})
     groq=Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(groq_respond)),sleeper=lambda _:None)
     cloudflare=Cloudflare('a'*32,'TEST_ONLY',client=httpx.Client(transport=httpx.MockTransport(cloudflare_respond)))
     assert groq.run(packet)==ARTICLE and cloudflare.run(packet)==ARTICLE
     assert len(requests)==2
+
+
+@pytest.mark.parametrize('maximum',[True,False,1,10,'9',9.0,None])
+def test_invalid_paragraph_profile_uses_bounded_provider_schema(maximum):
+    def groq_respond(req):
+        schema=json.loads(req.content)['response_format']['json_schema']['schema']
+        for key in ('paragraphes','preuves'):
+            assert schema['properties'][key]['minItems']==2
+            assert schema['properties'][key]['maxItems']==7
+        return groq_response(req)
+    def cloudflare_respond(req):
+        schema=json.loads(req.content)['response_format']['json_schema']
+        for key in ('paragraphes','preuves'):
+            assert schema['properties'][key]['minItems']==2
+            assert schema['properties'][key]['maxItems']==7
+        return httpx.Response(200,json={'success':True,'result':{'response':ARTICLE}})
+    packet={'paragraph_max':maximum}
+    groq=Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(groq_respond)),sleeper=lambda _:None)
+    cloudflare=Cloudflare('a'*32,'TEST_ONLY',client=httpx.Client(transport=httpx.MockTransport(cloudflare_respond)))
+    assert groq.run(packet)==ARTICLE and cloudflare.run(packet)==ARTICLE
 
 
 def test_recovered_rate_limit_and_numeric_headers_remain_visible_in_diagnostics():

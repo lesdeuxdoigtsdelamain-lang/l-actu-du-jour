@@ -1,6 +1,6 @@
 name: Publier le journal quotidien
 on:
-  # Marked releases can rewrite today's edition with the concise editorial policy.
+  # Marked releases can explicitly revise recent editions from their sources.
   # Reviewed content corrections can be redeployed while retaining healthy articles.
   push:
     branches: [main]
@@ -20,6 +20,10 @@ on:
         description: "Archives à corriger (YYYY-MM-DD,YYYY-MM-DD), sept derniers jours"
         type: string
         default: ''
+      rewrite_recent:
+        description: "Revoir les deux dernières éditions depuis leurs sources (maintenance explicite)"
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -60,9 +64,12 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           FORCE_REFRESH: ${{ inputs.force_refresh || false }}
           REWRITE_CONCISE: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[refresh concise]') }}
+          REWRITE_RECENT: ${{ inputs.rewrite_recent || (github.event_name == 'push' && contains(github.event.head_commit.message, '[rewrite recent]')) }}
           REPAIR_DATES: ${{ inputs.repair_dates || (github.event_name == 'push' && contains(github.event.head_commit.message, '[repair editions]') && '2026-11-19,2026-11-20') || '' }}
         run: |
-          if [ "$REWRITE_CONCISE" = "true" ]; then
+          if [ "$REWRITE_RECENT" = "true" ]; then
+            python -m generator.app.revise --recent 2 --site site/v2
+          elif [ "$REWRITE_CONCISE" = "true" ]; then
             python -m generator.app.main --force --rewrite-today --output site/v2
           elif [ -n "$REPAIR_DATES" ]; then
             python -m generator.app.main --force --repair-dates "$REPAIR_DATES" --output site/v2
@@ -71,12 +78,12 @@ jobs:
           else
             python -m generator.app.main --output site/v2
           fi
-      - name: Update serious alerts and the short historical note
+      - name: Update serious alerts and prepare the next historical date
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: python -m generator.app.extras --site site/v2
+        run: python -m generator.app.extras --prepare-next-day --site site/v2
       - name: Publish the reviewed daily hadith without an AI call
         run: python -m generator.app.hadith --site site/v2
       - name: Publish the reviewed daily Islamic portrait without an AI call

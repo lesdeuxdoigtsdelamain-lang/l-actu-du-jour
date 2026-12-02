@@ -1,0 +1,96 @@
+{
+  "$defs": {
+    "ExtraSource": {
+      "additionalProperties": false,
+      "properties": {
+        "publisher": {
+          "maxLength": 90,
+          "minLength": 2,
+          "title": "Publisher",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "publisher",
+        "url"
+      ],
+      "title": "ExtraSource",
+      "type": "object"
+    },
+    "HistoricalNote": {
+      "additionalProperties": false,
+      "properties": {
+        "edition_date": {
+          "format": "date",
+          "title": "Edition Date",
+          "type": "string"
+        },
+        "event_date": {
+          "format": "date",
+          "title": "Event Date",
+          "type": "string"
+        },
+        "lines": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 10,
+          "minItems": 2,
+          "title": "Lines",
+          "type": "array"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/ExtraSource"
+          },
+          "maxItems": 5,
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "edition_date",
+        "event_date",
+        "lines",
+        "sources"
+      ],
+      "title": "HistoricalNote",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Independent v1.0.5 contract: prepared dates must never leak into extras.",
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "updated_at": {
+      "format": "date-time",
+      "title": "Updated At",
+      "type": "string"
+    },
+    "history": {
+      "items": {
+        "$ref": "#/$defs/HistoricalNote"
+      },
+      "maxItems": 2,
+      "minItems": 1,
+      "title": "History",
+      "type": "array"
+    }
+  },
+  "required": [
+    "updated_at",
+    "history"
+  ],
+  "title": "PreparedHistory",
+  "type": "object"
+}

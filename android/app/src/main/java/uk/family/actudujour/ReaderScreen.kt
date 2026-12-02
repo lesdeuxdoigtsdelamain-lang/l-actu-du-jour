@@ -54,6 +54,7 @@ fun ReaderApp(model:NewsViewModel,onBrowser:(String)->Unit,onFullScreen:(Boolean
     val all by model.editions.collectAsState()
     val read by model.readIds.collectAsState()
     val extras by model.extras.collectAsState()
+    val preparedHistory by model.preparedHistory.collectAsState()
     val hadith by model.hadith.collectAsState()
     val portraits by model.portraits.collectAsState()
     val alerts = activeAlerts(extras, model.clock.value)
@@ -63,7 +64,14 @@ fun ReaderApp(model:NewsViewModel,onBrowser:(String)->Unit,onFullScreen:(Boolean
     var options by remember { mutableStateOf(false) }
     var full by remember { mutableStateOf(false) }
     val chosen=all.firstOrNull {it.date==chosenDate} ?: all.firstOrNull()
+    val selectedArchive=chosenDate?.takeIf { it==chosen?.date }
     val supplementDay=supplementDate(chosenDate,chosen?.date,today)
+    val supplements=remember(extras,preparedHistory,hadith,portraits,supplementDay,today,selectedArchive) {
+        selectSupplements(extras,hadith,portraits,model.repo.reviewedHadiths,
+            model.repo.reviewedPortraits,supplementDay,today,allowDatedFallback=selectedArchive==null,
+            preparedHistory=preparedHistory)
+    }
+    val readingMinutes=remember(chosen,supplements) { estimatedReadingMinutes(chosen,supplements) }
     val article=chosen?.articles?.firstOrNull { it.id==chosenArticle }
     val back:()->Unit={ chosenArticle=null; full=false;onFullScreen(false) }
 
@@ -140,7 +148,7 @@ fun ReaderApp(model:NewsViewModel,onBrowser:(String)->Unit,onFullScreen:(Boolean
                         item {
                             LazyRow(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
                                 item {
-                                    FilterChip(selected=chosenDate==null,onClick={chosenDate=null},
+                                    FilterChip(selected=selectedArchive==null,onClick={chosenDate=null},
                                         label={Text("Aujourd'hui")})
                                 }
                                 items(all.filter { it.date!=today.toString() },key={it.id}) { e ->
@@ -155,12 +163,14 @@ fun ReaderApp(model:NewsViewModel,onBrowser:(String)->Unit,onFullScreen:(Boolean
                             Text(if(chosen.date==today.toString())"Votre journal du jour"
                                 else "Édition du ${niceDate(chosen.date)}",
                                 style=MaterialTheme.typography.titleLarge,fontWeight=FontWeight.Medium)
-                            Text("${chosen.articles.size} articles · ${chosen.minutes} min de lecture",
+                            Text("${chosen.articles.size} actualités · lecture estimée : $readingMinutes min",
+                                color=MaterialTheme.colorScheme.onSurfaceVariant)
+                            Text("Articles et rubriques compris",style=MaterialTheme.typography.bodySmall,
                                 color=MaterialTheme.colorScheme.onSurfaceVariant)
                             if(chosen.status=="partielle") Text("Édition partielle : seules les actualités assez documentées ont été retenues.",
                                 style=MaterialTheme.typography.bodySmall)
                             if(chosen.date!=today.toString()) Text(
-                                if(chosenDate==null)"Dernière édition disponible. Le journal d'aujourd'hui est attendu."
+                                if(selectedArchive==null)"Dernière édition disponible. Le journal d'aujourd'hui est attendu."
                                 else "Vous consultez une édition archivée.",
                                 style=MaterialTheme.typography.bodySmall)
                         }
@@ -184,17 +194,32 @@ fun ReaderApp(model:NewsViewModel,onBrowser:(String)->Unit,onFullScreen:(Boolean
                             }
                         }
                     }
-                    val note=historyFor(extras,supplementDay,today)
-                    if(note!=null) item(key="history-${note.editionDate}") {
-                        HistoryCard(note,model.font.value,onBrowser)
+                    item(key="history-section") {
+                        val note=supplements.history
+                        if(note!=null) HistoryCard(note,model.font.value,onBrowser,
+                            notice=if(note.editionDate!=supplementDay)
+                                "La note du jour est attendue. Voici la dernière note disponible." else null)
+                        else MissingSupplementCard("Ce jour-là",supplementDay,
+                            historyFetchState(model.extrasFetchState.value,model.preparedHistoryFetchState.value),
+                            selectedArchive!=null) { model.refreshExtras(forceSupplements=true) }
                     }
-                    val dailyHadith=hadithFor(hadith,supplementDay,today)
-                    if(dailyHadith!=null) item(key="hadith-${dailyHadith.editionDate}") {
-                        HadithCard(dailyHadith,model.font.value,onBrowser)
+                    item(key="hadith-section") {
+                        val dailyHadith=supplements.hadith
+                        if(dailyHadith!=null) HadithCard(dailyHadith,model.font.value,onBrowser,
+                            notice=if(dailyHadith.editionDate!=supplementDay)
+                                "Le hadith du jour est attendu. Voici le dernier disponible." else null)
+                        else MissingSupplementCard("Hadith du jour",supplementDay,model.hadithFetchState.value,
+                            selectedArchive!=null) { model.refreshExtras(forceSupplements=true) }
                     }
-                    val portrait=portraitFor(portraits,supplementDay,today)
-                    if(portrait!=null) item(key="portrait-${portrait.editionDate}") {
-                        PortraitCard(portrait,model.font.value,onBrowser)
+                    item(key="portrait-section") {
+                        val portrait=supplements.portrait
+                        if(portrait!=null) PortraitCard(portrait,model.font.value,onBrowser,
+                            notice=if(portrait.editionDate!=supplementDay)
+                                "Le portrait du jour est attendu. Voici le dernier disponible." else null)
+                        else MissingSupplementCard("Une figure de l’islam",supplementDay,
+                            model.portraitsFetchState.value,selectedArchive!=null) {
+                            model.refreshExtras(forceSupplements=true)
+                        }
                     }
                     if(model.message.value.isNotBlank()) item {
                         Text(model.message.value,style=MaterialTheme.typography.bodySmall,
@@ -228,11 +253,36 @@ private fun UrgentCard(alert:BreakingAlert,font:Float,onBrowser:(String)->Unit) 
 }
 
 @Composable
-private fun HistoryCard(note:HistoryNote,font:Float,onBrowser:(String)->Unit) {
+private fun MissingSupplementCard(title:String,date:String,state:SupplementFetchState,
+    archived:Boolean,onRetry:()->Unit) {
+    Surface(shape=RoundedCornerShape(12.dp),tonalElevation=1.dp) {
+        Column(Modifier.fillMaxWidth().padding(18.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
+            Text(title,style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.Bold,
+                color=MaterialTheme.colorScheme.primary)
+            Text(niceDate(date),style=MaterialTheme.typography.labelMedium,
+                color=MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(when(state) {
+                SupplementFetchState.Loading -> "Chargement de la rubrique…"
+                SupplementFetchState.Failed -> "La rubrique n’a pas pu être actualisée. Tu peux réessayer."
+                else -> if(archived) "Cette rubrique n’est pas disponible pour cette date."
+                    else "La rubrique du jour n’est pas encore disponible."
+            },style=MaterialTheme.typography.bodyMedium)
+            TextButton(onClick=onRetry,enabled=state!=SupplementFetchState.Loading,
+                contentPadding=PaddingValues(horizontal=0.dp,vertical=4.dp)) { Text("Actualiser") }
+        }
+    }
+}
+
+@Composable
+private fun HistoryCard(note:HistoryNote,font:Float,onBrowser:(String)->Unit,notice:String?=null) {
     Surface(shape=RoundedCornerShape(12.dp),tonalElevation=1.dp) {
         Column(Modifier.fillMaxWidth().padding(18.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
             Text("Ce jour-là",style=MaterialTheme.typography.titleMedium,
                 fontWeight=FontWeight.Bold,color=MaterialTheme.colorScheme.primary)
+            Text(niceDate(note.editionDate),style=MaterialTheme.typography.labelMedium,
+                color=MaterialTheme.colorScheme.onSurfaceVariant)
+            if(notice!=null) Text(notice,style=MaterialTheme.typography.bodySmall,
+                color=MaterialTheme.colorScheme.onSurfaceVariant)
             Text(LocalDate.parse(note.eventDate).format(DateTimeFormatter.ofPattern("d MMMM yyyy",fr)),
                 fontSize=(20*font).sp,lineHeight=(26*font).sp,fontWeight=FontWeight.SemiBold)
             Text(note.lines.joinToString("\n"),fontSize=(16*font).sp,lineHeight=(24*font).sp)
@@ -247,12 +297,14 @@ private fun HistoryCard(note:HistoryNote,font:Float,onBrowser:(String)->Unit) {
 }
 
 @Composable
-private fun HadithCard(note:HadithNote,font:Float,onBrowser:(String)->Unit) {
+private fun HadithCard(note:HadithNote,font:Float,onBrowser:(String)->Unit,notice:String?=null) {
     Surface(shape=RoundedCornerShape(12.dp),tonalElevation=1.dp) {
         Column(Modifier.fillMaxWidth().padding(18.dp),verticalArrangement=Arrangement.spacedBy(10.dp)) {
             Text("Hadith du jour",style=MaterialTheme.typography.titleMedium,
                 fontWeight=FontWeight.Bold,color=MaterialTheme.colorScheme.primary)
             Text(niceDate(note.editionDate),style=MaterialTheme.typography.labelMedium,
+                color=MaterialTheme.colorScheme.onSurfaceVariant)
+            if(notice!=null) Text(notice,style=MaterialTheme.typography.bodySmall,
                 color=MaterialTheme.colorScheme.onSurfaceVariant)
             Text(note.arabic,modifier=Modifier.fillMaxWidth(),fontSize=(23*font).sp,
                 lineHeight=(38*font).sp,textAlign=TextAlign.Right,
@@ -284,12 +336,14 @@ private fun HadithCard(note:HadithNote,font:Float,onBrowser:(String)->Unit) {
 }
 
 @Composable
-private fun PortraitCard(note:PortraitNote,font:Float,onBrowser:(String)->Unit) {
+private fun PortraitCard(note:PortraitNote,font:Float,onBrowser:(String)->Unit,notice:String?=null) {
     Surface(shape=RoundedCornerShape(12.dp),tonalElevation=1.dp) {
         Column(Modifier.fillMaxWidth().padding(18.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
             Text("Une figure de l’islam",style=MaterialTheme.typography.titleMedium,
                 fontWeight=FontWeight.Bold,color=MaterialTheme.colorScheme.primary)
             Text(niceDate(note.editionDate),style=MaterialTheme.typography.labelMedium,
+                color=MaterialTheme.colorScheme.onSurfaceVariant)
+            if(notice!=null) Text(notice,style=MaterialTheme.typography.bodySmall,
                 color=MaterialTheme.colorScheme.onSurfaceVariant)
             Text(note.nameFr,fontSize=(20*font).sp,lineHeight=(27*font).sp,fontWeight=FontWeight.SemiBold)
             Text(note.nameAr,modifier=Modifier.fillMaxWidth(),fontSize=(20*font).sp,

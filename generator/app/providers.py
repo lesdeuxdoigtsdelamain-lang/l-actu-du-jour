@@ -31,6 +31,9 @@ class Groq:
         self.clock=clock
         self.calls=0
         self.tokens=0
+        self.prompt_tokens=0
+        self.completion_tokens=0
+        self.usage_breakdown_calls=0
         self.next_call=0.
         self.remaining=None
         self.rate_limits={}
@@ -65,6 +68,32 @@ class Groq:
             except (ValueError,TypeError):continue
             if number>=0:self.rate_limits[key]=number
         self.remaining=self.rate_limits.get('tokens_remaining_per_minute')
+
+    def _read_usage(self,response):
+        """Retain only bounded numeric usage, including for failed generations.
+
+        Missing values remain unknown, never inferred from the returned prose.
+        A complete split requires both components and a matching reported total;
+        the public completeness counters also include attempts without a response.
+        """
+        if len(response.content)>160000:return
+        try:body=response.json()
+        except ValueError:return
+        usage=body.get('usage') if isinstance(body,dict) else None
+        if not isinstance(usage,dict):return
+        def count(name):
+            value=usage.get(name)
+            # bool is an int subclass, but is not a provider token count.
+            return value if type(value) is int and 0<=value<100000 else None
+        total=count('total_tokens')
+        prompt=count('prompt_tokens')
+        completion=count('completion_tokens')
+        if total is not None:self.tokens+=total
+        if prompt is not None:self.prompt_tokens+=prompt
+        if completion is not None:self.completion_tokens+=completion
+        if (total is not None and prompt is not None and completion is not None
+                and prompt+completion==total):
+            self.usage_breakdown_calls+=1
 
     @staticmethod
     def _error_details(response):
@@ -117,6 +146,7 @@ class Groq:
             except httpx.HTTPError:
                 raise self._failure('Groq: erreur réseau',retryable=True,category='transient') from None
             self._read_limits(r.headers)
+            self._read_usage(r)
             # Allow fast successive requests when the documented token budget permits;
             # otherwise allow a full minute for the bucket to recover.
             self.next_call=self.clock()+(60 if self.remaining is None or self.remaining<estimated else 5)
@@ -151,9 +181,6 @@ class Groq:
             if len(r.content)>160000:raise self._failure('Groq: réponse trop volumineuse',category='invalid_response')
             try:
                 body=r.json()
-                usage=body.get('usage',{})
-                total=usage.get('total_tokens',0)
-                if isinstance(total,int) and 0<total<100000:self.tokens+=total
                 choice=body['choices'][0]
                 if choice.get('finish_reason')!='stop':
                     raise self._failure('Groq: réponse incomplète',retryable=True,category='invalid_response')
@@ -188,6 +215,13 @@ class Providers:
         return {'calls':self.calls,'neurons':round(self.usage_neurons,2),
                 'groq_requests':self.groq.calls if self.groq else 0,
                 'groq_tokens':self.groq.tokens if self.groq else 0,
+                'groq_prompt_tokens':self.groq.prompt_tokens if self.groq else 0,
+                'groq_completion_tokens':self.groq.completion_tokens if self.groq else 0,
+                'groq_usage_breakdown_complete':(self.groq is None
+                    or self.groq.usage_breakdown_calls==self.groq.calls),
+                'groq_usage_breakdown_calls':self.groq.usage_breakdown_calls if self.groq else 0,
+                'groq_usage_breakdown_missing_calls':(self.groq.calls-self.groq.usage_breakdown_calls
+                    if self.groq else 0),
                 'cloudflare_requests':self.cloudflare.calls if self.cloudflare else 0,
                 'providers':list(self.active),'disabled_providers':sorted(self.disabled),
                 'limits':{'writer_calls':self.max_calls,'groq_calls':MAX_CALLS,

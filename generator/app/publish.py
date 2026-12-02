@@ -12,7 +12,7 @@ def atomic(path,raw):
     tmp.write_bytes(raw)
     os.replace(tmp,path)
 
-def put(site:Path,edition:Edition,now:datetime):
+def put(site:Path,edition:Edition,now:datetime, *, prune=True):
     raw=(edition.model_dump_json(indent=2)+'\n').encode()
     path=f'editions/{edition.edition_date}.json'
     atomic(site/path,raw)
@@ -22,9 +22,9 @@ def put(site:Path,edition:Edition,now:datetime):
     for old in (site/'editions').glob('*.json'):
         try: day=edition.edition_date.__class__.fromisoformat(old.stem)
         except ValueError: continue
-        if day<cutoff:old.unlink()
+        if prune and day<cutoff:old.unlink()
     manifests=[]
-    for current in sorted((site/'editions').glob('*.json'),reverse=True):
+    for current in sorted((site/'editions').glob('*.json'),reverse=True)[:7]:
         data=current.read_bytes()
         e=Edition.model_validate_json(data)
         manifests.append(Manifest(date=e.edition_date,path=f'editions/{current.name}',
@@ -43,6 +43,10 @@ def validate(site:Path, *, _include_versioned=True):
     if extras.exists():
         from .extras import Extras
         Extras.model_validate_json(extras.read_bytes())
+    prepared = site / 'history-ready.json'
+    if prepared.exists():
+        from .extras import PreparedHistory
+        PreparedHistory.model_validate_json(prepared.read_bytes())
     hadith = site / 'hadith.json'
     if hadith.exists():
         from .hadith import HadithFeed

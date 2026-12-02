@@ -5,8 +5,9 @@ import json
 import pytest
 from pydantic import ValidationError
 
-from generator.app.extras import (ExtraSource, Extras, HistoricalNote, UrgentAlert, compact_history,
-    historical_note, load_history_event, reviewed_note, select_alerts, severe_kind, update_extras)
+from generator.app.extras import (ExtraSource, Extras, HistoricalNote, PreparedHistory, UrgentAlert,
+    cached_prepared_history, compact_history, historical_note, history_context, load_history_event,
+    reviewed_note, select_alerts, severe_kind, update_extras)
 from generator.app.ingest import Candidate
 from generator.app.sources import Feed
 
@@ -269,7 +270,9 @@ def test_cached_legacy_history_is_compacted_without_spending_another_attempt(tmp
 
 def test_calendar_loader_checks_year_sources_and_context_before_generation():
     page = {'title': 'Laboratoire expérimental de Portville',
-            'extract': ' '.join(LINES),
+            'extract': ('En 1960, le laboratoire expérimental de Portville a ouvert ses portes pour réunir '
+                        'les chercheurs de plusieurs instituts, avec des salles communes, des instruments '
+                        'partagés et un programme de formation destiné aux techniciens des équipes.'),
             'content_urls': {'desktop': {'page': SOURCE.url}}}
     class Calendar:
         def get(self, url, limit):
@@ -292,3 +295,173 @@ def test_history_prunes_to_seven_days_and_invalid_cache_is_optional(tmp_path):
     (tmp_path / 'extras.json').write_text(Extras(updated_at=NOW - timedelta(days=7), history=[old]).model_dump_json())
     result = update_extras(tmp_path, NOW, [], alerts_only=True, collector=no_feed)
     assert result.history == []
+
+
+@pytest.mark.parametrize('relative', ["l’an précédent", "l'année suivante", 'la veille',
+                                     'le lendemain', 'deux ans plus tôt', '3 mois plus tard'])
+def test_history_requires_absolute_chronology(relative):
+    result = output()
+    result['lines'][1] += ' Cela avait eu lieu ' + relative + '.'
+    # Include a numeric phrase in the source so chronology, not number presence,
+    # is the reason for rejection.
+    packet = note_packet()
+    packet['facts'][1]['text'] += ' ' + relative
+    with pytest.raises(ValueError, match='absolute historical dates'):
+        historical_note(result, packet, [SOURCE])
+
+
+def test_history_context_ignores_generic_entities_and_other_periods():
+    summary = 'Le laboratoire expérimental de Portville ouvre ses portes aux chercheurs.'
+    relevant = ('En 1960, le laboratoire expérimental de Portville ouvre ses portes aux chercheurs '
+                'de plusieurs instituts réunis autour de nouveaux instruments communs.')
+    extract = ('Portville est la capitale du pays et possède une rivière. '
+               'Le laboratoire expérimental de Portville change de directeur en 1987. ' + relevant)
+    assert history_context(extract, summary, 1960) == relevant
+    assert history_context(extract, summary, 1961) == ''
+
+
+def dated_loader(day):
+    packet = note_packet()
+    packet['edition_date'] = str(day)
+    packet['event_date'] = str(day.replace(year=1960))
+    packet['facts'][0]['text'] = f'{day.day} {day.month} 1960 : ' + LINES[0]
+    return packet, [SOURCE]
+
+
+def test_next_day_is_prepared_separately_and_activated_without_ai(tmp_path, monkeypatch):
+    writer = Writer()
+    first = update_extras(tmp_path, NOW, [], provider=writer, collector=no_feed,
+                          history_loader=dated_loader, prepare_next_day=True)
+    assert writer.calls == 2
+    assert [n.edition_date for n in first.history] == [NOW.date()]
+    ready = PreparedHistory.model_validate_json((tmp_path/'history-ready.json').read_bytes())
+    assert [n.edition_date for n in ready.history] == [NOW.date(), NOW.date()+timedelta(days=1)]
+    # Repeating the evening publication spends no additional request for either
+    # date, even though the most recent persisted marker belongs to tomorrow.
+    update_extras(tmp_path, NOW+timedelta(hours=1), [], provider=writer,
+                  collector=no_feed, history_loader=dated_loader, prepare_next_day=True)
+    assert writer.calls == 2
+    health = json.loads((tmp_path/'extras-health.json').read_text())
+    assert health['history_ai_requests_this_run'] == 0
+    assert {d:r['count'] for d,r in health['history_attempts'].items()} == {
+        '2026-11-25':1, '2026-11-26':1}
+    monkeypatch.setattr('generator.app.providers.configured', lambda:pytest.fail('No AI on promotion'))
+    midnight = NOW.replace(hour=0)+timedelta(days=1)
+    promoted = update_extras(tmp_path, midnight, [], alerts_only=True, collector=no_feed,
+                             history_loader=lambda d:pytest.fail('Prepared data needs no source request'))
+    assert promoted.history[0].edition_date == midnight.date()
+    assert all(n.edition_date <= midnight.date() for n in promoted.history)
+    health = json.loads((tmp_path/'extras-health.json').read_text())
+    assert health['history_state'] == 'prepared' and health['history_ai_requests_this_run'] == 0
+
+
+def test_prepared_contract_rejects_bad_dates_and_future_publication_time(tmp_path):
+    note = HistoricalNote(edition_date=NOW.date()+timedelta(days=1), event_date='1960-11-26',
+                           lines=LINES[:3], sources=[SOURCE])
+    feed = PreparedHistory(updated_at=NOW, history=[note])
+    path = tmp_path/'history-ready.json'
+    path.write_text(feed.model_dump_json())
+    assert cached_prepared_history(path,NOW) == feed
+    with pytest.raises(ValidationError):
+        PreparedHistory(updated_at=NOW-timedelta(days=1),history=[note])
+    with pytest.raises(ValidationError):
+        PreparedHistory(updated_at=NOW,history=[note,note])
+    with pytest.raises(ValidationError):
+        PreparedHistory(updated_at=NOW,history=[])
+    future = feed.model_copy(update={'updated_at': NOW+timedelta(minutes=6)})
+    path.write_text(future.model_dump_json())
+    assert cached_prepared_history(path,NOW) is None
+    with pytest.raises(ValueError):
+        update_extras(tmp_path,NOW,[],alerts_only=True,prepare_next_day=True,collector=no_feed)
+
+
+def test_failed_preparation_keeps_previous_healthy_file(tmp_path):
+    writer = Writer()
+    update_extras(tmp_path,NOW,[],provider=writer,collector=no_feed,
+                  history_loader=dated_loader,prepare_next_day=True)
+    path = tmp_path/'history-ready.json'
+    before = path.read_bytes()
+    # Tomorrow's note becomes today's cached content; another day is prepared,
+    # but a failed generation must not erase that healthy download.
+    later = NOW+timedelta(days=1)
+    failed = Writer(fail=True)
+    result = update_extras(tmp_path,later,[],provider=failed,collector=no_feed,
+                           history_loader=dated_loader,prepare_next_day=True)
+    assert result.history[0].edition_date == later.date()
+    assert failed.calls == 1 and path.read_bytes() == before
+    assert json.loads((tmp_path/'extras-health.json').read_text())['history_ready_state'] == 'unavailable'
+
+
+def test_only_transient_history_failure_gets_one_delayed_retry(tmp_path):
+    from generator.app.cloudflare import AiError
+    class TransientWriter(Writer):
+        def run_history(self,packet):
+            self.calls += 1
+            if self.calls == 1:
+                raise AiError('Synthetic network outage',category='transient',retryable=True)
+            return output()
+    writer=TransientWriter()
+    update_extras(tmp_path,NOW,[],provider=writer,collector=no_feed,history_loader=fixture_loader)
+    update_extras(tmp_path,NOW+timedelta(minutes=10),[],provider=writer,collector=no_feed,history_loader=fixture_loader)
+    assert writer.calls == 1
+    assert json.loads((tmp_path/'extras-health.json').read_text())['history_state']=='retry_deferred'
+    result=update_extras(tmp_path,NOW+timedelta(minutes=31),[],provider=writer,collector=no_feed,history_loader=fixture_loader)
+    assert writer.calls == 2 and len(result.history) == 1
+    update_extras(tmp_path,NOW+timedelta(hours=1),[],provider=writer,collector=no_feed,history_loader=fixture_loader)
+    assert writer.calls == 2
+
+
+def test_transient_history_retry_is_bounded_even_if_provider_stays_down(tmp_path):
+    from generator.app.cloudflare import AiError
+    class Down(Writer):
+        def run_history(self,packet):
+            self.calls+=1
+            raise AiError('Synthetic upstream outage',category='transient',retryable=True,http_status=503)
+    writer=Down()
+    for minutes in (0,31,62,93):
+        update_extras(tmp_path,NOW+timedelta(minutes=minutes),[],provider=writer,
+                      collector=no_feed,history_loader=fixture_loader)
+    assert writer.calls == 2
+    assert json.loads((tmp_path/'extras-health.json').read_text())['history_state']=='attempt_already_used'
+
+
+def test_reviewed_december_notes_replace_cached_mistake_without_ai(tmp_path,monkeypatch):
+    day=datetime(2026,12,2,0,5,tzinfo=timezone.utc)
+    wrong=HistoricalNote(edition_date='2026-12-01',event_date='0800-12-01',
+                          lines=['Un ancien événement est décrit ici avec une chronologie insuffisante.',
+                                 'Ce texte provisoire doit être remplacé par la notice relue.'],sources=[SOURCE])
+    (tmp_path/'extras.json').write_text(Extras(updated_at=day-timedelta(hours=1),history=[wrong]).model_dump_json())
+    monkeypatch.setattr('generator.app.providers.configured',lambda:pytest.fail('Reviewed notes require no AI'))
+    result=update_extras(tmp_path,day,[],alerts_only=True,collector=no_feed)
+    assert [note.event_date for note in result.history] == [date(1942,12,2),date(1955,12,1)]
+    assert all(2<=len(note.lines)<=3 for note in result.history)
+    assert all(source.publisher!='Source de test' for note in result.history for source in note.sources)
+
+
+def test_prepared_history_uses_london_calendar_across_summer_time(tmp_path):
+    summer = datetime(2026,7,1,23,30,tzinfo=timezone.utc)
+    writer = Writer()
+    current = update_extras(tmp_path,summer,[],provider=writer,collector=no_feed,
+                            history_loader=dated_loader,prepare_next_day=True)
+    assert current.history[0].edition_date == date(2026,7,2)
+    ready = PreparedHistory.model_validate_json((tmp_path/'history-ready.json').read_bytes())
+    assert [n.edition_date for n in ready.history] == [date(2026,7,2),date(2026,7,3)]
+    before_midnight = datetime(2026,7,2,22,59,tzinfo=timezone.utc)
+    before = update_extras(tmp_path,before_midnight,[],alerts_only=True,collector=no_feed)
+    assert all(n.edition_date <= date(2026,7,2) for n in before.history)
+    after = update_extras(tmp_path,datetime(2026,7,2,23,0,tzinfo=timezone.utc),[],
+                          alerts_only=True,collector=no_feed)
+    assert after.history[0].edition_date == date(2026,7,3)
+
+
+def test_site_validation_checks_the_optional_prepared_file(tmp_path):
+    from generator.app.publish import validate
+    day=NOW.date()+timedelta(days=1)
+    note=HistoricalNote(edition_date=day,event_date=day.replace(year=1960),lines=LINES[:3],sources=[SOURCE])
+    ready=PreparedHistory(updated_at=NOW,history=[note])
+    target=tmp_path/'history-ready.json'
+    target.write_text(ready.model_dump_json())
+    validate(tmp_path)
+    target.write_text('{malformed')
+    with pytest.raises(ValidationError):
+        validate(tmp_path)

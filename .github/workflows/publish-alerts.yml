@@ -30,7 +30,7 @@ jobs:
         run: python -m generator.app.ci_state restore
       - name: Initialize the versioned publication if this is its first refresh
         run: python -m generator.app.migrate_publication
-      - name: Check recent serious events without any AI call
+      - name: Check serious events and activate prepared history without AI
         # This job intentionally receives no Groq or Cloudflare secret.
         run: python -m generator.app.extras --alerts-only --site site/v2
       - name: Refresh the dated hadith from reviewed Arabic sources without AI

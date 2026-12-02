@@ -1,4 +1,6 @@
-# Installer L'actu du jour — guide simple
+# Installer L'actu du jour — version 1.0.5
+
+Si l'application est déjà installée et que le dépôt fonctionne, passe directement à la rubrique **« Mettre à jour vers la version 1.0.5 »** ci-dessous. Il n'est pas nécessaire de recréer le dépôt, de remplacer les clés ou de souscrire une offre payante pour cette mise à jour.
 
 ## 1. Créer le nouveau dépôt GitHub
 
@@ -42,9 +44,19 @@ Envoie uniquement l'APK via WeTransfer/USB, puis installe-le sur le Galaxy A56. 
 
 Ne télécharge **pas** `app-debug.apk` pour usage quotidien ; les debug sont signés temporairement. Les versions futures seront compilées avec la même clé privée et un `versionCode` plus élevé.
 
-### Mettre à jour vers la version 1.0.4
+### Mettre à jour vers la version 1.0.5
 
-Télécharge le nouvel APK signé et installe-le par-dessus **L'actu du jour** déjà installé. Ne désinstalle pas l'application : ses réglages de lecture et ses éditions locales restent ainsi conservés. La version 1.0.4 affiche les articles concis, le hadith expliqué plus longuement, l'histoire raccourcie et le portrait quotidien. Ouvre ensuite l'application et appuie sur l'icône d'actualisation. Les versions antérieures conservent leurs anciennes éditions ; les nouvelles publications utilisent le flux `/v2/`.
+Après réussite de la compilation signée, télécharge le nouvel APK et installe-le par-dessus **L'actu du jour** déjà installé. Ne désinstalle pas l'application : ses réglages de lecture et ses éditions locales restent ainsi conservés. La version 1.0.5 utilise le code Android 6, le même identifiant, la même clé de signature et le même flux `/v2/`. Ce guide ne confirme pas à lui seul qu'un APK a déjà été compilé ou publié : vérifie le résultat du workflow avant le téléchargement.
+
+Ouvre ensuite l'application et appuie sur l'icône d'actualisation. Les changements sont les suivants :
+
+- La longueur de chaque actualité dépend de ce qu'il faut expliquer et des faits disponibles. Une brève utile reste courte ; un sujet plus documenté peut être développé. Aucun texte ne doit remplir un quota de 150, 300 ou 450 mots.
+- Les trois rubriques **« Ce jour-là »**, **« Hadith du jour »** et **« Une figure de l'islam »** restent présentes dans le fil. Si une rubrique manque, elle affiche son état et propose de réessayer.
+- Les hadiths et portraits vérifiés sont inclus dans l'application. Ils peuvent donc changer à la date du jour, même sans connexion et sans premier téléchargement. Une publication serveur validée pour cette date passe en priorité lorsqu'elle existe.
+- La note historique du lendemain peut être téléchargée la veille. Elle devient lisible à minuit à Londres, y compris hors ligne si elle a été enregistrée. Si elle manque encore, la dernière note disponible conserve sa vraie date, accompagnée d'une indication d'attente ; sans cache utilisable, un état d'indisponibilité apparaît.
+- La durée **« lecture estimée »** comprend les articles et les rubriques affichés. Elle reste une indication ; l'application ne cherche pas à atteindre artificiellement vingt minutes.
+
+Dans la vue **Aujourd'hui**, la date britannique commande les rubriques, même si le journal du soir n'est pas encore publié. Si tu sélectionnes une archive, les rubriques correspondent à cette date précise. Une note future ou ancienne n'est jamais présentée comme une note du jour.
 
 Le workflow **Vérifier les urgences graves** consulte les flux toutes les quinze minutes, sans clé IA. GitHub peut retarder les vérifications. L'application actualise les compléments lorsqu'elle est visible ; cette nouveauté n'ajoute pas de notification d'urgence lorsque l'application est fermée.
 
@@ -52,13 +64,30 @@ Le workflow **Vérifier les urgences graves** consulte les flux toutes les quinz
 
 Dans **Actions → Publier le journal quotidien → Run workflow**, sélectionne `main` et coche `force_refresh` pour recontrôler et compléter l'édition du jour si nécessaire. L'exécution doit générer de vrais articles à partir de sources récupérées et des fournisseurs configurés. Les données existantes sont restaurées avant toute génération.
 
-Si une édition reste partielle, consulte `v2/health.json` et les logs : ils distinguent les sources manquantes, les rejets de qualité, les limites internes et les erreurs des fournisseurs. Un sujet court peut être publié s'il est étayé ; aucune rédaction n'est allongée pour atteindre 300 ou 450 mots. Un workflow vert ne garantit pas six articles : le statut de l'édition et son diagnostic font foi.
+Si une édition reste partielle, consulte `v2/health.json` et les logs : ils distinguent les sources manquantes, les rejets de qualité, les limites internes et les erreurs des fournisseurs. L'objectif est six actualités, sept au maximum. Le contrôle technique accepte 80–700 mots par actualité ; il n'impose pas de minimum supplémentaire selon la richesse du sujet. Le tour de France regroupe trois ou quatre sujets dans autant de paragraphes, sur 140–400 mots au total. Un workflow vert ne garantit pas six articles : le statut de l'édition et son diagnostic font foi.
 
-Une fois **Publish Daily** vert, ouvre l'application et appuie sur l'icône d'actualisation. Les articles seront téléchargés automatiquement et consultables sans connexion pendant sept jours.
+Une fois **Publier le journal quotidien** réussi et les données du jour présentes, ouvre l'application et appuie sur l'icône d'actualisation. Les articles seront téléchargés et consultables sans connexion pendant sept jours. Le passage quotidien prépare également l'histoire du lendemain ; les contrôles d'urgences réutilisent ensuite cette préparation sans appel IA.
+
+## 6. Revoir des éditions déjà publiées
+
+Pour reprendre les deux dernières éditions depuis leurs sources réelles, ouvre **Actions → Publier le journal quotidien → Run workflow**, puis coche **`rewrite_recent`**. C'est une opération de maintenance explicite : elle est désactivée par défaut et n'est pas relancée par les horaires quotidiens. Elle conserve les articles précédents si les sources ne sont plus accessibles ou si une réécriture n'est pas validée.
+
+Pour une intervention locale dans les fichiers de publication restaurés, les commandes équivalentes sont :
+
+```bash
+# Dernière édition existante parmi les sept jours conservés :
+python -m generator.app.revise --site site/v2 --recent 1
+# Deux dernières éditions existantes :
+python -m generator.app.revise --site site/v2 --recent 2
+```
+
+La révision ne crée pas de nouvelle édition datée d'aujourd'hui. Elle garde les dates et le nombre d'articles, actualise les manifestes et produit un diagnostic `revision-health-YYYY-MM-DD.json` par date. Le workflow valide puis déploie les fichiers ; une commande locale seule ne les met pas en ligne. Les appels nécessaires utilisent les fournisseurs déjà configurés et leurs limites existantes.
 
 ## Signatures, notifications, budget
 
 - Toutes les futures compilations doivent utiliser **exactement les mêmes quatre secrets `LADJ_*`**. Garde deux sauvegardes sécurisées du ZIP privé.
 - Active les notifications lorsque Android le propose. Android et GitHub peuvent retarder la publication au-delà de 17 h ; la notification n'est envoyée que lorsque le journal daté du jour est téléchargé par la tâche de fond.
 - Garder **Cloudflare Workers Free**, sans abonnement, et surveiller le quota commun à toutes les applications du compte (L'actu du jour + My Daily World).
+- **Aucun besoin de clé supplémentaire ni d'API payante n'est confirmé pour ces corrections.** La disparition des rubriques à minuit était un problème d'affichage et de date. Une deuxième clé Groq de la même organisation n'augmente pas ses quotas ; les diagnostics doivent établir une limite réelle avant de modifier la configuration. Aucun paiement n'est activé par l'application.
+- Le budget maximal de réponse s'adapte au sujet : 1 800 tokens pour une brève, 2 800 pour une synthèse, 3 800 pour une analyse, 2 600 pour le tour de France et 450 pour l'histoire. Cloudflare plafonne ses réponses à 3 300 tokens. Ces budgets ne sont ni des factures ni des nombres de mots à remplir ; hadiths et portraits n'utilisent pas d'IA au quotidien.
 - Les APK et les articles sont distribués gratuitement via GitHub, sous réserve du respect des quotas et conditions de leurs services.

@@ -12,10 +12,17 @@ class NewsViewModel(app: Application):AndroidViewModel(app) {
     val repo=NewsRepository(app)
     val editions=repo.editions
     val extras=repo.extras
+    val preparedHistory=repo.preparedHistory
     val hadith=repo.hadith
     val portraits=repo.portraits
+    val extrasFetchState=mutableStateOf(SupplementFetchState.Idle)
+    val preparedHistoryFetchState=mutableStateOf(SupplementFetchState.Idle)
+    val hadithFetchState=mutableStateOf(SupplementFetchState.Idle)
+    val portraitsFetchState=mutableStateOf(SupplementFetchState.Idle)
     val clock=mutableStateOf(Instant.now())
     private var refreshingExtras=false
+    private var refreshingPreparedHistory=false
+    private var lastPreparedHistoryCheck:Instant?=null
     private var refreshingHadith=false
     private var lastHadithCheck:Instant?=null
     private var refreshingPortraits=false
@@ -26,6 +33,23 @@ class NewsViewModel(app: Application):AndroidViewModel(app) {
     val theme=mutableStateOf(repo.theme())
     val font=mutableStateOf(repo.fontSize())
     fun tick() { clock.value=Instant.now() }
+    fun refreshPreparedHistory(force:Boolean=false) {
+        val now=clock.value
+        val today=now.atZone(london).toLocalDate()
+        val last=lastPreparedHistoryCheck
+        val interval=if(preparedHistoryFor(preparedHistory.value,today.toString(),today)==null)60L else 900L
+        if(refreshingPreparedHistory || (!force && last!=null &&
+                last.atZone(london).toLocalDate()==today && now.isBefore(last.plusSeconds(interval))))return
+        refreshingPreparedHistory=true
+        preparedHistoryFetchState.value=SupplementFetchState.Loading
+        lastPreparedHistoryCheck=now
+        viewModelScope.launch {
+            try { repo.refreshPreparedHistory();preparedHistoryFetchState.value=SupplementFetchState.Ready }
+            catch(e:CancellationException) { throw e }
+            catch(_:Exception) { preparedHistoryFetchState.value=SupplementFetchState.Failed }
+            finally { refreshingPreparedHistory=false;tick() }
+        }
+    }
     fun refreshHadith(force:Boolean=false) {
         val now=clock.value
         val today=now.atZone(london).toLocalDate()
@@ -36,11 +60,12 @@ class NewsViewModel(app: Application):AndroidViewModel(app) {
         if(refreshingHadith || (!force && last!=null &&
                 last.atZone(london).toLocalDate()==today && now.isBefore(last.plusSeconds(interval))))return
         refreshingHadith=true
+        hadithFetchState.value=SupplementFetchState.Loading
         lastHadithCheck=now
         viewModelScope.launch {
-            try { repo.refreshHadith() }
+            try { repo.refreshHadith();hadithFetchState.value=SupplementFetchState.Ready }
             catch(e:CancellationException) { throw e }
-            catch(_:Exception) { /* Independent optional content: retain the validated local cache. */ }
+            catch(_:Exception) { hadithFetchState.value=SupplementFetchState.Failed }
             finally { refreshingHadith=false;tick() }
         }
     }
@@ -52,24 +77,27 @@ class NewsViewModel(app: Application):AndroidViewModel(app) {
         if(refreshingPortraits || (!force && last!=null &&
                 last.atZone(london).toLocalDate()==today && now.isBefore(last.plusSeconds(interval))))return
         refreshingPortraits=true
+        portraitsFetchState.value=SupplementFetchState.Loading
         lastPortraitsCheck=now
         viewModelScope.launch {
-            try { repo.refreshPortraits() }
+            try { repo.refreshPortraits();portraitsFetchState.value=SupplementFetchState.Ready }
             catch(e:CancellationException) { throw e }
-            catch(_:Exception) { /* Preserve a validated portrait without blocking other publications. */ }
+            catch(_:Exception) { portraitsFetchState.value=SupplementFetchState.Failed }
             finally { refreshingPortraits=false;tick() }
         }
     }
     fun refreshExtras(forceSupplements:Boolean=false) {
         tick()
+        refreshPreparedHistory(forceSupplements)
         refreshHadith(forceSupplements)
         refreshPortraits(forceSupplements)
         if(refreshingExtras)return
         refreshingExtras=true
+        extrasFetchState.value=SupplementFetchState.Loading
         viewModelScope.launch {
-            try { repo.refreshExtras() }
+            try { repo.refreshExtras();extrasFetchState.value=SupplementFetchState.Ready }
             catch(e:CancellationException) { throw e }
-            catch(_:Exception) { /* Keep validated cache; expired alerts are hidden by the display filter. */ }
+            catch(_:Exception) { extrasFetchState.value=SupplementFetchState.Failed }
             finally { refreshingExtras=false;tick() }
         }
     }

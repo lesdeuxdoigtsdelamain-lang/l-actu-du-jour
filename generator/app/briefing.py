@@ -64,7 +64,9 @@ def domestic_france(candidate):
     if re.search(r'/(?:podcasts?|emissions?)/', candidate.url):
         return False
     title = normalize(candidate.title)
-    domestic_title = bool(_DOMESTIC.search(title))
+    # A broadcaster's name does not make its report a French domestic event.
+    subject_title = re.sub(r'\b(?:france\s+(?:24|inter|info)|radio\s+france)\b', '', title)
+    domestic_title = bool(_DOMESTIC.search(subject_title))
     # General French news feeds also publish foreign stories. Their world
     # section outweighs the feed label, including places absent from our lexical
     # hints. A French subject remains eligible abroad (e.g. climbers in Chile).

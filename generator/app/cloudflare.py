@@ -13,8 +13,8 @@ MODEL='@cf/meta/llama-3.3-70b-instruct-fp8-fast'
 
 SCHEMA={'type':'object','properties':{
     'titre':{'type':'string'},
-    'paragraphes':{'type':'array','items':{'type':'string'},'minItems':2,'maxItems':6},
-    'preuves':{'type':'array','items':{'type':'array','items':{'type':'string'}},'minItems':2,'maxItems':6}
+    'paragraphes':{'type':'array','items':{'type':'string'},'minItems':2,'maxItems':7},
+    'preuves':{'type':'array','items':{'type':'array','items':{'type':'string'}},'minItems':2,'maxItems':7}
 },'required':['titre','paragraphes','preuves'],'additionalProperties':False}
 
 HISTORY_SCHEMA={'type':'object','properties':{
@@ -36,21 +36,32 @@ L'événement doit correspondre exactement à event_date, au jour et au mois d'e
 
 
 def article_schema(base, packet):
-    minimum, maximum = (4, 4) if packet.get('mode_editorial') == 'tour_france' else (2, 6)
+    if packet.get('mode_editorial') == 'tour_france':
+        minimum = maximum = packet.get('paragraph_min', 4)
+        if minimum not in (3, 4):
+            minimum = maximum = 4
+    else:
+        minimum = 2
+        maximum = packet.get('paragraph_max', 7)
+        if not isinstance(maximum, int) or isinstance(maximum, bool) or not 2 <= maximum <= 9:
+            maximum = 7
     return {**base, 'properties': {**base['properties'],
         **{key: {**base['properties'][key], 'minItems': minimum, 'maxItems': maximum}
            for key in ('paragraphes', 'preuves')}}}
 
 
 def article_output_tokens(packet):
+    budget = packet.get('output_token_budget')
+    if isinstance(budget, int) and not isinstance(budget, bool):
+        return min(3800, max(1200, budget))
     if packet.get('mode_editorial') == 'tour_france':
-        return 1800
+        return 2600
     words = packet.get('evidence_words')
-    if isinstance(words, int) and words < 350:
-        return 1200
-    if isinstance(words, int) and words >= 750 and len(packet.get('source_names', [])) >= 2:
-        return 2200
-    return 1800
+    if isinstance(words, int) and not isinstance(words, bool) and words < 350:
+        return 1800
+    if isinstance(words, int) and not isinstance(words, bool) and words >= 800:
+        return 3800
+    return 2800
 
 
 def http_error_category(status):

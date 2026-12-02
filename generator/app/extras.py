@@ -2,8 +2,9 @@
 
 The edition wire format stays unchanged for installed readers. Scheduled alert
 checks use public RSS metadata only: they never instantiate an AI provider.
-Historical notes are cached by London date; a persisted attempt marker prevents
-the evening retry from spending a second model request on the same day.
+Historical notes are cached by London date and can be prepared one day ahead.
+Each date gets one model request, plus at most one delayed retry for a proven
+transient transport/provider failure. Alert refreshes never configure AI.
 """
 from datetime import date, datetime, timedelta, timezone
 from hashlib import sha256
@@ -137,6 +138,21 @@ class Extras(Wire):
         return self
 
 
+class PreparedHistory(Wire):
+    """Independent v1.0.5 contract: prepared dates must never leak into extras."""
+    schema_version: Literal[1] = 1
+    updated_at: AwareDatetime
+    history: list[HistoricalNote] = Field(min_length=1, max_length=2)
+
+    @model_validator(mode='after')
+    def prepared_dates(self):
+        day = self.updated_at.astimezone(LONDON).date()
+        dates = [note.edition_date for note in self.history]
+        if len(set(dates)) != len(dates) or any(not 0 <= (value - day).days <= 1 for value in dates):
+            raise ValueError('Prepared history must belong to publication day or the next day')
+        return self
+
+
 # Fresh publication is necessary but not sufficient: retrospectives, rumours,
 # exercises and political/online "attacks" must not become a red emergency.
 NOT_LIVE = re.compile(
@@ -247,6 +263,21 @@ def select_alerts(candidates, now, previous=()):
     return sorted(active, key=lambda a: (a.published_at, a.id), reverse=True)[:3]
 
 
+def history_context(extract, summary, year):
+    """Keep dated, event-related sentences instead of entire entity biographies.
+
+    A calendar link to Paris, a country or a person is not evidence that its
+    generic introductory paragraph explains this particular event. Require the
+    event year and at least two shared content terms in a supporting sentence.
+    """
+    anchors = content_tokens(summary)
+    sentences = re.split(r'(?<=[.!?])\s+', extract)
+    selected = [sentence for sentence in sentences
+                if re.search(rf'(?<!\d){year}(?!\d)', sentence)
+                and len(content_tokens(sentence) & anchors) >= 2]
+    return ' '.join(selected)[:1800]
+
+
 def load_history_event(day, fetcher=None):
     """Use Wikimedia's day/month feed, not a model's recollection of a date.
 
@@ -291,19 +322,22 @@ def load_history_event(day, fetcher=None):
                     continue
             except (ValueError, TypeError, AttributeError):
                 continue
-            if not isinstance(title, str) or len(extract.split()) < 35:
+            if not isinstance(title, str):
                 continue
             # Year, calendar and generic country links provide poor evidence for
             # what this particular event changed; prefer the named event itself.
             relevance = len(content_tokens(title) & content_tokens(summary))
             if not relevance or re.fullmatch(r'\d{1,4}', title):
                 continue
-            useful.append((relevance, extract, source))
+            context = history_context(extract, summary, year)
+            if len(context.split()) < 20:
+                continue
+            useful.append((relevance, context, source))
         for _, extract, source in sorted(useful, key=lambda row: row[0], reverse=True)[:3]:
             if source.url not in {s.url for s in sources}:
                 sources.append(source)
                 facts.append({'id': f'H{len(facts) + 1}', 'text': extract})
-        if len(facts) < 2 or sum(len(f['text'].split()) for f in facts) < 80:
+        if len(facts) < 2 or sum(len(f['text'].split()) for f in facts) < 50:
             continue
         packet = {'edition_date': day.isoformat(), 'event_date': event_day.isoformat(),
                   'event_summary': summary, 'facts': facts}
@@ -345,7 +379,9 @@ def historical_note(output, packet, sources):
     text = ' '.join(lines)
     if not 25 <= len(text.split()) <= 75:
         raise ValueError('Historical note must remain short')
-    if re.search(r"\b(?:aujourd hui|hier|demain|cette annee|cette semaine)\b", norm(text)):
+    if re.search(r"\b(?:aujourd hui|hier|demain|cette annee|cette semaine|"
+                 r"l (?:an|annee) (?:precedent\w*|suivant\w*)|la veille|le lendemain|"
+                 r"(?:un|une|deux|trois|\d+) (?:ans?|annees?|jours?|mois|semaines?) plus (?:tot|tard))\b", norm(text)):
         raise ValueError('Use absolute historical dates')
     for fact in facts.values():
         words = fact.casefold().split()
@@ -392,18 +428,64 @@ def _write_health(path, health):
     atomic(path, (json.dumps(health, ensure_ascii=False, indent=2) + '\n').encode())
 
 
+def cached_prepared_history(path, now):
+    try:
+        prepared = PreparedHistory.model_validate_json(path.read_bytes())
+        if prepared.updated_at > now + timedelta(minutes=5):
+            return None
+        return prepared
+    except (OSError, ValueError):
+        return None
+
+
+def history_attempts(health, day):
+    """A per-date ledger keeps preparing tomorrow from resetting today's cap."""
+    raw = health.get('history_attempts')
+    attempts = {}
+    for stamp, value in (raw.items() if isinstance(raw, dict) else []):
+        try:
+            if (isinstance(value, dict) and 0 <= int(value.get('count', -1)) <= 2
+                    and -6 <= (date.fromisoformat(stamp) - day).days <= 1):
+                attempts[stamp] = value
+        except (TypeError, ValueError):
+            continue
+    legacy = health.get('history_attempted_for')
+    if legacy and legacy not in attempts:
+        try:
+            if -6 <= (date.fromisoformat(legacy) - day).days <= 1:
+                # Old markers give no proof that another request is safe.
+                attempts[legacy] = {'count': 1, 'retryable': False, 'state': 'legacy_attempt'}
+        except (TypeError, ValueError):
+            pass
+    health['history_attempts'] = attempts
+    return attempts
+
+
+def history_request_count(provider):
+    if provider is None or not hasattr(provider, 'usage_stats'):
+        return 0
+    usage = provider.usage_stats()
+    if 'groq_requests' in usage or 'cloudflare_requests' in usage:
+        return usage.get('groq_requests', 0) + usage.get('cloudflare_requests', 0)
+    return usage.get('calls', 0)
+
+
 def update_extras(site, now, feeds, *, alerts_only=False, history_only=False,
                   provider=None, collector=collect, history_loader=load_history_event,
-                  reviewed_path=None):
+                  reviewed_path=None, prepare_next_day=False):
     if alerts_only and history_only:
         raise ValueError('Choose at most one supplements mode')
+    if alerts_only and prepare_next_day:
+        raise ValueError('Preparing history may use AI; alert-only mode cannot prepare it')
     if now.tzinfo is None:
         raise ValueError('Timezone-aware current time required')
+    initial_requests = history_request_count(provider)
     site = Path(site)
     day = now.astimezone(LONDON).date()
     health_path = site / 'extras-health.json'
     health = _read_health(health_path)
     health.update({'checked_at': now.isoformat()})
+    attempts = history_attempts(health, day)
     path = site / 'extras.json'
     try:
         previous = Extras.model_validate_json(path.read_bytes())
@@ -412,6 +494,74 @@ def update_extras(site, now, feeds, *, alerts_only=False, history_only=False,
     alerts = [a for a in previous.alerts if a.published_at <= now < a.expires_at]
     notes = [compact_history(h) for h in previous.history
              if 0 <= (day - h.edition_date).days <= 6]
+    ready_path = site / 'history-ready.json'
+    ready = cached_prepared_history(ready_path, now)
+    promoted = set()
+    if ready:
+        for note in ready.history:
+            # This is the only path from the prepared contract to installed
+            # readers. A future date must never enter extras.json.
+            if (0 <= (day - note.edition_date).days <= 6
+                    and not any(n.edition_date == note.edition_date for n in notes)):
+                notes.append(compact_history(note))
+                promoted.add(note.edition_date)
+    reviewed = set()
+    for note_day in {day, *(n.edition_date for n in notes)}:
+        try:
+            manual = reviewed_note(note_day, reviewed_path)
+        except (OSError, ValueError):
+            manual = None
+        if manual:
+            notes = [n for n in notes if n.edition_date != note_day] + [manual]
+            reviewed.add(note_day)
+
+    def produce_history(target_day, error_key='history_error'):
+        nonlocal provider
+        try:
+            manual = reviewed_note(target_day, reviewed_path)
+            if manual:
+                return manual, 'reviewed'
+            record = attempts.get(str(target_day), {})
+            count = int(record.get('count', 0))
+            if count:
+                if count >= 2 or record.get('retryable') is not True:
+                    return None, 'attempt_already_used'
+                try:
+                    retry_at = datetime.fromisoformat(record['retry_at'])
+                    if retry_at.tzinfo is None or now < retry_at:
+                        return None, 'retry_deferred'
+                except (KeyError, TypeError, ValueError):
+                    return None, 'attempt_already_used'
+            if provider is None:
+                from .providers import configured
+                provider = configured()
+            if provider is None:
+                return None, 'provider_unconfigured'
+            packet, sources = history_loader(target_day)
+            if packet.get('edition_date') != str(target_day):
+                raise ValueError('Historical packet belongs to another date')
+            record = {'count': count + 1, 'retryable': False, 'state': 'started',
+                      'attempted_at': now.isoformat()}
+            attempts[str(target_day)] = record
+            health['history_attempted_for'] = str(target_day)
+            _write_health(health_path, health)
+            try:
+                note = historical_note(provider.run_history(packet), packet, sources)
+            except Exception as exc:
+                from .cloudflare import AiError
+                retryable = (isinstance(exc, AiError) and exc.category == 'transient'
+                             and exc.retryable and record['count'] < 2)
+                record.update({'state': 'failed', 'retryable': retryable,
+                               'error': type(exc).__name__[:60]})
+                if retryable:
+                    record['retry_at'] = (now + timedelta(minutes=30)).isoformat()
+                raise
+            record.update({'state': 'generated', 'retryable': False})
+            return note, 'generated'
+        except Exception as exc:
+            # Keep public diagnostics free of response bodies and credentials.
+            health[error_key] = type(exc).__name__[:60]
+            return None, 'unavailable'
     # A small public ledger remembers recently expired signals too. Updating an
     # RSS timestamp must not keep the same event red indefinitely after expiry.
     remembered = {a.id: a for a in previous.alerts}
@@ -437,41 +587,42 @@ def update_extras(site, now, feeds, *, alerts_only=False, history_only=False,
             health['alerts_state'] = 'source_error'
             health['alerts_error'] = type(exc).__name__[:60]
 
-    if not alerts_only:
-        health['history_date'] = str(day)
-        if any(h.edition_date == day for h in notes):
-            health['history_state'] = 'cached'
+    health['history_date'] = str(day)
+    if any(h.edition_date == day for h in notes):
+        health['history_state'] = ('reviewed' if day in reviewed else
+                                   'prepared' if day in promoted else 'cached')
+        health.pop('history_error', None)
+    elif alerts_only:
+        health['history_state'] = 'awaiting_prepared'
+    else:
+        current, state = produce_history(day)
+        health['history_state'] = state
+        if current:
+            notes.append(current)
+            health.pop('history_error', None)
+    if prepare_next_day:
+        tomorrow = day + timedelta(days=1)
+        try:
+            manual_tomorrow = reviewed_note(tomorrow, reviewed_path)
+        except (OSError, ValueError):
+            manual_tomorrow = None
+        prepared = manual_tomorrow or (next((h for h in ready.history if h.edition_date == tomorrow), None) if ready else None)
+        if prepared:
+            state = 'reviewed' if manual_tomorrow else 'cached'
         else:
-            try:
-                manual = reviewed_note(day, reviewed_path)
-                if manual:
-                    notes.append(manual)
-                    health['history_state'] = 'reviewed'
-                    health.pop('history_error', None)
-                elif health.get('history_attempted_for') == str(day):
-                    health['history_state'] = 'attempt_already_used'
-                else:
-                    if provider is None:
-                        from .providers import configured
-                        provider = configured()
-                    if provider is None:
-                        health['history_state'] = 'provider_unconfigured'
-                    else:
-                        packet, sources = history_loader(day)
-                        # Persist BEFORE requesting generated text. This marker
-                        # also survives a later exception/invalid model output.
-                        health['history_attempted_for'] = str(day)
-                        health['history_state'] = 'attempt_started'
-                        _write_health(health_path, health)
-                        notes.append(historical_note(provider.run_history(packet), packet, sources))
-                        health['history_state'] = 'generated'
-                        health.pop('history_error', None)
-            except Exception as exc:
-                health['history_state'] = 'unavailable'
-                health['history_error'] = type(exc).__name__[:60]
-            finally:
-                if provider is not None and hasattr(provider, 'usage_stats'):
-                    health['history_ai_usage'] = provider.usage_stats()
+            prepared, state = produce_history(tomorrow, 'history_ready_error')
+        health.update({'history_ready_date': str(tomorrow), 'history_ready_state': state,
+                       'history_ready_available': prepared is not None})
+        if prepared:
+            health.pop('history_ready_error', None)
+            entries = [h for h in notes if h.edition_date == day] + [prepared]
+            pending = PreparedHistory(updated_at=now, history=entries)
+            atomic(ready_path, (pending.model_dump_json(indent=2) + '\n').encode())
+        # Failed preparation deliberately leaves the previous healthy file
+        # intact; it may still contain today's note for an offline reader.
+    if provider is not None and hasattr(provider, 'usage_stats'):
+        health['history_ai_usage'] = provider.usage_stats()
+    health['history_ai_requests_this_run'] = max(0, history_request_count(provider) - initial_requests)
     health['alert_count'] = len(alerts)
     remembered.update({a.id: a for a in alerts})
     health['alert_memory'] = [a.model_dump(mode='json') for a in
@@ -490,10 +641,13 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--alerts-only', action='store_true', help='RSS only; no AI calls')
     mode.add_argument('--history-only', action='store_true', help='One cached historical note for today')
+    parser.add_argument('--prepare-next-day', action='store_true',
+                        help='Prepare the next London date in a separate file, never publish it early')
     parser.add_argument('--site', type=Path, default=ROOT / 'site' / 'v2')
     args = parser.parse_args()
     extras = update_extras(args.site, datetime.now(timezone.utc), load(ROOT / 'config' / 'sources.json'),
-                           alerts_only=args.alerts_only, history_only=args.history_only)
+                           alerts_only=args.alerts_only, history_only=args.history_only,
+                           prepare_next_day=args.prepare_next_day)
     print(f'Suppléments : {len(extras.alerts)} alerte(s) active(s), {len(extras.history)} note(s) conservée(s).')
 
 

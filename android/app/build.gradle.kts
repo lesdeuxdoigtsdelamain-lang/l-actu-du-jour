@@ -4,6 +4,14 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
     id("org.jetbrains.kotlin.plugin.serialization")
 }
+// The same reviewed sources drive the server and the offline daily selection.
+// Copy only public content, never API/signing configuration or credentials.
+val prepareReviewedAssets by tasks.registering(Sync::class) {
+    from(rootProject.layout.projectDirectory.dir("../config")) {
+        include("hadith-reviewed.json", "portraits-reviewed.json")
+    }
+    into(layout.buildDirectory.dir("generated/reviewed-assets"))
+}
 android {
     namespace = "uk.family.actudujour"
     compileSdk = 36
@@ -11,8 +19,8 @@ android {
         applicationId = "uk.family.actudujour"
         minSdk = 28
         targetSdk = 36
-        versionCode = 5
-        versionName = "1.0.4"
+        versionCode = 6
+        versionName = "1.0.5"
         buildConfigField("String", "PAGES_URL", "\"https://lesdeuxdoigtsdelamain-lang.github.io/l-actu-du-jour/v2/\"")
     }
     signingConfigs {
@@ -36,7 +44,13 @@ android {
     buildFeatures { compose = true; buildConfig = true }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     packaging { resources.excludes += "/META-INF/{AL2.0,LGPL2.1}" }
+    // Keep the producer task in each provider, so resource/asset merging cannot
+    // run before the reviewed content is copied, including parallel CI builds.
+    sourceSets.getByName("main").assets.srcDir(prepareReviewedAssets.map { it.destinationDir })
+    sourceSets.getByName("test").resources.srcDir(prepareReviewedAssets.map { it.destinationDir })
 }
+tasks.named("preBuild").configure { dependsOn(prepareReviewedAssets) }
+tasks.withType<org.gradle.api.tasks.testing.Test>().configureEach { dependsOn(prepareReviewedAssets) }
 kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) } }
 dependencies {
     implementation(platform("androidx.compose:compose-bom:2025.11.01"))

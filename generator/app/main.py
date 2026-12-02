@@ -20,6 +20,7 @@ from .models import Edition
 from .publish import put, validate, history, health, atomic
 from .diversity import clean_articles, duplicates, article_region, candidate_region, is_morocco_article, canonical_url
 from .briefing import prepare_roundup, is_roundup, topic_records
+from .depth import writing_plan, bounded_facts
 
 ROOT = Path(__file__).resolve().parents[2]
 LONDON = ZoneInfo('Europe/London')
@@ -155,16 +156,11 @@ def english_title(title):
 
 def draft(c, facts, sources, provider, seen, errors, *, mode='article', topics=()):
     """One evidence-sized report, at most one correction, and no padding retry."""
-    minimum, maximum = (140, 320) if mode == 'tour_france' else (80, 550)
-    evidence_words = sum(len(f['text'].split()) for f in facts)
-    if mode == 'tour_france':
-        guidance = 'Quatre brèves distinctes, en général 160 à 280 mots au total.'
-    elif evidence_words < 350:
-        guidance = 'Brève documentée, en général 90 à 180 mots, deux ou trois paragraphes.'
-    elif evidence_words < 750 or len(sources) < 2:
-        guidance = 'Synthèse concise, en général 160 à 300 mots, deux à quatre paragraphes.'
-    else:
-        guidance = 'Sujet documenté par plusieurs sources : 250 à 420 mots si chaque paragraphe apporte un fait nouveau.'
+    minimum, maximum = (140, 400) if mode == 'tour_france' else (80, 700)
+    plan = writing_plan(facts, sources, mode=mode, topics=topics)
+    evidence_words = plan['evidence_words']
+    print(f"Rédaction {plan['format']} : {evidence_words} mots de preuves distinctes, "
+          f"{plan['evidence_blocks']} blocs, {len(sources)} source(s).", flush=True)
     # Long hexadecimal source IDs were sometimes copied into the prose, where
     # their digits triggered the quantity guard. Use readable, number-free
     # references only in the model packet; retain canonical IDs for validation
@@ -183,12 +179,19 @@ def draft(c, facts, sources, provider, seen, errors, *, mode='article', topics=(
         'event_title': c.title,
         'mode_editorial': mode, 'language': 'fr-FR',
         'evidence_words': evidence_words,
+        'format_editorial': plan['format'],
+        'paragraph_min': plan['paragraph_min'], 'paragraph_max': plan['paragraph_max'],
+        'output_token_budget': plan['output_token_budget'],
+        'longueur_indicative_propre_au_sujet': plan['suggested_words'],
+        'pistes_documentees': {label: [aliases[ref] for ref in refs]
+                              for label, refs in plan['angles'].items()},
         'facts': presented_facts, 'sujets': presented_topics,
         'source_names': [s['publisher'] for s in sources],
         'chiffres_autorises': sorted(allowed_numbers(facts, sources)),
         'sujets_deja_traites': [getattr(a, 'title', a.get('title', '') if isinstance(a, dict) else '')
-                               for a in seen][-60:],
-        'objectif_editorial': guidance + ' Ces longueurs sont indicatives : arrête dès que les faits utiles sont exposés. Aucun remplissage ni conclusion répétitive.',
+                               for a in seen][-12:],
+        'objectif_editorial': plan['guidance'] + ' La longueur indicative dépend de cette matière, ce n’est ni un minimum ni un quota. '
+            'Choisis la longueur utile : ne coupe pas une explication étayée pour faire court et ne rallonge pas pour atteindre un nombre.',
     }
     # Only a roundup has a prescribed (already French) title. Passing an English
     # source headline as titre_attendu caused the model to copy it verbatim.
@@ -238,9 +241,9 @@ def draft(c, facts, sources, provider, seen, errors, *, mode='article', topics=(
                 records = topic_records(article, repaired['preuves'], topics, facts, sources)
                 owners = [{i for i, topic in enumerate(topics) if set(refs) & set(topic['fact_ids'])}
                           for refs in repaired['preuves']]
-                if (len(article.paragraphs) != 4 or len(records) != len(topics)
+                if (len(article.paragraphs) != plan['paragraph_min'] or len(records) != len(topics)
                         or any(len(owner) != 1 for owner in owners)):
-                    reason = 'le tour de France doit couvrir tous les sujets distincts en quatre paragraphes'
+                    reason = 'le tour de France doit couvrir chaque sujet distinct dans son propre paragraphe'
                 elif any(any(duplicates(record, old) for old in seen) for record in records):
                     reason = 'une brève française reprend un sujet déjà publié'
             if any(duplicates(article, old) for old in seen):
@@ -357,9 +360,7 @@ def generate(site, now, provider, feeds, *, target_day=None, memory_sink=None, r
                 if c in uk and not uk_missing:
                     continue
                 facts, sources = make_facts(c, c.clustered, source_http)
-                facts = facts[:14]
-                while sum(len(f['text']) for f in facts) > 5600 and len(facts) > 3:
-                    facts.pop()
+                facts = bounded_facts(facts)
                 if sum(len(f['text'].split()) for f in facts) < 100 or len(facts) < 2:
                     continue
                 article, _ = draft(c, facts, sources, provider, [*previous, *articles, *records], errors)

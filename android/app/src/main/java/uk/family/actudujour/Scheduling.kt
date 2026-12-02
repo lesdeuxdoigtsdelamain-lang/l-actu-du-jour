@@ -12,6 +12,9 @@ import android.os.Build
 import androidx.core.app.NotificationCompat
 import androidx.core.content.ContextCompat
 import androidx.work.*
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.supervisorScope
 import java.time.Duration
 import java.time.Instant
 import java.time.ZonedDateTime
@@ -35,11 +38,26 @@ class JournalWorker(context:Context,params:WorkerParameters):CoroutineWorker(con
     override suspend fun doWork():Result {
         return try {
             val store=NewsRepository(applicationContext)
-            val updated=store.refresh()
+            val updated=supervisorScope {
+                // Download independent daily content during the ordinary background
+                // refresh too, so tomorrow's prepared note is available offline.
+                val optional=listOf<suspend ()->Boolean>(store::refreshExtras,store::refreshPreparedHistory,
+                    store::refreshHadith,store::refreshPortraits).map { refresh ->
+                    launch {
+                        try { refresh() }
+                        catch(e:CancellationException) { throw e }
+                        catch(_:Exception) { /* Each validated cache remains independently readable. */ }
+                    }
+                }
+                try { store.refresh() }
+                finally { optional.forEach { it.join() } }
+            }
             val today=store.editions.value.firstOrNull()
             if(updated && today?.date==ukToday().toString())notifyIfNew(applicationContext,today.id)
             DailyScheduler.schedule(applicationContext)
             Result.success()
+        } catch (e:CancellationException) {
+            throw e
         } catch (_:Exception) {
             // WorkManager retry may delay the alert. Re-check on next app launch too.
             if(runAttemptCount<2)Result.retry() else {

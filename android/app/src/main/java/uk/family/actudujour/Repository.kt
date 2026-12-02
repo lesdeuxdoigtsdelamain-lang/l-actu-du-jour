@@ -17,6 +17,7 @@ import java.util.concurrent.TimeUnit
 class NewsRepository(private val context: Context) {
     companion object {
         private val extrasLock = Mutex()
+        private val preparedHistoryLock = Mutex()
         private val hadithLock = Mutex()
         private val portraitsLock = Mutex()
     }
@@ -26,11 +27,21 @@ class NewsRepository(private val context: Context) {
     private val folder = File(context.filesDir,"editions").apply { mkdirs() }
     private val settings = context.getSharedPreferences("reader",Context.MODE_PRIVATE)
     private val extrasFile = File(context.filesDir, "extras.json")
+    private val preparedHistoryFile = File(context.filesDir, "history-ready.json")
     private val hadithFile = File(context.filesDir, "hadith.json")
     private val portraitsFile = File(context.filesDir, "portraits.json")
     val extras = MutableStateFlow(runCatching { parseExtras(extrasFile.readBytes()) }.getOrNull())
+    val preparedHistory = MutableStateFlow(runCatching {
+        parsePreparedHistory(preparedHistoryFile.readBytes())
+    }.getOrNull())
     val hadith = MutableStateFlow(runCatching { parseHadith(hadithFile.readBytes()) }.getOrNull())
     val portraits = MutableStateFlow(runCatching { parsePortraits(portraitsFile.readBytes()) }.getOrNull())
+    val reviewedHadiths = runCatching {
+        context.assets.open("hadith-reviewed.json").use { parseReviewedHadiths(it.readBytes()) }
+    }.getOrDefault(emptyList())
+    val reviewedPortraits = runCatching {
+        context.assets.open("portraits-reviewed.json").use { parseReviewedPortraits(it.readBytes()) }
+    }.getOrDefault(emptyList())
     val editions = MutableStateFlow(loadLocal())
     val readIds = MutableStateFlow(settings.getStringSet("read",emptySet())?.toSet() ?: emptySet())
 
@@ -102,6 +113,31 @@ class NewsRepository(private val context: Context) {
             } finally { tmp.delete() }
             extras.value = parsed
             old != parsed
+        }
+    }
+
+    /** A failed preparation fetch does not affect alerts, current history, or daily news. */
+    suspend fun refreshPreparedHistory(): Boolean = withContext(Dispatchers.IO) {
+        preparedHistoryLock.withLock {
+            val raw=download("history-ready.json",100000)
+            val parsed=parsePreparedHistory(raw)
+            val old=preparedHistory.value
+            val disk=runCatching { parsePreparedHistory(preparedHistoryFile.readBytes()) }.getOrNull()
+            val latest=listOfNotNull(old,disk).maxByOrNull {
+                java.time.OffsetDateTime.parse(it.updatedAt).toInstant()
+            }
+            if(latest!=null && java.time.OffsetDateTime.parse(parsed.updatedAt).toInstant()
+                    .isBefore(java.time.OffsetDateTime.parse(latest.updatedAt).toInstant())) {
+                preparedHistory.value=latest
+                return@withLock false
+            }
+            val tmp=File.createTempFile("history-ready-", ".tmp",context.filesDir)
+            try {
+                tmp.writeBytes(raw)
+                require(tmp.renameTo(preparedHistoryFile)) { "Échec d'enregistrement de la note historique" }
+            } finally { tmp.delete() }
+            preparedHistory.value=parsed
+            old!=parsed
         }
     }
 
