@@ -4,8 +4,9 @@ import json
 import os
 import time
 import httpx
-from .cloudflare import (AiError, HISTORY_PROMPT, HISTORY_SCHEMA,
+from .cloudflare import (AiError, HISTORY_PROMPT, HISTORY_SCHEMA, ARTICLE_REVIEW_PROMPT,
                          article_schema, article_output_tokens,
+                         review_options, valid_review_result,
                          SAFE_ERROR_CODES, SAFE_ERROR_TYPES,
                          http_error_category, configured as configured_cloudflare)
 
@@ -118,6 +119,16 @@ class Groq:
 
     def run_history(self,packet):
         return self._run(packet,HISTORY_PROMPT,HISTORY_SCHEMA,'ce_jour_la',450,attempts=1)
+
+    def review_article(self,packet):
+        count, budget = review_options(packet)
+        schema = article_schema(SCHEMA, {'mode_editorial': 'review',
+                                         'paragraph_min': count, 'paragraph_max': count})
+        result = self._run(packet,ARTICLE_REVIEW_PROMPT,schema,'relecture_factuelle',budget,attempts=2)
+        if not valid_review_result(result,packet,count):
+            raise self._failure('Groq: format de relecture factuelle invalide',
+                                retryable=True,category='invalid_response')
+        return result
 
     def _run(self,packet,prompt,schema,schema_name,max_output_tokens,*,attempts):
         self._check_budget()
@@ -238,6 +249,9 @@ class Providers:
         # This supplement gets at most one HTTP attempt. It shares all counters
         # and never consumes a second provider or retry for the same daily item.
         return self._run(packet,method='run_history',allow_fallback=False)
+
+    def review_article(self,packet):
+        return self._run(packet,method='review_article',allow_fallback=True)
 
     def _run(self,packet,*,method,allow_fallback):
         if self.calls>=self.max_calls:

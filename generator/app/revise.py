@@ -51,7 +51,7 @@ def candidates_from_refs(refs, title, category, day, feeds):
     return candidates
 
 
-def revise_edition(site, existing, now, provider, feeds):
+def revise_edition(site, existing, now, provider, feeds, *, review_existing=False):
     from .main import draft, complete, ai_usage, load_memory
     site = Path(site)
     day = existing.edition_date
@@ -102,9 +102,15 @@ def revise_edition(site, existing, now, provider, feeds):
         plan = writing_plan(facts, sources, mode=mode, topics=topics)
         report.update({'format': plan['format'], 'evidence_words': plan['evidence_words']})
         others = [a for a in [*revised, *existing.articles] if a.id != old.id]
+        # Existing prose is an untrusted draft for the reviewer, never source
+        # evidence. Roundups are rebuilt to keep each topic aligned to its facts.
+        initial = None
+        if review_existing and mode == 'article':
+            initial = {'titre': old.title, 'paragraphes': old.paragraphs,
+                       'preuves': [[fact['id'] for fact in facts] for _ in old.paragraphs]}
         try:
             fresh, new_records = draft(candidate, facts, sources, provider, others, errors,
-                                       mode=mode, topics=topics)
+                                       mode=mode, topics=topics, edition_day=day, initial_output=initial)
         except AiError as error:
             errors.append(str(error))
             exhausted = not error.retryable
@@ -140,6 +146,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--site', type=Path, default=ROOT/'site'/'v2')
     parser.add_argument('--recent', type=int, choices=(1, 2), default=1)
+    parser.add_argument('--review-existing', action='store_true',
+                        help='Relire les textes existants contre leurs sources, sans les régénérer inutilement')
     args = parser.parse_args()
     validate(args.site)
     now = datetime.now(timezone.utc)
@@ -155,7 +163,8 @@ def main():
         # At most two explicitly requested editions, each with the existing
         # 18-call/65k-token safeguards. This command is never a scheduled retry.
         provider = configured()
-        result, memory, usage = revise_edition(args.site, previous, now, provider, feeds)
+        result, memory, usage = revise_edition(args.site, previous, now, provider, feeds,
+                                              review_existing=args.review_existing)
         changed = result.articles != previous.articles
         if changed:
             put(args.site, result, now, prune=False)

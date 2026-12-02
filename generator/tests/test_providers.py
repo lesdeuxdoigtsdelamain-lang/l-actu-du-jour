@@ -553,3 +553,194 @@ def test_groq_error_metadata_is_strictly_allowlisted_without_message_inference(e
     output=json.dumps(p.usage_stats())+' '.join(p.errors)+capsys.readouterr().out
     assert 'SECRET_DO_NOT_LOG' not in output
     assert 'PRIVATE_SOURCE_DO_NOT_LOG' not in output
+
+
+def factual_review_packet(words=200, paragraphs=2):
+    size, extra = divmod(words, paragraphs)
+    draft = {'titre': 'Titre fictif à vérifier',
+             'paragraphes': [' '.join(['fait'] * (size + (index < extra)))
+                             for index in range(paragraphs)],
+             'preuves': [['PREUVE_A'] for _ in range(paragraphs)]}
+    return {'event_title': 'Ancien titre indicatif', 'edition_date': '2026-12-02',
+            'source_names': ['Source du test'], 'draft': draft,
+            'facts': [{'id': 'PREUVE_A', 'text': 'La preuve fictive documente les faits du test.'}]}
+
+
+@pytest.mark.parametrize('words,expected',[(179,1200),(180,2200),(399,2200),(400,3000),(700,3000)])
+def test_review_has_its_own_short_prompt_and_bounded_budget(words,expected,monkeypatch):
+    packet=factual_review_packet(words)
+    packet['output_token_budget']=999999  # Reviews cannot enlarge their own cap.
+    before=json.loads(json.dumps(packet))
+    requests=[]
+    def fail_prompt_read(*args,**kwargs):
+        pytest.fail('The factual review must not read the article-writing prompt')
+    monkeypatch.setattr('generator.app.providers.Path',fail_prompt_read)
+    monkeypatch.setattr('generator.app.cloudflare.Path',fail_prompt_read)
+    def respond(req):
+        payload=json.loads(req.content);requests.append(payload)
+        groq='max_completion_tokens' in payload
+        assert payload['max_completion_tokens' if groq else 'max_tokens']==expected
+        prompt=payload['messages'][0]['content']
+        assert 'Relis factuellement' in prompt
+        assert 'Ne résume pas' in prompt
+        assert 'pas des preuves' in prompt
+        assert 'antécédents des pronoms' in prompt
+        assert 'sondage' in prompt and 'depuis 1989' in prompt
+        assert 'date de référence' in prompt and 'sous réserve que' in prompt
+        assert 'déclaration préparée' in prompt and 'propos prononcés' in prompt
+        assert 'français naturel, sans calque' in prompt
+        assert 'Si tout est fidèle, restitue le brouillon inchangé' in prompt
+        assert len(prompt)<2200
+        sent=json.loads(payload['messages'][1]['content'].split('\n',1)[1])
+        assert sent==packet
+        if groq:
+            assert payload['response_format']['json_schema']['name']=='relecture_factuelle'
+            return usage_response({'prompt_tokens':800,'completion_tokens':200,'total_tokens':1000},
+                                  result=packet['draft'])
+        return httpx.Response(200,json={'success':True,'result':{'response':packet['draft']}})
+    groq=Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(respond)),sleeper=lambda _:None)
+    cloudflare=Cloudflare('a'*32,'TEST_ONLY',client=httpx.Client(transport=httpx.MockTransport(respond)))
+    assert groq.review_article(packet)==packet['draft']
+    assert cloudflare.review_article(packet)==packet['draft']
+    assert groq.calls==cloudflare.calls==1 and len(requests)==2
+    assert groq.tokens==1000 and groq.prompt_tokens==800 and groq.completion_tokens==200
+    assert packet==before
+
+
+@pytest.mark.parametrize('paragraphs',[2,9,11])
+def test_review_preserves_exact_reflowed_paragraph_count_without_enlarging_writer_schema(paragraphs):
+    packet=factual_review_packet(220,paragraphs)
+    from generator.app.cloudflare import article_schema,SCHEMA
+    base=json.loads(json.dumps(SCHEMA))
+    def respond(req):
+        payload=json.loads(req.content)
+        schema=payload['response_format']['json_schema']
+        groq='schema' in schema
+        if groq:schema=schema['schema']
+        for key in ('paragraphes','preuves'):
+            assert schema['properties'][key]['minItems']==paragraphs
+            assert schema['properties'][key]['maxItems']==paragraphs
+        if groq:return usage_response({'total_tokens':1000},result=packet['draft'])
+        return httpx.Response(200,json={'success':True,'result':{'response':packet['draft']}})
+    groq=Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(respond)),sleeper=lambda _:None)
+    cloudflare=Cloudflare('a'*32,'TEST_ONLY',client=httpx.Client(transport=httpx.MockTransport(respond)))
+    assert groq.review_article(packet)==packet['draft']
+    assert cloudflare.review_article(packet)==packet['draft']
+    assert SCHEMA==base
+    assert article_schema(SCHEMA,{'paragraph_max':11})['properties']['paragraphes']['maxItems']==7
+    assert article_schema(SCHEMA,{'paragraph_max':9})['properties']['paragraphes']['maxItems']==9
+
+
+def test_review_shares_article_and_history_usage_and_writer_counter():
+    packet=factual_review_packet()
+    responses=iter([
+        usage_response({'prompt_tokens':1000,'completion_tokens':200,'total_tokens':1200}),
+        usage_response({'prompt_tokens':1400,'completion_tokens':300,'total_tokens':1700},result=packet['draft']),
+        usage_response({'prompt_tokens':300,'completion_tokens':50,'total_tokens':350},result=HISTORY),
+    ])
+    groq=Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(lambda _:next(responses))),sleeper=lambda _:None)
+    providers=Providers(groq)
+    assert providers.run({})==ARTICLE
+    assert providers.review_article(packet)==packet['draft']
+    assert providers.run_history({})==HISTORY
+    stats=providers.usage_stats()
+    assert providers.calls==groq.calls==3
+    assert stats['groq_tokens']==3250
+    assert stats['groq_prompt_tokens']==2700 and stats['groq_completion_tokens']==550
+    assert stats['groq_usage_breakdown_complete'] is True
+    assert stats['limits']['groq_tokens']==65000 and stats['limits']['groq_calls']==18
+
+
+@pytest.mark.parametrize('owner,attribute,value',[
+    ('groq','calls',MAX_CALLS),('groq','tokens',TOKEN_BUDGET),('writer','calls',MAX_CALLS),
+])
+def test_review_cannot_bypass_existing_groq_or_writer_limits(owner,attribute,value):
+    groq=Groq('TEST_ONLY',httpx.Client(transport=httpx.MockTransport(
+        lambda _:pytest.fail('No HTTP request after an existing shared ceiling'))))
+    providers=Providers(groq)
+    setattr(groq if owner=='groq' else providers,attribute,value)
+    with pytest.raises(AiError):providers.review_article(factual_review_packet())
+    assert any(item['category']=='local_limit' for item in providers.usage_stats()['diagnostics'])
+
+
+@pytest.mark.parametrize('failure',['http','wrong_paragraph_count','unknown_evidence'])
+def test_review_uses_existing_cloudflare_fallback_and_keeps_diagnostics_private(failure,capsys):
+    packet=factual_review_packet()
+    packet['event_title']='PRIVATE_SOURCE_DO_NOT_LOG'
+    def groq_respond(req):
+        if failure=='http':return httpx.Response(503,content=b'SECRET_DO_NOT_LOG')
+        bad=json.loads(json.dumps(packet['draft']))
+        if failure=='wrong_paragraph_count':bad['paragraphes'].pop()
+        else:bad['preuves'][0]=['SECRET_DO_NOT_LOG']
+        return usage_response({'prompt_tokens':500,'completion_tokens':150,'total_tokens':650},result=bad)
+    def cloudflare_respond(req):
+        payload=json.loads(req.content)
+        assert 'Relis factuellement' in payload['messages'][0]['content']
+        return httpx.Response(200,json={'success':True,'result':{'response':packet['draft']}})
+    groq=Groq('PRIVATE_KEY_DO_NOT_LOG',httpx.Client(transport=httpx.MockTransport(groq_respond)),sleeper=lambda _:None)
+    cloudflare=Cloudflare('a'*32,'PRIVATE_KEY_DO_NOT_LOG',client=httpx.Client(transport=httpx.MockTransport(cloudflare_respond)))
+    providers=Providers(groq,cloudflare)
+    assert providers.review_article(packet)==packet['draft']
+    assert providers.calls==groq.calls==cloudflare.calls==1
+    stats=providers.usage_stats()
+    assert stats['providers']==['cloudflare'] and stats['disabled_providers']==[]
+    assert stats['diagnostics'][0]['category']==('transient' if failure=='http' else 'invalid_response')
+    logged=json.dumps(stats)+' '.join(providers.errors)+capsys.readouterr().out
+    for marker in ('PRIVATE_KEY_DO_NOT_LOG','PRIVATE_SOURCE_DO_NOT_LOG','SECRET_DO_NOT_LOG'):
+        assert marker not in logged
+
+
+@pytest.mark.parametrize('provider_name',['groq','cloudflare'])
+@pytest.mark.parametrize('failure',['paragraph_count','evidence_count','empty_evidence',
+                                    'unknown_evidence','empty_paragraph','invalid_title'])
+def test_review_rejects_provider_output_that_breaks_its_contract(provider_name,failure):
+    packet=factual_review_packet()
+    result=json.loads(json.dumps(packet['draft']))
+    if failure=='paragraph_count':result['paragraphes'].append('Paragraphe ajouté.')
+    elif failure=='evidence_count':result['preuves'].pop()
+    elif failure=='empty_evidence':result['preuves'][0]=[]
+    elif failure=='unknown_evidence':result['preuves'][0]=['PREUVE_Z']
+    elif failure=='empty_paragraph':result['paragraphes'][0]=' '
+    elif failure=='invalid_title':result['titre']={'unexpected':'SECRET_DO_NOT_LOG'}
+    def respond(req):
+        if provider_name=='groq':return usage_response({'total_tokens':700},result=result)
+        return httpx.Response(200,json={'success':True,'result':{'response':result}})
+    client=httpx.Client(transport=httpx.MockTransport(respond))
+    provider=(Groq('TEST_ONLY',client,sleeper=lambda _:None) if provider_name=='groq'
+              else Cloudflare('a'*32,'TEST_ONLY',client=client))
+    with pytest.raises(AiError) as error:provider.review_article(packet)
+    assert error.value.category=='invalid_response' and error.value.retryable is True
+    assert provider.calls==1
+
+
+@pytest.mark.parametrize('failure',['one_paragraph','twelve_paragraphs','missing_draft',
+                                    'invalid_paragraph','empty_facts','invalid_fact','invalid_draft_evidence'])
+def test_review_rejects_invalid_input_before_any_http_request(failure):
+    packet=factual_review_packet()
+    if failure=='one_paragraph':packet=factual_review_packet(200,1)
+    elif failure=='twelve_paragraphs':packet=factual_review_packet(200,12)
+    elif failure=='missing_draft':packet.pop('draft')
+    elif failure=='invalid_paragraph':packet['draft']['paragraphes'][0]=True
+    elif failure=='empty_facts':packet['facts']=[]
+    elif failure=='invalid_fact':packet['facts']=[{'id':True,'text':'SECRET_DO_NOT_LOG'}]
+    elif failure=='invalid_draft_evidence':packet['draft']['preuves'][0]=['SECRET_DO_NOT_LOG']
+    client=httpx.Client(transport=httpx.MockTransport(lambda _:pytest.fail('Invalid input must not consume API usage')))
+    for provider in (Groq('TEST_ONLY',client),Cloudflare('a'*32,'TEST_ONLY',client=client)):
+        with pytest.raises(AiError) as error:provider.review_article(packet)
+        assert error.value.category=='configuration' and 'SECRET_DO_NOT_LOG' not in str(error.value)
+        assert provider.calls==0
+
+
+def test_review_respects_cloudflare_existing_completion_and_call_caps():
+    packet=factual_review_packet(500)
+    def respond(req):
+        assert json.loads(req.content)['max_tokens']==1500
+        return httpx.Response(200,json={'success':True,'result':{'response':packet['draft']}})
+    cloudflare=Cloudflare('a'*32,'TEST_ONLY',max_calls=1,max_output_tokens=1500,
+        client=httpx.Client(transport=httpx.MockTransport(respond)))
+    providers=Providers(cloudflare=cloudflare)
+    assert providers.review_article(packet)==packet['draft']
+    with pytest.raises(AiError):providers.review_article(packet)
+    assert cloudflare.calls==1
+    assert providers.usage_stats()['diagnostics']==[{'provider':'cloudflare','category':'local_limit',
+        'retryable':False,'limit':'cloudflare_calls','ceiling':1}]

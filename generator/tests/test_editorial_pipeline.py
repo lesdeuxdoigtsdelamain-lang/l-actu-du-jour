@@ -1,4 +1,5 @@
 """Editorial contract regressions with synthetic articles and no external calls."""
+from copy import deepcopy
 from dataclasses import replace
 from datetime import date, datetime, timezone
 from hashlib import sha256
@@ -69,10 +70,18 @@ def facts_for(c,*_):
 class Provider:
     max_calls=18
     usage_neurons=0
-    def __init__(self,outputs=()):self.calls=0;self.outputs=list(outputs)
+    def __init__(self,outputs=()):
+        self.calls=0;self.review_calls=0;self.outputs=list(outputs)
     def run(self,packet):
         self.calls+=1
         return self.outputs.pop(0)
+    def review_article(self,packet):
+        self.calls+=1
+        self.review_calls+=1
+        return deepcopy(packet['draft'])
+    @property
+    def draft_calls(self):
+        return self.calls-self.review_calls
 
 
 def complete_articles(prefix='',day=TODAY):
@@ -179,7 +188,7 @@ def test_france_roundup_over_400_words_is_revised_and_never_published_oversized(
     _,_,_,_,corrected=roundup_inputs(400)
     provider=Provider([too_long,corrected])
     result,records=runner.draft(c,facts,sources,provider,[],[],mode='tour_france',topics=topics)
-    assert provider.calls==2
+    assert provider.draft_calls==2
     assert result is not None and result.word_count==400 and len(records)==4
 
 
@@ -193,7 +202,7 @@ def test_france_roundup_uses_one_paragraph_per_available_topic_without_padding(t
             return super().run(packet)
     provider=CapturingProvider([output])
     result,records=runner.draft(c,facts,sources,provider,[],[],mode='tour_france',topics=topics)
-    assert result is not None and result.word_count==400 and provider.calls==1
+    assert result is not None and result.word_count==400 and provider.draft_calls==1
     assert len(result.paragraphs)==len(records)==topic_count
     assert {record['id'] for record in records}=={topic['id'] for topic in topics}
     assert packets[0]['paragraph_min']==packets[0]['paragraph_max']==topic_count
@@ -207,7 +216,7 @@ def test_france_roundup_rejects_a_paragraph_that_mixes_two_distinct_topics(topic
     errors=[]
     provider=Provider([mixed,mixed])
     result,records=runner.draft(c,facts,sources,provider,[],errors,mode='tour_france',topics=topics)
-    assert result is None and records==[] and provider.calls==2
+    assert result is None and records==[] and provider.draft_calls==2
     assert all('chaque sujet distinct' in error for error in errors)
 
 
@@ -225,7 +234,7 @@ def test_model_packet_uses_readable_fact_refs_and_restores_canonical_roundup_mem
             return {**output,'paragraphes':paragraphs,'preuves':refs}
     provider=AliasedProvider()
     result,records=runner.draft(c,facts,sources,provider,[],[],mode='tour_france',topics=topics)
-    assert result is not None and result.word_count==240 and provider.calls==1
+    assert result is not None and result.word_count==240 and provider.draft_calls==1
     assert len(records)==4 and {record['id'] for record in records}=={topic['id'] for topic in topics}
     assert all('PREUVE_' not in p for p in result.paragraphs)
 
@@ -237,7 +246,7 @@ def test_unknown_model_evidence_metadata_cannot_leak_to_published_prose(marker):
     provider=Provider([output,output])
     errors=[]
     result,_=runner.draft(c,facts,sources,provider,[],errors,mode='tour_france',topics=topics)
-    assert result is None and provider.calls==2
+    assert result is None and provider.draft_calls==2
     assert any('références techniques' in error for error in errors)
 
 
@@ -250,7 +259,7 @@ def test_trailing_known_proof_metadata_is_removed_without_changing_report_or_ret
                               for p,refs in zip(output['paragraphes'],proofs)]}
     provider=Provider([generated])
     result,records=runner.draft(c,facts,sources,provider,[],[],mode='tour_france',topics=topics)
-    assert result is not None and provider.calls==1 and result.word_count==240
+    assert result is not None and provider.draft_calls==1 and result.word_count==240
     assert result.paragraphs==output['paragraphes'] and len(records)==4
 
 
@@ -261,7 +270,7 @@ def test_known_reference_without_a_matching_paragraph_proof_is_rejected():
     provider=Provider([generated,generated])
     errors=[]
     result,_=runner.draft(c,facts,sources,provider,[],errors,mode='tour_france',topics=topics)
-    assert result is None and provider.calls==2
+    assert result is None and provider.draft_calls==2
     assert any('références techniques' in error for error in errors)
 
 
@@ -275,7 +284,7 @@ def test_documented_ordinary_report_is_accepted_without_padding_retry(count,para
     provider=Provider([output])
     errors=[]
     result,_=runner.draft(c,facts,sources,provider,[],errors)
-    assert result is not None and provider.calls==1 and errors==[]
+    assert result is not None and provider.draft_calls==1 and errors==[]
     assert result.paragraphs==report.paragraphs and result.word_count==count
     assert result.minutes==max(1,round(count/170))
 
@@ -302,7 +311,7 @@ def test_draft_passes_its_evidence_plan_without_enforcing_the_indicated_length(
     provider=CapturingProvider([output])
     errors=[]
     result,_=runner.draft(c,facts,sources,provider,[],errors)
-    assert result is not None and result.word_count==count and provider.calls==1 and errors==[]
+    assert result is not None and result.word_count==count and provider.draft_calls==1 and errors==[]
     packet=packets[0]
     assert packet['format_editorial']==shape
     assert packet['evidence_words']==block_count*block_words
@@ -328,7 +337,7 @@ def test_ordinary_draft_keeps_absolute_word_limits_independent_of_its_writing_pl
             'preuves':[[facts[i%len(facts)]['id']] for i in range(len(paragraphs))]}
     provider=Provider([output,output])
     result,records=runner.draft(c,facts,sources,provider,[],[])
-    assert result is None and records==[] and provider.calls==2
+    assert result is None and records==[] and provider.draft_calls==2
 
 
 def test_live_draft_rejects_repeated_sentences_instead_of_accepting_padding():
@@ -340,7 +349,7 @@ def test_live_draft_rejects_repeated_sentences_instead_of_accepting_padding():
     provider=Provider([output,output])
     errors=[]
     result,_=runner.draft(c,facts,sources,provider,[],errors)
-    assert result is None and provider.calls==2
+    assert result is None and provider.draft_calls==2
     assert all('répétition' in error for error in errors) and len(errors)==2
 
 
@@ -354,7 +363,7 @@ def test_transient_provider_response_uses_existing_editorial_attempt_without_abo
             return output
     provider=RecoveringProvider()
     result,_=runner.draft(c,facts,sources,provider,[],[],mode='tour_france',topics=topics)
-    assert result is not None and provider.calls==2
+    assert result is not None and provider.draft_calls==2
 
 
 def test_repeated_recoverable_response_failure_never_exceeds_two_editorial_attempts():
@@ -365,7 +374,7 @@ def test_repeated_recoverable_response_failure_never_exceeds_two_editorial_attem
             raise runner.AiError('Groq HTTP 400 (json_validate_failed)',retryable=True)
     provider=FailingProvider()
     result,_=runner.draft(c,facts,sources,provider,[],[],mode='tour_france',topics=topics)
-    assert result is None and provider.calls==2
+    assert result is None and provider.draft_calls==2
 
 
 @pytest.mark.parametrize('count',[139,401])
@@ -373,7 +382,7 @@ def test_france_roundup_outside_real_word_limits_is_rejected_after_bounded_retri
     c,facts,sources,topics,output=roundup_inputs(count)
     provider=Provider([output,output])
     result,records=runner.draft(c,facts,sources,provider,[],[],mode='tour_france',topics=topics)
-    assert result is None and records==[] and provider.calls==2
+    assert result is None and records==[] and provider.draft_calls==2
 
 
 def test_new_source_url_does_not_make_repeated_generated_content_new():
@@ -385,7 +394,7 @@ def test_new_source_url_does_not_make_repeated_generated_content_new():
     errors=[]
     result,_=runner.draft(c,facts,sources,provider,[previous],errors)
     # Rewording an already covered event cannot make it a new news item.
-    assert result is None and provider.calls==1
+    assert result is None and provider.draft_calls==1
     assert any('déjà traité' in message for message in errors)
 
 
@@ -462,7 +471,7 @@ def test_rewrite_today_regenerates_current_sources_while_preserving_earlier_dedu
     monkeypatch.setattr(runner,'draft',draft)
     provider=Provider()
     result,_,_,_=runner.generate(tmp_path,NOW,provider,[FEED],rewrite=True)
-    assert result is not None and provider.calls==1 and len(result.articles)==1
+    assert result is not None and provider.draft_calls==1 and len(result.articles)==1
     assert result.articles[0].id=='fixture-rewrittenbritish-article'
     assert old.id in {a.id for a in observed}
     assert not {a.id for a in current}&{a.id for a in observed}
@@ -604,7 +613,7 @@ def test_obviously_english_generated_title_gets_one_french_revision():
     provider=Provider([english,corrected])
     result,_=runner.draft(c,facts,sources,provider,[],[])
     assert result is not None and result.title==french.title
-    assert provider.calls==2
+    assert provider.draft_calls==2
 
 
 def test_six_short_complete_articles_do_not_consume_an_unnecessary_seventh_call(monkeypatch,tmp_path):
@@ -618,7 +627,7 @@ def test_six_short_complete_articles_do_not_consume_an_unnecessary_seventh_call(
     monkeypatch.setattr(runner,'make_facts',lambda *args:pytest.fail('Six complete reports need no extra article'))
     provider=Provider()
     result,_,_,_=runner.generate(tmp_path,NOW,provider,[FEED])
-    assert result is not None and len(result.articles)==6 and provider.calls==0
+    assert result is not None and len(result.articles)==6 and provider.draft_calls==0
     assert [a.id for a in result.articles]==[a.id for a in articles]
 
 
@@ -629,7 +638,7 @@ def test_legacy_eight_article_edition_is_capped_at_seven_without_rewriting(monke
     provider=Provider()
     result,_,_,_=runner.generate(tmp_path,NOW,provider,[FEED])
     assert result.status=='complete' and len(result.articles)==7
-    assert provider.calls==0
+    assert provider.draft_calls==0
     assert result.articles==old[:7]
     put(tmp_path,result,NOW)
     validate(tmp_path)
@@ -661,7 +670,7 @@ def test_short_sources_need_two_facts_and_100_words_before_supplying_a_sixth_sto
             'preuves':[[facts[0]['id']],[facts[-1]['id']]]}
     provider=Provider([output])
     result,_,_,_=runner.generate(tmp_path,NOW,provider,[FEED])
-    assert result is not None and provider.calls==int(accepted)
+    assert result is not None and provider.draft_calls==int(accepted)
     assert len(result.articles)==(6 if accepted else 5)
     assert result.status==('complete' if accepted else 'partielle')
     if accepted:
@@ -707,7 +716,7 @@ def test_uk_reporting_gets_the_last_drafting_call_before_government_releases(
     monkeypatch.setattr(runner,'draft',draft)
     provider=Provider();provider.max_calls=1
     result,_,_,_=runner.generate(tmp_path,NOW,provider,[FEED])
-    assert result is not None and result.status=='complete' and provider.calls==1
+    assert result is not None and result.status=='complete' and provider.draft_calls==1
     assert drafted==[reporting]
     if mixed_sources:
         assert drafted[0].feed.id=='gov-uk'
@@ -757,5 +766,5 @@ def test_reviewed_historical_source_has_priority_when_only_one_drafting_call_rem
     monkeypatch.setattr(runner,'draft',draft)
     provider=Provider();provider.max_calls=1
     result,_,_,_=runner.generate(tmp_path,NOW,provider,[FEED],target_day=yesterday)
-    assert result is not None and provider.calls==1
+    assert result is not None and provider.draft_calls==1
     assert drafted==[reviewed.id]

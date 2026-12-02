@@ -7,6 +7,7 @@
 - Déduplication d'article sur URL/identifiant et comparaison de titres, archive de sept jours.
 - Extraction de paragraphes de pages publiquement accessibles, sans contourner les accès, dans la limite des robots.txt ; source non accessible = source ignorée.
 - Rédaction originale Groq, avec Cloudflare Workers AI en secours ; JSON structuré avec identifiants des preuves, longueur adaptée aux faits, refus des répétitions de phrases, chiffres non étayés, passages copiés et références absentes.
+- Relecture factuelle obligatoire de chaque nouvelle rédaction avec ses preuves sources, puis réapplication des contrôles avant publication.
 - Source(s) cliquable(s) à la fin de chaque article ; photos limitées aux fichiers Commons sous licence compatible, sinon image neutre locale.
 - Contrat JSON strict, manifeste SHA-256, stockage hors ligne, archives de sept jours, lecture plein écran, trois thèmes et police réglable.
 - Secrets uniquement dans GitHub Actions ; pas de jeton dans l'APK, dans les éditions JSON ni dans les logs.
@@ -32,6 +33,16 @@ Les formats **bref**, **synthèse** et **analyse** donnent une longueur indicati
 
 Ces plafonds de réponse ne fixent pas une longueur de prose et ne représentent pas la consommation effective. Les garde-fous par exécution, les quotas du compte et les contrôles éditoriaux restent distincts. Une édition partielle peut résulter de preuves insuffisantes ou de refus de qualité sans erreur de quota.
 
+## Relecture factuelle obligatoire
+
+Après une première validation du brouillon, une seconde lecture par le fournisseur utilise **les mêmes preuves sources**. Le brouillon et les métadonnées restent des données à examiner : le titre antérieur ou la date de publication ne prouvent pas la date d'un événement. La relecture vérifie les entités et leurs fonctions, les auteurs des actes et des citations, les antécédents des pronoms, les quantités, les comparaisons, les conditions et les repères temporels. Elle doit notamment distinguer une société de son client, un bilan à une date précise d'un bilan courant, une déclaration préparée de propos prononcés, et une hypothèse d'une décision acquise.
+
+La consigne conserve l'ordre, le nombre exact de paragraphes et les explications utiles. Elle corrige seulement ce que les preuves établissent, retire les affirmations non étayées et les généralités sans fait, sans imposer de minimum commun ni résumer systématiquement le texte. Chaque paragraphe revu doit rester relié aux preuves qui le justifient.
+
+La réponse de revue repasse les filtres de structure, de références, de chiffres, de longueur, de répétitions, de langue et de doublons. Le nombre de paragraphes est contrôlé ; les règles propres aux sujets du tour de France restent applicables. Si la relecture est indisponible ou invalide, le nouveau brouillon ne peut pas être publié sans elle.
+
+**Rédaction et revue utilisent les mêmes compteurs et plafonds** : 18 appels au maximum et un seuil local de 65 000 tokens consommés chez Groq par exécution. Les reprises éventuelles consomment ces plafonds ; aucun budget payant supplémentaire n'est créé. La relecture est un contrôle automatique imparfait, pas une certification humaine de l'exactitude.
+
 ## Rubriques datées et lecture hors ligne
 
 La vue du jour suit le calendrier **Europe/London**, indépendamment de l'heure de publication du journal. La sélection d'une archive demande les rubriques de cette date précise. Les trois cartes restent présentes : contenu disponible, état de chargement ou état d'indisponibilité avec possibilité d'actualiser.
@@ -52,7 +63,11 @@ La commande `python -m generator.app.revise --site site/v2 --recent 1` révise l
 
 La révision récupère les véritables sources citées ; les anciennes synthèses générées ne servent jamais de preuves. Elle conserve les dates, le nombre d'articles, les images et l'identité des articles. Si une source est inaccessible, si une réponse est rejetée ou si un plafond fournisseur est atteint, l'article précédent reste présent. Une édition complète ne doit pas perdre ses rubriques requises. Chaque édition demandée utilise les limites existantes du fournisseur, sans créer de nouvelle édition du jour.
 
+L'option `--review-existing`, combinable avec `--recent 1` ou `--recent 2`, fournit le texte existant comme **brouillon non fiable** à la relecture, pour éviter une régénération inutile. Seuls les extraits réellement récupérés servent de preuves. Les explications étayées et la structure sont conservées, puis les filtres complets sont réappliqués. Le tour de France est reconstruit à partir de ses sujets pour maintenir leur correspondance avec les preuves. Exemple : `python -m generator.app.revise --site site/v2 --recent 2 --review-existing`.
+
 Les fichiers ne sont écrits qu'après validation du contrat. Les manifestes et les archives sont mis à jour sans faire reculer la dernière publication ; `revision-health-YYYY-MM-DD.json` décrit les articles révisés ou conservés. La commande locale modifie les fichiers de publication ; leur mise en ligne appartient au workflow.
+
+Un article conservé après échec de maintenance n'est pas pour autant nouvellement vérifié. Lorsqu'une erreur précise a été signalée, contrôler que la correction attendue figure effectivement dans le texte et que le diagnostic ne signale pas seulement une version conservée.
 
 ## Scénarios de régression à vérifier
 
@@ -64,6 +79,8 @@ Les tests automatiques du dépôt couvrent les comportements suivants. Leur pré
 | Une source riche ou des copies d'un extrait | La source riche peut recevoir une analyse ; les copies n'augmentent pas la matière distincte. |
 | Article utile plus court que le plan | Acceptation entre 80 et 700 mots sans reprise de remplissage. |
 | Trois ou quatre sujets français | Autant de paragraphes distincts, couverture complète et plafond de 400 mots. |
+| Relecture factuelle d'un brouillon | Entités, attributions, conditions et dates contrôlées contre les preuves ; structure conservée et filtres réappliqués. |
+| Échec ou absence de budget de revue | Aucun nouveau brouillon publié sans relecture validée ; appels de revue inclus dans les plafonds communs. |
 | Minuit avec fichiers serveur de la veille | Hadith et portrait du nouveau jour disponibles localement ; histoire préparée affichée ou ancienne note clairement datée. |
 | Passage à minuit en heure d'été | La date de Londres commande l'affichage, même si UTC indique encore la veille. |
 | Premier lancement sans réseau ni cache | Hadith et portrait embarqués lisibles ; états explicites pour le journal et l'histoire manquants. |

@@ -65,10 +65,13 @@ jobs:
           FORCE_REFRESH: ${{ inputs.force_refresh || false }}
           REWRITE_CONCISE: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[refresh concise]') }}
           REWRITE_RECENT: ${{ inputs.rewrite_recent || (github.event_name == 'push' && contains(github.event.head_commit.message, '[rewrite recent]')) }}
+          REVIEW_EXISTING: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[review existing]') }}
           REPAIR_DATES: ${{ inputs.repair_dates || (github.event_name == 'push' && contains(github.event.head_commit.message, '[repair editions]') && '2026-11-19,2026-11-20') || '' }}
         run: |
           if [ "$REWRITE_RECENT" = "true" ]; then
-            python -m generator.app.revise --recent 2 --site site/v2
+            revision_options=()
+            if [ "$REVIEW_EXISTING" = "true" ]; then revision_options+=(--review-existing); fi
+            python -m generator.app.revise --recent 2 --site site/v2 "${revision_options[@]}"
           elif [ "$REWRITE_CONCISE" = "true" ]; then
             python -m generator.app.main --force --rewrite-today --output site/v2
           elif [ -n "$REPAIR_DATES" ]; then

@@ -22,6 +22,7 @@ Une application de lecture volontairement sobre : cartes d'actualité illustrée
 
 - **Six actualités visées, sept au maximum**, avec une date du jour toujours visible selon le fuseau Europe/London. La matière de chaque sujet détermine son développement : faits, déroulement, contexte, conséquences et suites lorsqu'ils sont documentés. Le plan peut être bref, de synthèse ou d'analyse ; une seule source de presse riche peut justifier un texte développé. Les copies d'un même extrait n'augmentent pas cette richesse.
 - Les longueurs proposées au rédacteur sont **indicatives**, propres à chaque sujet, sans minimum de remplissage ni durée totale à atteindre. Les contrôles autorisent 80–700 mots pour une nouvelle actualité, mais n'exigent jamais qu'elle atteigne sa longueur indicative. Les répétitions de phrases sont contrôlées avant publication.
+- Chaque nouvelle rédaction passe ensuite par une **relecture factuelle obligatoire avec les mêmes preuves sources**. Elle vérifie les personnes et leurs fonctions, les auteurs des propos ou des actes, les conditions, les comparaisons et les dates. Elle conserve le développement utile et le nombre de paragraphes ; les contrôles de structure, de preuves, de chiffres, de répétitions et de doublons sont réappliqués à son résultat. Un nouveau brouillon sans relecture validée n'est pas publié. Cette vérification par modèle reste imparfaite et ne constitue pas une validation humaine.
 - Les sujets issus de rédactions de presse passent avant les communiqués institutionnels. Les preuves, chiffres, dates et sources restent contrôlés ; les annonces d'organisations sont attribuées explicitement.
 - **« Hadith du jour »** affiche le texte arabe, le rapporteur et la référence en arabe, le degré d'authenticité, une traduction du sens en français et une explication développée en deux paragraphes, avec un lien vers la source arabe et le nom du savant.
 - La première sélection provient exclusivement des explications arabes d'**Ibn Bâz sur son site officiel**. Les références et les textes sont vérifiés lors de l'ajout au registre ; les traductions et les explications françaises sont des reformulations éditoriales, non des traductions officielles du site. Aucun modèle n'invente quotidiennement un hadith ni son degré d'authenticité.
@@ -58,7 +59,7 @@ La version 1.0.5 donne davantage de place aux sujets documentés, avec les plafo
 
 Les textes utiles plus courts ne sont pas régénérés pour atteindre une longueur indicative. Les limites et les reprises restent bornées ; les hadiths et portraits ne consomment aucun token.
 
-La rédaction utilise `openai/gpt-oss-120b` chez Groq, avec **18 tentatives maximum et un seuil local de 65 000 tokens consommés** par exécution. Le contrôle s'effectue entre les appels : une réponse peut dépasser légèrement le seuil avant l'arrêt suivant. Ces protections logicielles sont distinctes des quotas du compte. Un grand nombre de textes refusés peut donc produire une édition partielle sans aucune erreur de quota de Groq.
+La rédaction utilise `openai/gpt-oss-120b` chez Groq. **Rédaction et relecture partagent le plafond de 18 appels et le seuil local Groq de 65 000 tokens consommés par exécution** : la revue n'ouvre aucun second budget. Le contrôle s'effectue entre les appels ; une réponse peut dépasser légèrement le seuil avant l'arrêt suivant. Ces protections logicielles sont distinctes des quotas du compte et n'activent aucun paiement. Un grand nombre de textes refusés peut donc produire une édition partielle sans aucune erreur de quota de Groq.
 
 Groq applique ses limites à l'organisation : **une deuxième clé de la même organisation n'ajoute pas de quota**. Les limites exactes sont à consulter dans le compte ; la documentation publique indique actuellement 30 requêtes/minute, 1 000/jour, 8 000 tokens/minute et 200 000/jour pour le modèle utilisé. Voir [la documentation officielle Groq](https://console.groq.com/docs/rate-limits). Un HTTP 429 est enregistré comme une limite fournisseur, même si la courte reprise a réussi. Aucun passage automatique à une offre payante n'est prévu.
 
@@ -100,6 +101,15 @@ python -m generator.app.revise --site site/v2 --recent 1
 # Pour les deux dernières éditions existantes parmi les sept jours conservés :
 python -m generator.app.revise --site site/v2 --recent 2
 ```
+
+Pour relire directement les textes existants sans les régénérer inutilement, ajouter `--review-existing` :
+
+```bash
+python -m generator.app.revise --site site/v2 --recent 1 --review-existing
+python -m generator.app.revise --site site/v2 --recent 2 --review-existing
+```
+
+Dans ce mode, le texte existant sert uniquement de **brouillon à vérifier**, jamais de preuve. Les sources réelles sont récupérées à nouveau ; la relecture garde les explications étayées et corrige les affirmations que ces sources permettent de corriger. Le tour de France reste reconstruit par sujet afin de conserver les liens entre paragraphes et preuves. Les filtres de publication et les plafonds communs s'appliquent également à ce mode.
 
 Cette commande conserve la date et le nombre d'articles de chaque édition. Un article dont les sources sont indisponibles, dont la réécriture échoue ou dont le fournisseur atteint une limite garde sa version précédente. Les corrections mettent à jour les manifestes et les archives sans faire reculer la dernière édition. Les résultats sont décrits dans `revision-health-YYYY-MM-DD.json`.
 

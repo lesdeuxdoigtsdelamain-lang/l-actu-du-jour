@@ -215,6 +215,9 @@ def test_complete_pipeline_rejects_generated_duplicates(monkeypatch,tmp_path):
             return {'titre':'Une analyse détaillée des principales décisions et de leurs conséquences',
                     'paragraphes':paragraphs,
                     'preuves':[['0'],['1']]}
+        def review_article(self,packet):
+            self.calls+=1
+            return packet['draft']
     monkeypatch.setattr(runner,'collect',fake_collect)
     monkeypatch.setattr(runner,'make_facts',fake_facts)
     monkeypatch.setattr(runner,'find',lambda cat,http:None)

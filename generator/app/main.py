@@ -154,7 +154,8 @@ def english_title(title):
     return len(english) >= 2 and len(english) > len(french)
 
 
-def draft(c, facts, sources, provider, seen, errors, *, mode='article', topics=()):
+def draft(c, facts, sources, provider, seen, errors, *, mode='article', topics=(),
+          edition_day=None, initial_output=None):
     """One evidence-sized report, at most one correction, and no padding retry."""
     minimum, maximum = (140, 400) if mode == 'tour_france' else (80, 700)
     plan = writing_plan(facts, sources, mode=mode, topics=topics)
@@ -201,7 +202,7 @@ def draft(c, facts, sources, provider, seen, errors, *, mode='article', topics=(
         if provider.calls >= provider.max_calls:
             break
         try:
-            output = provider.run(packet)
+            output = initial_output if attempt == 0 and initial_output is not None else provider.run(packet)
         except AiError as exc:
             if not exc.retryable:
                 raise
@@ -210,46 +211,78 @@ def draft(c, facts, sources, provider, seen, errors, *, mode='article', topics=(
             # This consumes one of the two existing editorial attempts. A
             # recoverable response failure must not abort every remaining story.
             continue
-        output = strip_inline_fact_refs(output, presented_facts)
-        if isinstance(output.get('preuves'), list):
-            output = {**output, 'preuves': [
-                [canonical.get(ref, ref) if isinstance(ref, str) else ref for ref in refs]
-                if isinstance(refs, list) else refs for refs in output['preuves']]}
-        repaired = reflow_paragraphs(strip_inline_fact_refs(output, facts))
-        words = sum(len(p.split()) for p in repaired.get('paragraphes', []) if isinstance(p, str))
-        reason = rejection_reason(repaired, facts, sources)
-        if reason is None:
-            reason = repetition_reason(repaired)
-        if reason is None and any(re.search(r'\bPREUVE_[A-Z]+\b', text)
-                                  for text in [repaired['titre'], *repaired['paragraphes']]):
-            reason = 'les références techniques doivent figurer uniquement dans le champ preuves'
-        if reason is None and english_title(repaired.get('titre','')):
-            reason = 'le titre doit être rédigé en français, pas repris de la source anglaise'
-        article = None
-        if reason is None:
-            try:
-                article = assemble(repaired, c, facts, sources, min_words=minimum,
-                                   max_words=maximum, category='France' if mode == 'tour_france' else None)
-            except (ValidationError, ValueError, TypeError):
-                reason = 'format invalide'
-        if article is None and reason is None:
-            reason = f'longueur réelle {words}, attendu {minimum} à {maximum} mots'
-        records = []
-        if article is not None:
-            if mode == 'tour_france':
-                article = article.model_copy(update={'title': c.title})
-                records = topic_records(article, repaired['preuves'], topics, facts, sources)
-                owners = [{i for i, topic in enumerate(topics) if set(refs) & set(topic['fact_ids'])}
-                          for refs in repaired['preuves']]
-                if (len(article.paragraphs) != plan['paragraph_min'] or len(records) != len(topics)
-                        or any(len(owner) != 1 for owner in owners)):
-                    reason = 'le tour de France doit couvrir chaque sujet distinct dans son propre paragraphe'
-                elif any(any(duplicates(record, old) for old in seen) for record in records):
-                    reason = 'une brève française reprend un sujet déjà publié'
-            if any(duplicates(article, old) for old in seen):
-                reason = 'événement déjà traité dans le journal'
+        # A second, narrowly scoped reading checks who did/said what against
+        # the evidence. Numeric membership alone cannot detect swapped people,
+        # institutions, comparisons or the difference between a plan and a fact.
+        # A provider failure never releases the unchecked draft.
+        for reviewing in (False, True):
+            if reviewing:
+                if provider.calls >= provider.max_calls:
+                    reason = 'le plafond de rédaction ne permet pas la relecture factuelle'
+                    break
+                review_paragraphs = len(repaired['paragraphes'])
+                review_packet = {
+                    'facts': presented_facts,
+                    'draft': {**repaired, 'preuves': [
+                        [aliases[ref] for ref in refs] for refs in repaired['preuves']]},
+                    'source_names': packet['source_names'],
+                    'edition_date': str(edition_day) if edition_day is not None else None,
+                    'source_publication_dates': [source['published_at'] for source in sources],
+                    'event_title': c.title,
+                }
+                try:
+                    output = provider.review_article(review_packet)
+                except AiError as exc:
+                    if not exc.retryable:
+                        raise
+                    errors.append('Review retryable: ' + str(exc))
+                    reason = 'la relecture factuelle est indisponible'
+                    break
+            output = strip_inline_fact_refs(output, presented_facts)
+            if isinstance(output.get('preuves'), list):
+                output = {**output, 'preuves': [
+                    [canonical.get(ref, ref) if isinstance(ref, str) else ref for ref in refs]
+                    if isinstance(refs, list) else refs for refs in output['preuves']]}
+            repaired = reflow_paragraphs(strip_inline_fact_refs(output, facts))
+            words = sum(len(p.split()) for p in repaired.get('paragraphes', []) if isinstance(p, str))
+            reason = rejection_reason(repaired, facts, sources)
+            if reason is None and reviewing and len(repaired['paragraphes']) != review_paragraphs:
+                reason = 'la relecture doit conserver la structure du brouillon documenté'
             if reason is None:
-                return article, records
+                reason = repetition_reason(repaired)
+            if reason is None and any(re.search(r'\bPREUVE_[A-Z]+\b', text)
+                                      for text in [repaired['titre'], *repaired['paragraphes']]):
+                reason = 'les références techniques doivent figurer uniquement dans le champ preuves'
+            if reason is None and english_title(repaired.get('titre','')):
+                reason = 'le titre doit être rédigé en français, pas repris de la source anglaise'
+            article = None
+            if reason is None:
+                try:
+                    article = assemble(repaired, c, facts, sources, min_words=minimum,
+                                       max_words=maximum, category='France' if mode == 'tour_france' else None)
+                except (ValidationError, ValueError, TypeError):
+                    reason = 'format invalide'
+            if article is None and reason is None:
+                reason = f'longueur réelle {words}, attendu {minimum} à {maximum} mots'
+            records = []
+            if article is not None:
+                if mode == 'tour_france':
+                    article = article.model_copy(update={'title': c.title})
+                    records = topic_records(article, repaired['preuves'], topics, facts, sources)
+                    owners = [{i for i, topic in enumerate(topics) if set(refs) & set(topic['fact_ids'])}
+                              for refs in repaired['preuves']]
+                    if (len(article.paragraphs) != plan['paragraph_min'] or len(records) != len(topics)
+                            or any(len(owner) != 1 for owner in owners)):
+                        reason = 'le tour de France doit couvrir chaque sujet distinct dans son propre paragraphe'
+                    elif any(any(duplicates(record, old) for old in seen) for record in records):
+                        reason = 'une brève française reprend un sujet déjà publié'
+                if any(duplicates(article, old) for old in seen):
+                    reason = 'événement déjà traité dans le journal'
+                if reason is None:
+                    if reviewing:
+                        return article, records
+                    continue
+            break
         errors.append(f'Rejected: {reason} ({words} mots)')
         print(f'Article refusé : {reason} ({words} mots)', flush=True)
         if reason and ('déjà traité' in reason or 'déjà publié' in reason):
@@ -327,7 +360,7 @@ def generate(site, now, provider, feeds, *, target_day=None, memory_sink=None, r
                 if prepared is not None:
                     c, facts, sources, topics = prepared
                     article, new_records = draft(c, facts, sources, provider, [*previous, *articles], errors,
-                                                 mode='tour_france', topics=topics)
+                                                 mode='tour_france', topics=topics, edition_day=day)
                     if article is not None:
                         accept(article, new_records)
                 else:
@@ -363,7 +396,8 @@ def generate(site, now, provider, feeds, *, target_day=None, memory_sink=None, r
                 facts = bounded_facts(facts)
                 if sum(len(f['text'].split()) for f in facts) < 100 or len(facts) < 2:
                     continue
-                article, _ = draft(c, facts, sources, provider, [*previous, *articles, *records], errors)
+                article, _ = draft(c, facts, sources, provider, [*previous, *articles, *records], errors,
+                                   edition_day=day)
                 if article is None:
                     continue
                 if article_region(article) == 'France':

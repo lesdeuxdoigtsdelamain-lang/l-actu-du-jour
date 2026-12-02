@@ -66,6 +66,8 @@ Dans **Actions → Publier le journal quotidien → Run workflow**, sélectionne
 
 Si une édition reste partielle, consulte `v2/health.json` et les logs : ils distinguent les sources manquantes, les rejets de qualité, les limites internes et les erreurs des fournisseurs. L'objectif est six actualités, sept au maximum. Le contrôle technique accepte 80–700 mots par actualité ; il n'impose pas de minimum supplémentaire selon la richesse du sujet. Le tour de France regroupe trois ou quatre sujets dans autant de paragraphes, sur 140–400 mots au total. Un workflow vert ne garantit pas six articles : le statut de l'édition et son diagnostic font foi.
 
+Après rédaction, une relecture factuelle obligatoire compare le brouillon aux mêmes preuves sources : qui parle ou agit, quelle fonction exerce chaque personne, quelles conditions et quelles dates s'appliquent. Elle conserve les explications utiles et le nombre de paragraphes, sans ramener tous les articles à une longueur commune. Le résultat repasse les contrôles de structure, de chiffres, de preuves et de répétitions avant publication. Si cette revue ne peut pas être validée, le nouveau brouillon n'est pas publié. Il s'agit d'un contrôle automatique supplémentaire, pas d'une garantie de vérification humaine.
+
 Une fois **Publier le journal quotidien** réussi et les données du jour présentes, ouvre l'application et appuie sur l'icône d'actualisation. Les articles seront téléchargés et consultables sans connexion pendant sept jours. Le passage quotidien prépare également l'histoire du lendemain ; les contrôles d'urgences réutilisent ensuite cette préparation sans appel IA.
 
 ## 6. Revoir des éditions déjà publiées
@@ -81,6 +83,15 @@ python -m generator.app.revise --site site/v2 --recent 1
 python -m generator.app.revise --site site/v2 --recent 2
 ```
 
+Pour relire les textes déjà écrits sans les régénérer inutilement, ajoute **`--review-existing`** à l'une de ces commandes :
+
+```bash
+python -m generator.app.revise --site site/v2 --recent 1 --review-existing
+python -m generator.app.revise --site site/v2 --recent 2 --review-existing
+```
+
+Le texte existant est alors un brouillon à contrôler ; il ne sert jamais de source. La relecture s'appuie sur les articles originaux récupérés à nouveau et conserve leur développement utile. Le tour de France est reconstruit pour garder un sujet et ses preuves par paragraphe.
+
 La révision ne crée pas de nouvelle édition datée d'aujourd'hui. Elle garde les dates et le nombre d'articles, actualise les manifestes et produit un diagnostic `revision-health-YYYY-MM-DD.json` par date. Le workflow valide puis déploie les fichiers ; une commande locale seule ne les met pas en ligne. Les appels nécessaires utilisent les fournisseurs déjà configurés et leurs limites existantes.
 
 ## Signatures, notifications, budget
@@ -90,4 +101,5 @@ La révision ne crée pas de nouvelle édition datée d'aujourd'hui. Elle garde 
 - Garder **Cloudflare Workers Free**, sans abonnement, et surveiller le quota commun à toutes les applications du compte (L'actu du jour + My Daily World).
 - **Aucun besoin de clé supplémentaire ni d'API payante n'est confirmé pour ces corrections.** La disparition des rubriques à minuit était un problème d'affichage et de date. Une deuxième clé Groq de la même organisation n'augmente pas ses quotas ; les diagnostics doivent établir une limite réelle avant de modifier la configuration. Aucun paiement n'est activé par l'application.
 - Le budget maximal de réponse s'adapte au sujet : 1 800 tokens pour une brève, 2 800 pour une synthèse, 3 800 pour une analyse, 2 600 pour le tour de France et 450 pour l'histoire. Cloudflare plafonne ses réponses à 3 300 tokens. Ces budgets ne sont ni des factures ni des nombres de mots à remplir ; hadiths et portraits n'utilisent pas d'IA au quotidien.
+- Les appels de **rédaction et de relecture partagent les mêmes plafonds** : 18 appels au maximum et un seuil local de 65 000 tokens consommés chez Groq par exécution. La revue n'ajoute pas de budget séparé et n'active aucun paiement ; en maintenance, ces limites s'appliquent à chaque édition demandée.
 - Les APK et les articles sont distribués gratuitement via GitHub, sous réserve du respect des quotas et conditions de leurs services.

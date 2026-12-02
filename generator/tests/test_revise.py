@@ -278,18 +278,20 @@ def test_roundup_retrieves_only_dated_memory_refs_and_updates_only_its_date(monk
     assert usage['revision_details'][0]['state'] == 'revised'
 
 
-def configure_cli(monkeypatch, site, recent, revisions):
+def configure_cli(monkeypatch, site, recent, revisions, *, review_existing=False):
     class FixedDateTime(datetime):
         @classmethod
         def now(cls, tz=None):
             return NOW if tz else NOW.replace(tzinfo=None)
 
     monkeypatch.setattr(revise, 'datetime', FixedDateTime)
-    monkeypatch.setattr(sys, 'argv', ['revise', '--site', str(site), '--recent', str(recent)])
+    monkeypatch.setattr(sys, 'argv', ['revise', '--site', str(site), '--recent', str(recent)]
+                        + (['--review-existing'] if review_existing else []))
     monkeypatch.setattr(revise, 'load', lambda path: [FEED])
     monkeypatch.setattr(revise, 'configured', Provider)
 
-    def repair(site, old, now, provider, feeds):
+    def repair(site, old, now, provider, feeds, **options):
+        assert options['review_existing'] is review_existing
         revisions.append(old.edition_date)
         fresh = revised_article(old.articles[0]).model_copy(update={'id': old.articles[0].id})
         items = [fresh, *old.articles[1:]]
@@ -353,3 +355,33 @@ def test_command_rejects_more_than_two_dates_before_any_provider_call(monkeypatc
     with pytest.raises(SystemExit) as exc:
         revise.main()
     assert exc.value.code == 2
+
+
+def test_existing_review_keeps_old_prose_only_in_draft_not_evidence(monkeypatch, tmp_path):
+    existing = edition()
+    old = existing.articles[0]
+    monkeypatch.setattr(revise, 'make_facts', retrieved)
+
+    def check(candidate, facts, sources, provider, *args, **kwargs):
+        assert kwargs['edition_day'] == DAY
+        assert kwargs['initial_output']['paragraphes'] == old.paragraphs
+        assert kwargs['initial_output']['titre'] == old.title
+        assert 'oldprose' not in ' '.join(fact['text'] for fact in facts)
+        assert all(ref in {fact['id'] for fact in facts}
+                   for refs in kwargs['initial_output']['preuves'] for ref in refs)
+        provider.calls += 1
+        return revised_article(old), []
+
+    monkeypatch.setattr(writer, 'draft', check)
+    result, _, usage = revise.revise_edition(tmp_path, existing, NOW, Provider(), [FEED],
+                                            review_existing=True)
+    assert result.articles[0].id == old.id
+    assert usage['revision_details'][0]['state'] == 'revised'
+
+
+def test_command_explicitly_selects_existing_review(monkeypatch, tmp_path):
+    put(tmp_path, edition(), NOW)
+    revisions = []
+    configure_cli(monkeypatch, tmp_path, 1, revisions, review_existing=True)
+    assert revise.main() == 0
+    assert revisions == [DAY]
