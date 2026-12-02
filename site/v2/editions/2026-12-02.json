@@ -2,11 +2,11 @@
   "schema_version": 1,
   "edition_id": "2026-12-02-fr-FR",
   "edition_date": "2026-12-02",
-  "generated_at": "2026-12-02T18:56:22.971184Z",
+  "generated_at": "2026-12-02T20:15:19.079454Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
   "status": "partielle",
-  "minutes": 7,
+  "minutes": 6,
   "articles": [
     {
       "id": "73a6b45b9baa9da6ee2eac",
@@ -63,34 +63,6 @@
       "minutes": 1
     },
     {
-      "id": "7e5267048ba40d67217699",
-      "category": "Santé",
-      "title": "Les frappes russes en Ukraine relancent le risque d’exposition à l’amiante, un danger sanitaire latent",
-      "paragraphs": [
-        "Les bombardements russes sur les zones résidentielles ukrainiennes ont ravivé les craintes d’une crise sanitaire liée à l’amiante. Selon l’ONU, près de 70 % des toits ukrainiens sont recouverts de panneaux d’amiante, un matériau cancérigène. Lors d’une attaque à Kyiv, une famille a dû se réfugier dans la salle de bains pour échapper à l’explosion d’un entrepôt situé à 50 m de leur immeuble, illustrant la proximité du danger pour les civils.",
-        "Lorsque l’amiante est endommagé ou percuté par une frappe, il libère des micro‑fibres dans l’air qui, une fois inhalées, s’infiltrent profondément dans les poumons et peuvent provoquer, sur le long terme, des cancers, l’asbestose ou le mésothéliome. Ces fibres sont extrêmement fines et irréversibles, et les maladies associées ne se manifestent que plusieurs années après l’exposition, compliquant ainsi l’identification des victimes.",
-        "L’Ukraine a longtemps hésité à interdire l’amiante, sous la pression des entreprises minières russes, premier producteur mondial. Malgré les tentatives du ministère de la Santé en 2017, le bannissement complet n’a été adopté qu’en octobre 2023, après des années de lobbying et de désinformation affirmant à tort que l’amiante blanc était moins dangereux que d’autres formes. Le pays a ainsi hérité d’un patrimoine bâti où l’amiante était omniprésent, du revêtement de toits aux isolants muraux.",
-        "Aujourd’hui, les frappes aériennes transforment ce problème structurel en une menace immédiate pour la population civile et les services d’urgence. Les équipes de secours, qui interviennent quotidiennement sur les sites touchés, sont exposées aux poussières d’amiante transportées par le vent sur des dizaines de kilomètres. Le nombre de victimes civiles a augmenté de 95 % en octobre 2026 par rapport à l’année précédente, accentuant le risque d’une crise de santé publique à long terme."
-      ],
-      "image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Easter_Craiglockhart_Hill_-_geograph.org.uk_-_36913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "alt": "Photographie d’illustration — Santé",
-        "credit": "Kevin Rae",
-        "license": "CC BY-SA 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Easter_Craiglockhart_Hill_-_geograph.org.uk_-_36913.jpg"
-      },
-      "source_refs": [
-        {
-          "publisher": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo",
-          "language": "en",
-          "published_at": "2026-12-02T00:23:36Z"
-        }
-      ],
-      "word_count": 282,
-      "minutes": 2
-    },
-    {
       "id": "d392a6b71f7e0202ba54d6",
       "category": "Royaume-Uni",
       "title": "Le gouvernement britannique menacé de baisse réelle des salaires du secteur public, l’union Unite qualifie cela de « disgrâce »",
@@ -113,26 +85,6 @@
       "minutes": 1
     },
     {
-      "id": "823883b9864ad2fa0454aa",
-      "category": "Maroc",
-      "title": "Le Maroc se qualifie pour les demi-finales de la CAN 2026 de football de plage",
-      "paragraphs": [
-        "Le mercredi, le Maroc a battu la Mauritanie 7 – 5 à Saly, au Sénégal, lors de la troisième et dernière journée du groupe de la CAN 2026 de football de plage, assurant ainsi sa qualification pour les demi-finales avec la victoire parfaite.",
-        "Ce succès place le Maroc en tête du groupe 2 avec 9 points, suivi de l’Angola (6 points) et de la Mauritanie (3 points), tandis que le Malawi termine sans point, confirmant la place du Maroc au tableau final."
-      ],
-      "image": null,
-      "source_refs": [
-        {
-          "publisher": "Hespress",
-          "url": "https://www.hespress.com/%d9%85%d9%86%d8%aa%d8%ae%d8%a8-%d8%a7%d9%84%d8%b4%d8%a7%d8%b7%d8%a6%d9%8a%d8%a9-%d9%8a%d8%a8%d9%84%d8%ba-%d9%86%d8%b5%d9%81-%d9%86%d9%87%d8%a7%d8%a6%d9%8a-%d8%a7%d9%84%d9%83%d8%a7%d9%86-2-1849568.html",
-          "language": "ar",
-          "published_at": "2026-12-02T18:36:41Z"
-        }
-      ],
-      "word_count": 82,
-      "minutes": 1
-    },
-    {
       "id": "fe77e94cbd0c4db2e6cd1e",
       "category": "Environnement",
       "title": "Des scientifiques toulousains s’inspirent d’une enzyme de pastèque pour un nouveau procédé de fabrication du fer",
@@ -150,6 +102,62 @@
         }
       ],
       "word_count": 98,
+      "minutes": 1
+    },
+    {
+      "id": "92c11ba816418bd1cc527f",
+      "category": "Monde",
+      "title": "Hongrie – Peter Magyar lance le « New Deal » d’investissement 2027",
+      "paragraphs": [
+        "Le Premier ministre hongrois Peter Magyar a présenté un programme d’investissements baptisé « New Deal » pour l’année 2027, s’inspirant du plan américain de Franklin Roosevelt. Ce dispositif vise à relancer une économie en stagnation depuis les seize années du gouvernement précédent, en mobilisant les fonds européens débloqués après que la Hongrie a repris le respect de l’État de droit.",
+        "Près de 16 milliards d’euros récupérés auprès de l’Union européenne seront affectés à la rénovation des transports publics, du réseau ferroviaire, du système de distribution d’eau et à la construction de logements abordables, dans le cadre de la transition vers une économie plus verte.",
+        "Face à un déficit budgétaire de 7,5 % en 2026, le gouvernement compte également inciter les ménages à placer leurs économies privées – estimées à environ 27 milliards d’euros – dans le New Deal, en leur garantissant un rendement net d’impôts de 4 %."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Monde",
+        "credit": "NASA Earth Observatory",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261202-hongrie-le-premier-ministre-peter-magyar-annonce-un-grand-plan-d-investissement-baptis%C3%A9-new-deal",
+          "language": "fr",
+          "published_at": "2026-12-02T19:56:16Z"
+        }
+      ],
+      "word_count": 148,
+      "minutes": 1
+    },
+    {
+      "id": "7e5267048ba40d67217699",
+      "category": "Santé",
+      "title": "Asbestos dans l'air : les frappes russes aggravent le risque sanitaire en Ukraine",
+      "paragraphs": [
+        "La plupart des toits ukrainiens, estimés à 70 % par l’ONU, sont recouverts de panneaux d’amiante. Lors d’une frappe aérienne à Kyiv, Iryna a vu son appartement secoué et a cherché son fils, tandis que les décombres ont libéré des fibres d’amiante dans l’atmosphère, exposant les habitants à ce danger latent.",
+        "Le missile a touché un entrepôt à 50 m du bloc d’appartements, déclenchant un feu caractérisé par une odeur de métal brûlé et le craquement des feuilles de toiture. Iryna a décrit la panique et la crainte d’explosions secondaires, tandis que les fenêtres et portes sont restées fermées pour se protéger de la fumée et des particules d’amiante.",
+        "Lorsque l’amiante est endommagé, il libère des micro‑fibres qui, inhalées, s’accumulent dans les poumons et provoquent des cancers, l’asbestose ou le mésothéliome. Ces fibres sont si petites qu’elles ne peuvent être éliminées, et les maladies apparaissent souvent plusieurs années après l’exposition, compliquant le lien entre incident et diagnostic.",
+        "L’Ukraine a longtemps refusé d’interdire l’amiante, sous la pression des entreprises minières russes. Après plusieurs tentatives infructueuses, un bannissement complet a finalement été adopté en octobre 2023, alors que l’UE avait déjà interdit le matériau en 2005 et le Royaume‑Uni en 1999. Des experts soulignent que, malgré l’interdiction, la présence massive d’amiante dans les bâtiments rend la situation difficile à maîtriser.",
+        "Les frappes récentes augmentent le risque d’exposition pour les civils. Le nombre de victimes civiles a grimpé de 95 % en octobre 2026 par rapport à l’année précédente."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Easter_Craiglockhart_Hill_-_geograph.org.uk_-_36913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Santé",
+        "credit": "Kevin Rae",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Easter_Craiglockhart_Hill_-_geograph.org.uk_-_36913.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo",
+          "language": "en",
+          "published_at": "2026-12-02T00:23:36Z"
+        }
+      ],
+      "word_count": 246,
       "minutes": 1
     }
   ]
