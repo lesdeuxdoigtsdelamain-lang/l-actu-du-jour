@@ -5,15 +5,15 @@
       "schema_version": 1,
       "date": "2026-12-01",
       "path": "editions/2026-12-01.json",
-      "sha256": "f4149490b4b80c6fe6c9d31e7f6e7f8064faf7ecbe36fa15ec29bf5784fd1d49",
-      "published_at": "2026-12-02T00:36:05.003434Z"
+      "sha256": "8d56d2988e5c65f0321eda059b3358364525a52d6ca5f79c8b13af8ca19be66b",
+      "published_at": "2026-12-02T00:58:29.452262Z"
     },
     {
       "schema_version": 1,
       "date": "2026-11-30",
       "path": "editions/2026-11-30.json",
-      "sha256": "99fd7fdaaa9312bc36cad25b2af5c6a2279669c445ada231e24625fb6bdcc85f",
-      "published_at": "2026-12-02T00:36:05.003434Z"
+      "sha256": "e4226ec0dda70e47b557898ba2f672bf4bbdf6916fc7aaf8d8a8afff1d153b1b",
+      "published_at": "2026-12-02T00:58:29.452262Z"
     },
     {
       "schema_version": 1,

@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-02T00:36:05.003434+00:00",
+  "checked_at": "2026-12-02T00:58:29.452262+00:00",
   "state": "success",
   "reason": "Révision documentée du 2026-12-01: 6 articles revus, 6 articles conservés au total.",
   "feeds": {},
   "ai_usage": {
-    "calls": 6,
+    "calls": 7,
     "neurons": 0.0,
-    "groq_requests": 6,
-    "groq_tokens": 18781,
-    "groq_prompt_tokens": 15553,
-    "groq_completion_tokens": 3228,
+    "groq_requests": 7,
+    "groq_tokens": 20508,
+    "groq_prompt_tokens": 16089,
+    "groq_completion_tokens": 4419,
     "groq_usage_breakdown_complete": true,
-    "groq_usage_breakdown_calls": 6,
+    "groq_usage_breakdown_calls": 7,
     "groq_usage_breakdown_missing_calls": 0,
     "cloudflare_requests": 0,
     "providers": [
@@ -27,9 +27,9 @@
     },
     "groq_rate_limits": {
       "requests_limit_per_day": 1000,
-      "requests_remaining_per_day": 994,
+      "requests_remaining_per_day": 987,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 4928
+      "tokens_remaining_per_minute": 4460
     },
     "diagnostics": [],
     "quality_rejections": {},
@@ -37,15 +37,15 @@
     "revision_details": [
       {
         "id": "france-tour-2026-12-01",
-        "before_words": 175,
-        "after_words": 188,
+        "before_words": 188,
+        "after_words": 275,
         "state": "revised",
         "format": "tour_france",
         "evidence_words": 616
       },
       {
         "id": "bd13adc731715e2c611658",
-        "before_words": 102,
+        "before_words": 159,
         "after_words": 159,
         "state": "revised",
         "format": "synthese",
@@ -53,7 +53,7 @@
       },
       {
         "id": "88f19b26eb5085869bf16f",
-        "before_words": 123,
+        "before_words": 253,
         "after_words": 253,
         "state": "revised",
         "format": "synthese",
@@ -61,7 +61,7 @@
       },
       {
         "id": "21ca259c1c1e0ec0651bd5",
-        "before_words": 152,
+        "before_words": 207,
         "after_words": 207,
         "state": "revised",
         "format": "synthese",
@@ -69,7 +69,7 @@
       },
       {
         "id": "70981b4f3f7afda2d0e2cd",
-        "before_words": 148,
+        "before_words": 239,
         "after_words": 239,
         "state": "revised",
         "format": "synthese",
@@ -77,7 +77,7 @@
       },
       {
         "id": "8ba57f2fcc5ac9f121e213",
-        "before_words": 158,
+        "before_words": 258,
         "after_words": 258,
         "state": "revised",
         "format": "analyse",
