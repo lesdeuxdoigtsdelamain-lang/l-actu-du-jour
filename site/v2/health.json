@@ -1,17 +1,96 @@
 {
-  "checked_at": "2026-12-02T00:58:29.452262+00:00",
-  "state": "success",
-  "reason": "Révision documentée du 2026-12-01: 6 articles revus, 6 articles conservés au total.",
-  "feeds": {},
+  "checked_at": "2026-12-02T18:56:22.971184+00:00",
+  "state": "partial",
+  "reason": "Édition partielle: 6 articles, 7 min; Maroc au maximum une fois, contrôle des événements sur sept jours. Manque : tour France",
+  "feeds": {
+    "bbc-world": {
+      "ok": 26
+    },
+    "france24": {
+      "ok": 24
+    },
+    "aljazeera-en": {
+      "ok": 24
+    },
+    "rfi": {
+      "ok": 23
+    },
+    "bbc-business": {
+      "ok": 23
+    },
+    "aljazeera-ar": {
+      "ok": 25
+    },
+    "sky-world": {
+      "ok": 3
+    },
+    "bbc-science": {
+      "ok": 12
+    },
+    "hespress-ar": {
+      "ok": 12
+    },
+    "bbc-ar": {
+      "ok": 12
+    },
+    "bbc-uk": {
+      "ok": 24
+    },
+    "franceinfo": {
+      "ok": 27
+    },
+    "hespress-fr": {
+      "ok": 10
+    },
+    "nasa": {
+      "ok": 8
+    },
+    "nps": {
+      "error": "Payload too large"
+    },
+    "gov-uk": {
+      "ok": 20
+    },
+    "nsf": {
+      "ok": 0
+    },
+    "france24-france": {
+      "ok": 11
+    },
+    "sky-uk": {
+      "ok": 9
+    },
+    "rfi-france": {
+      "ok": 15
+    },
+    "alarabiya": {
+      "error": "HTTP 403"
+    },
+    "telquel": {
+      "error": "Disallowed host / scheme"
+    },
+    "globalvoices": {
+      "ok": 3
+    },
+    "globalvoices-ar": {
+      "ok": 0
+    },
+    "un-fr": {
+      "error": "HTTP 404"
+    },
+    "un-en": {
+      "error": "HTTP 404"
+    }
+  },
   "ai_usage": {
-    "calls": 7,
+    "calls": 16,
     "neurons": 0.0,
-    "groq_requests": 7,
-    "groq_tokens": 20508,
-    "groq_prompt_tokens": 16089,
-    "groq_completion_tokens": 4419,
+    "groq_requests": 16,
+    "groq_tokens": 48530,
+    "groq_prompt_tokens": 40137,
+    "groq_completion_tokens": 8393,
     "groq_usage_breakdown_complete": true,
-    "groq_usage_breakdown_calls": 7,
+    "groq_usage_breakdown_calls": 16,
     "groq_usage_breakdown_missing_calls": 0,
     "cloudflare_requests": 0,
     "providers": [
@@ -27,62 +106,14 @@
     },
     "groq_rate_limits": {
       "requests_limit_per_day": 1000,
-      "requests_remaining_per_day": 987,
+      "requests_remaining_per_day": 984,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 4460
+      "tokens_remaining_per_minute": 6585
     },
     "diagnostics": [],
-    "quality_rejections": {},
-    "quality_rejections_total": 0,
-    "revision_details": [
-      {
-        "id": "france-tour-2026-12-01",
-        "before_words": 188,
-        "after_words": 275,
-        "state": "revised",
-        "format": "tour_france",
-        "evidence_words": 616
-      },
-      {
-        "id": "bd13adc731715e2c611658",
-        "before_words": 159,
-        "after_words": 159,
-        "state": "revised",
-        "format": "synthese",
-        "evidence_words": 435
-      },
-      {
-        "id": "88f19b26eb5085869bf16f",
-        "before_words": 253,
-        "after_words": 253,
-        "state": "revised",
-        "format": "synthese",
-        "evidence_words": 463
-      },
-      {
-        "id": "21ca259c1c1e0ec0651bd5",
-        "before_words": 207,
-        "after_words": 207,
-        "state": "revised",
-        "format": "synthese",
-        "evidence_words": 364
-      },
-      {
-        "id": "70981b4f3f7afda2d0e2cd",
-        "before_words": 239,
-        "after_words": 239,
-        "state": "revised",
-        "format": "synthese",
-        "evidence_words": 657
-      },
-      {
-        "id": "8ba57f2fcc5ac9f121e213",
-        "before_words": 258,
-        "after_words": 258,
-        "state": "revised",
-        "format": "analyse",
-        "evidence_words": 804
-      }
-    ]
+    "quality_rejections": {
+      "chiffre sans preuve dans les sources": 4
+    },
+    "quality_rejections_total": 4
   }
 }
