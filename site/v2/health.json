@@ -1,40 +1,31 @@
 {
-  "checked_at": "2026-12-02T20:15:19.079454+00:00",
-  "state": "partial",
-  "reason": "Édition partielle: 6 articles, 6 min; Maroc au maximum une fois, contrôle des événements sur sept jours. Manque : tour France",
+  "checked_at": "2026-12-03T18:57:23.451706+00:00",
+  "state": "success",
+  "reason": "Édition complete: 6 articles, 9 min; Maroc au maximum une fois, contrôle des événements sur sept jours.",
   "feeds": {
-    "bbc-world": {
-      "ok": 26
+    "franceinfo": {
+      "ok": 28
     },
-    "bbc-uk": {
-      "ok": 27
-    },
-    "bbc-business": {
-      "ok": 23
-    },
-    "aljazeera-en": {
+    "france24": {
       "ok": 24
     },
-    "bbc-science": {
-      "ok": 12
-    },
-    "rfi": {
-      "ok": 23
+    "aljazeera-en": {
+      "ok": 25
     },
     "aljazeera-ar": {
       "ok": 25
     },
-    "sky-world": {
-      "ok": 3
+    "bbc-uk": {
+      "ok": 15
     },
-    "franceinfo": {
-      "ok": 29
+    "bbc-world": {
+      "ok": 32
     },
-    "hespress-fr": {
-      "ok": 9
+    "rfi": {
+      "ok": 23
     },
-    "france24": {
-      "ok": 24
+    "bbc-business": {
+      "ok": 23
     },
     "bbc-ar": {
       "ok": 12
@@ -42,38 +33,47 @@
     "hespress-ar": {
       "ok": 12
     },
-    "nasa": {
-      "ok": 8
+    "bbc-science": {
+      "ok": 21
     },
-    "nsf": {
-      "ok": 0
+    "hespress-fr": {
+      "ok": 10
     },
     "gov-uk": {
       "ok": 20
     },
-    "nps": {
-      "error": "Payload too large"
-    },
-    "france24-france": {
+    "nasa": {
       "ok": 10
     },
-    "alarabiya": {
+    "sky-world": {
+      "ok": 4
+    },
+    "nsf": {
+      "ok": 2
+    },
+    "france24-france": {
       "error": "HTTP 403"
+    },
+    "nps": {
+      "error": "Payload too large"
     },
     "rfi-france": {
       "ok": 15
     },
     "sky-uk": {
-      "ok": 9
+      "ok": 10
     },
-    "telquel": {
-      "error": "Disallowed host / scheme"
+    "alarabiya": {
+      "error": "HTTP 403"
     },
     "globalvoices-ar": {
       "ok": 0
     },
     "globalvoices": {
-      "ok": 3
+      "ok": 5
+    },
+    "telquel": {
+      "ok": 42
     },
     "un-fr": {
       "error": "HTTP 404"
@@ -83,14 +83,14 @@
     }
   },
   "ai_usage": {
-    "calls": 7,
+    "calls": 15,
     "neurons": 0.0,
-    "groq_requests": 7,
-    "groq_tokens": 26157,
-    "groq_prompt_tokens": 21484,
-    "groq_completion_tokens": 4673,
+    "groq_requests": 15,
+    "groq_tokens": 53572,
+    "groq_prompt_tokens": 42778,
+    "groq_completion_tokens": 10794,
     "groq_usage_breakdown_complete": true,
-    "groq_usage_breakdown_calls": 7,
+    "groq_usage_breakdown_calls": 15,
     "groq_usage_breakdown_missing_calls": 0,
     "cloudflare_requests": 0,
     "providers": [
@@ -106,15 +106,14 @@
     },
     "groq_rate_limits": {
       "requests_limit_per_day": 1000,
-      "requests_remaining_per_day": 993,
+      "requests_remaining_per_day": 985,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 4369
+      "tokens_remaining_per_minute": 5197
     },
     "diagnostics": [],
     "quality_rejections": {
-      "chiffre sans preuve dans les sources": 2,
-      "nombre de paragraphes ou preuves incoherent": 1
+      "les références techniques doivent figurer uniquement dans le champ preuves": 1
     },
-    "quality_rejections_total": 3
+    "quality_rejections_total": 1
   }
 }

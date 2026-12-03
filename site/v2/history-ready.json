@@ -1,26 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T20:20:52.489080Z",
+  "updated_at": "2026-12-03T19:11:12.608848Z",
   "history": [
-    {
-      "edition_date": "2026-12-02",
-      "event_date": "1942-12-02",
-      "lines": [
-        "Le 2 décembre 1942, à Chicago, l’équipe d’Enrico Fermi réalise la première réaction nucléaire en chaîne contrôlée et auto-entretenue.",
-        "L’expérience se déroule sous les tribunes du stade de l’université.",
-        "Elle ouvre la voie au développement des réacteurs nucléaires."
-      ],
-      "sources": [
-        {
-          "publisher": "Département de l’Énergie des États-Unis",
-          "url": "https://www.energy.gov/ne/articles/7-moments-december-changed-nuclear-energy-history"
-        },
-        {
-          "publisher": "Bibliothèque du Congrès des États-Unis",
-          "url": "https://www.loc.gov/item/today-in-history/december-02/"
-        }
-      ]
-    },
     {
       "edition_date": "2026-12-03",
       "event_date": "1992-12-03",
@@ -36,6 +17,24 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Aegean_Sea_(p%C3%A9trolier)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-12-04",
+      "event_date": "1942-12-04",
+      "lines": [
+        "Le 4 décembre 1942, la Carlson's patrol prend fin à Guadalcanal, après une opération du 2nd Raider Battalion menée par le capitaine Evans Carlson.",
+        "Cette patrouille, aussi appelée The Long Patrol, a marqué la fin d'une des actions les plus longues contre l'armée japonaise pendant la bataille."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/4_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Carlson's_patrol"
         }
       ]
     }
