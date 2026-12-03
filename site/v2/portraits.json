@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T23:10:37.319053Z",
+  "updated_at": "2026-12-03T01:17:47.475263Z",
   "portraits": [
+    {
+      "id": "portrait-nusayba-bint-kaab",
+      "name_fr": "Nusayba bint Ka‘b — Umm ‘Umâra",
+      "name_ar": "نسيبة بنت كعب — أم عمارة",
+      "period_fr": "VIIe siècle — Compagnonne du Prophète ﷺ",
+      "lines": [
+        "Nusayba bint Ka‘b, connue comme Umm ‘Umâra, était une Compagnonne issue des Ansâr de Médine.",
+        "Elle assista à l’engagement d’al-‘Aqaba, avant l’installation du Prophète ﷺ dans la ville.",
+        "Sa biographie rapporte qu’à Uhud elle participa à sa défense, avec des membres de sa famille.",
+        "Elle fut également présente à al-Hudaybiya, à Hunayn et, plus tard, à al-Yamâma.",
+        "Al-Dhahabî mentionne aussi des hadiths transmis par elle : son héritage comprend donc le témoignage et la transmission."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://islamweb.net/ar/library/content/60/183/أم-عمارة",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-03"
+    },
     {
       "id": "portrait-khabbab-ibn-al-aratt",
       "name_fr": "Khabbâb ibn al-Aratt",
@@ -140,28 +162,6 @@
         }
       ],
       "edition_date": "2026-11-27"
-    },
-    {
-      "id": "portrait-ibn-abd-al-barr",
-      "name_fr": "Ibn ‘Abd al-Barr",
-      "name_ar": "ابن عبد البر",
-      "period_fr": "Xe–XIe siècles — Savant d’al-Andalus",
-      "lines": [
-        "Ibn ‘Abd al-Barr était un savant andalou, spécialiste du hadith et du droit malikite.",
-        "Dans le Tamhîd, il étudia les chaînes de transmission et le sens des traditions du Muwatta’ de Mâlik.",
-        "Il poursuivit ce travail dans l’Istidhkâr, en présentant aussi les avis des juristes.",
-        "Il rédigea également des biographies de Compagnons et un ouvrage consacré au savoir et à sa transmission.",
-        "Ses livres réunirent ainsi l’étude des textes, leur compréhension juridique et la connaissance de ceux qui les avaient transmis."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://islamweb.net/ar/library/content/60/4369/ابن-عبد-البر",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-11-26"
     }
   ]
 }
