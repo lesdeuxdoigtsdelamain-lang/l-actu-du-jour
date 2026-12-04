@@ -1,25 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T20:15:15.387811Z",
+  "updated_at": "2026-12-04T18:11:59.584357Z",
   "history": [
-    {
-      "edition_date": "2026-12-03",
-      "event_date": "1992-12-03",
-      "lines": [
-        "Le 3 décembre 1992, le pétrolier grec Aegean Sea, chargé de 80 000 tonnes de brut, s’échoue près de La Corogne (Espagne) lors d’une tempête.",
-        "L’accident provoque une marée noire sur les côtes de la Galice."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/3_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Aegean_Sea_(p%C3%A9trolier)"
-        }
-      ]
-    },
     {
       "edition_date": "2026-12-04",
       "event_date": "1942-12-04",
@@ -35,6 +17,24 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Carlson's_patrol"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-12-05",
+      "event_date": "1933-12-05",
+      "lines": [
+        "Le 5 décembre 1933, le vingt‑et‑unième amendement a été ratifié, abolissant la prohibition du commerce et de la consommation d’alcool aux États‑Unis.",
+        "Cette décision a mis fin à la période de prohibition qui durait de 1920 à 1933."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/5_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Prohibition"
         }
       ]
     }
