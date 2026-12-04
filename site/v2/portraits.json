@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T22:17:25.404971Z",
+  "updated_at": "2026-12-04T00:06:10.314523Z",
   "portraits": [
+    {
+      "id": "portrait-abdallah-ibn-rawaha",
+      "name_fr": "‘Abd Allâh ibn Rawâha",
+      "name_ar": "عبد الله بن رواحة",
+      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
+      "lines": [
+        "‘Abd Allâh ibn Rawâha était un Compagnon médinois, poète et l’un des représentants des Ansâr.",
+        "Il participa à l’engagement d’al-‘Aqaba et à la bataille de Badr.",
+        "Il comptait parmi ceux qui savaient écrire et mit sa poésie au service de la communauté musulmane.",
+        "Le Prophète ﷺ lui confia temporairement la responsabilité de Médine lors d’une expédition.",
+        "Il fut ensuite désigné parmi les commandants de Mu’ta, où il mourut après Zayd et Ja‘far."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://islamweb.net/ar/library/index.php?ID=46&bk_no=60&flag=1&page=bookcontents",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-04"
+    },
     {
       "id": "portrait-nusayba-bint-kaab",
       "name_fr": "Nusayba bint Ka‘b — Umm ‘Umâra",
@@ -140,28 +162,6 @@
         }
       ],
       "edition_date": "2026-11-28"
-    },
-    {
-      "id": "portrait-al-qadi-iyad",
-      "name_fr": "Al-Qâdî ‘Iyâd",
-      "name_ar": "القاضي عياض",
-      "period_fr": "XIe–XIIe siècles — Savant malikite de Ceuta",
-      "lines": [
-        "Al-Qâdî ‘Iyâd était un juriste malikite originaire de Ceuta, formé auprès de nombreux savants.",
-        "Il associait l’étude des hadiths à celle de la langue arabe et de l’histoire.",
-        "Son Ikmâl poursuivit le commentaire du Sahîh de Muslim entrepris par al-Mâzirî.",
-        "Dans les Mashâriq al-anwâr, il expliqua notamment des termes difficiles rencontrés dans les traditions.",
-        "Ces ouvrages contribuèrent à rendre les recueils de hadiths plus compréhensibles pour les lecteurs et les étudiants du Maghreb et d’ailleurs."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://islamweb.net/ar/library/index.php?ID=5131&ayano=0&bk_no=60&bookhad=0&flag=1&idfrom=0&page=bookcontents",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-11-27"
     }
   ]
 }

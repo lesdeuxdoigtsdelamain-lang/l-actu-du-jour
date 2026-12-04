@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T22:17:19.697316Z",
+  "updated_at": "2026-12-04T00:06:04.377088Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-04",
+      "event_date": "1942-12-04",
+      "lines": [
+        "Le 4 décembre 1942, la Carlson's patrol prend fin à Guadalcanal, après une opération du 2nd Raider Battalion menée par le capitaine Evans Carlson.",
+        "Cette patrouille, aussi appelée The Long Patrol, a marqué la fin d'une des actions les plus longues contre l'armée japonaise pendant la bataille."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/4_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Carlson's_patrol"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-03",
       "event_date": "1992-12-03",
@@ -111,33 +129,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/A%C3%A9roport_de_Londres-Heathrow"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-11-27",
-      "event_date": "1790-11-27",
-      "lines": [
-        "Le 27 novembre 1790, à Paris, l'Assemblée constituante impose le serment aux ecclésiastiques.",
-        "Paris est la capitale de la France, située sur une boucle de la Seine.",
-        "L'Assemblée nationale constituante a été créée à la suite des états généraux de 1789."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/27_novembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Paris"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_nationale_constituante_(1789)"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Serment"
         }
       ]
     }
