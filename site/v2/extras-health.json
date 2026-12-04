@@ -1,26 +1,26 @@
 {
-  "checked_at": "2026-12-04T10:28:20.544116+00:00",
+  "checked_at": "2026-12-04T11:34:33.386301+00:00",
   "feeds": {
-    "hespress-fr": {
-      "ok": 10
-    },
-    "rfi-france": {
-      "ok": 13
-    },
-    "france24": {
-      "ok": 24
-    },
-    "france24-france": {
-      "ok": 14
-    },
     "rfi": {
       "ok": 23
     },
     "franceinfo": {
       "ok": 32
     },
+    "rfi-france": {
+      "ok": 11
+    },
+    "hespress-fr": {
+      "ok": 10
+    },
+    "france24-france": {
+      "ok": 17
+    },
+    "france24": {
+      "ok": 24
+    },
     "telquel": {
-      "error": "Disallowed host / scheme"
+      "ok": 33
     },
     "un-fr": {
       "error": "HTTP 404"
@@ -29,8 +29,26 @@
   "alerts_state": "checked",
   "history_date": "2026-12-04",
   "history_state": "cached",
-  "alert_count": 0,
-  "alert_memory": [],
+  "alert_count": 1,
+  "alert_memory": [
+    {
+      "id": "d9d3fc0f3ae36384c2b48c",
+      "title": "Hommage aux victimes de l'attentat de Trappes et La Verrière : \"Aimer la France oblige à regarder en face le racisme qui tue en France\",",
+      "summary": "",
+      "published_at": "2026-12-04T11:10:05Z",
+      "expires_at": "2026-12-04T14:10:05Z",
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261204-attentat-de-trappes-un-hommage-et-des-fractures"
+        }
+      ]
+    }
+  ],
   "history_available": true,
   "history_attempted_for": "2026-12-04",
   "history_ai_usage": {

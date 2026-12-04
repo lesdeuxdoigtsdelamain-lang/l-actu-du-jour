@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T10:28:20.544116Z",
-  "alerts": [],
+  "updated_at": "2026-12-04T11:34:33.386301Z",
+  "alerts": [
+    {
+      "id": "d9d3fc0f3ae36384c2b48c",
+      "title": "Hommage aux victimes de l'attentat de Trappes et La Verrière : \"Aimer la France oblige à regarder en face le racisme qui tue en France\",",
+      "summary": "",
+      "published_at": "2026-12-04T11:10:05Z",
+      "expires_at": "2026-12-04T14:10:05Z",
+      "sources": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261204-attentat-de-trappes-un-hommage-et-des-fractures"
+        }
+      ]
+    }
+  ],
   "history": [
     {
       "edition_date": "2026-12-04",
