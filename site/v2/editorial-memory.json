@@ -1,70 +1,4 @@
 {
-  "2026-11-28": [
-    {
-      "id": "ea133863c5cde8e584d53f",
-      "title": "Samedi 28 novembre, les manifestations contre les violences faites aux femmes et la vie chère ont rassemblé 44 500 personnes sur l’ensemble du territoire, selon le ministère de",
-      "category": "France",
-      "paragraphs": [
-        "Samedi 28 novembre, les manifestations contre les violences faites aux femmes et la vie chère ont rassemblé 44 500 personnes sur l’ensemble du territoire, selon le ministère de l’Intérieur. Le nombre est nettement inférieur aux 82 500 manifestants recensés la semaine précédente. À Paris, deux cortèges ont réuni 12 500 participants, alors que les chiffres de la semaine précédente variaient entre 21 500 et 45 000 selon les sources. Les rassemblements se sont étendus à plus d’une trentaine de villes, dont Lille, Lyon et Marseille, à l’appel d’associations féministes et d’organisations de jeunesse."
-      ],
-      "source_refs": [
-        {
-          "publisher": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261128-direct-france-journ%C3%A9e-de-mobilisation-pour-un-acte-vii-ralli%C3%A9-par-la-lutte-contre-les-violences-faites-aux-femmes",
-          "language": "fr",
-          "published_at": "2026-11-28T10:53:43+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e7bf6b428c713ed5cbe646",
-      "title": "À Biarritz, le banquet du Canon français a suscité l’opposition de plusieurs centaines de manifestants issus de plus de 30 organisations.",
-      "category": "France",
-      "paragraphs": [
-        "À Biarritz, le banquet du Canon français a suscité l’opposition de plusieurs centaines de manifestants issus de plus de 30 organisations. Les opposants ont tenté de bloquer l’accès aux 1 500 participants attendus, utilisant notamment des hampes de drapeaux basques. Les forces de l’ordre ont eu recours à des grenades lacrymogènes pour disperser la foule, tandis que sept policiers ont été blessés, dont un grièvement touché au coude par un objet contondant et transporté à l’hôpital de Bayonne."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/racisme/des-centaines-de-personnes-rassemblees-a-biarritz-contre-la-tenue-d-un-banquet-du-tres-controverse-canon-francais_8304570.html",
-          "language": "fr",
-          "published_at": "2026-11-28T17:28:14+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e04e99807379ad66d22601",
-      "title": "Le même jour, l’acte VII de la mobilisation sociale a eu lieu dans tout le pays, s’inscrivant dans la continuité de la journée internationale contre les violences faites aux",
-      "category": "France",
-      "paragraphs": [
-        "Le même jour, l’acte VII de la mobilisation sociale a eu lieu dans tout le pays, s’inscrivant dans la continuité de la journée internationale contre les violences faites aux femmes du 25 novembre. Les gilets jaunes ont rejoint le collectif #NousToutes pour une grande manifestation à Paris, prévue à 14 h au centre de la capitale, sous le slogan de convergence des luttes. Cette mobilisation s’inscrit dans un contexte de tension sociale qui se prolonge alors que la campagne présidentielle de 2027 bat son plein."
-      ],
-      "source_refs": [
-        {
-          "publisher": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261128-france-la-lutte-contre-les-violences-sexuelles-rallie-l-acte-vii-de-la-mobilisation-sociale",
-          "language": "fr",
-          "published_at": "2026-11-28T08:12:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "72cc3747c36a982d44adb7",
-      "title": "À Paris, cinq personnes ont été mises en examen pour meurtre en bande organisée après la mort d’un jeune homme retrouvé le 30‑31 mai, saignant abondamment du visage.",
-      "category": "France",
-      "paragraphs": [
-        "À Paris, cinq personnes ont été mises en examen pour meurtre en bande organisée après la mort d’un jeune homme retrouvé le 30‑31 mai, saignant abondamment du visage. Le parquet a indiqué que la victime avait reçu de nombreux coups aux abords des Champs‑Élysées, quelques jours après la victoire du PSG en Ligue des champions. Les autorités n’ont pas précisé les motivations des agresseurs, mais ont confirmé que la victime est décédée des suites de ses blessures quelques jours plus tard."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/justice/violences-apres-le-sacre-du-psg-cinq-personnes-mises-en-examen-pour-meurtre-en-bande-organisee-d-un-jeune-homme-aux-abords-des-champs-elysees_8304834.html",
-          "language": "fr",
-          "published_at": "2026-11-28T17:04:32+00:00"
-        }
-      ]
-    }
-  ],
   "2026-11-29": [
     {
       "id": "9b9f4764d44ec4a758e8da",
@@ -363,5 +297,6 @@
         }
       ]
     }
-  ]
+  ],
+  "2026-12-05": []
 }

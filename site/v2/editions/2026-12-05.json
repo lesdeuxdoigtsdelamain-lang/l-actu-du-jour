@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-05-fr-FR",
+  "edition_date": "2026-12-05",
+  "generated_at": "2026-12-05T17:46:47.805646Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "partielle",
+  "minutes": 11,
+  "articles": [
+    {
+      "id": "8f20de3c76ed4746328677",
+      "category": "Royaume-Uni",
+      "title": "Élection présidentielle en Gambie : un scrutin test pour la jeune démocratie",
+      "paragraphs": [
+        "Le samedi 5 décembre 2026, les électeurs gambiens sont appelés aux urnes pour élire leur nouveau président, marquant le premier scrutin depuis la fin de la dictature de Yahya Jammeh (1994‑2017). Depuis l’indépendance du Royaume‑Uni en 1965, le pays n’a connu que trois présidents. Sept candidats sont en lice, dont le chef de l’État sortant Adama Barrow, qui se présente pour un troisième mandat malgré l’absence de limitation constitutionnelle des mandats.",
+        "Le scrutin s’inscrit dans un contexte de promesses non tenues de réformes constitutionnelles. Barrow, arrivé au pouvoir en janvier 2017 après la chute de Jammeh, avait annoncé la révision de la loi fondamentale, mais n’a pas encore accompli cette réforme, même si la Constitution a été renouvelée dix ans plus tard. Cette situation alimente les revendications d’une partie de la population qui réclame un renforcement de l’État de droit et des réformes en profondeur.",
+        "Parmi les candidats, le plus jeune est Talib Ahmed Bensouda, maire du district de Kanifing, âgé de 40 ans, qui incarne une possible troisième voix pour la jeunesse, dont 40 % des moins de 35 ans se plaint de chômage et de corruption. Les problèmes d’infrastructures, comme les coupures d’eau et d’électricité récurrentes, ont déclenché de violentes manifestations en septembre, poussant de nombreux jeunes à tenter la traversée périlleuse de l’Atlantique vers l’Europe.",
+        "La Gambie utilise un système de vote particulier: chaque bureau de vote (1 773 au total) comporte sept urnes, une par candidat, et les électeurs glissent une bille dans l’urne de leur choix. Une cloche sonne pour confirmer le vote; si la bille n’est pas correctement insérée, la cloche reste muette et le président du bureau doit vérifier l’anomalie. Ce mécanisme, jugé simple et accessible aux personnes illettrées, réduit le nombre de bulletins nuls.",
+        "Les observateurs de la société civile, dont Biran Gai qui a mobilisé 1 100 observateurs, considèrent ce système comme un élément d’identité à préserver, tout en soulignant la nécessité éventuelle d’une réforme électorale. Le débat sur l’évolution du système de vote et sur les réformes constitutionnelles attendra les résultats du scrutin, qui détermineront les orientations politiques pour les années à venir."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/afrique/20261205-les-gambiens-se-rendent-aux-urnes-pour-%C3%A9lire-leur-pr%C3%A9sident-dans-un-test-pour-la-d%C3%A9mocratie",
+          "language": "fr",
+          "published_at": "2026-12-05T04:07:52Z"
+        }
+      ],
+      "word_count": 353,
+      "minutes": 2
+    },
+    {
+      "id": "60c98d258fb68997cc1a13",
+      "category": "Monde musulman",
+      "title": "Un pilote américain de F-16 secouru après un crash près du détroit d'Ormuz",
+      "paragraphs": [
+        "Le commandement américain pour le Moyen-Orient (Centcom) a confirmé que le pilote d’un F-16 s’est éjecté et a été secouru vendredi 4 décembre, après le crash de son avion aux abords du détroit d’Ormuz, au large des côtes d’Oman. Le président américain a annoncé que le pilote était en bonne santé, tandis que les autorités américaines ont indiqué qu’une enquête était ouverte pour déterminer la cause exacte de l’incident.",
+        "Le président américain, lors d’une interview sur Fox News, a évoqué plusieurs hypothèses: l’avion aurait pu être touché par un tir, ou bien le problème pourrait provenir d’une défaillance technique. Il a souligné que « on finit par toucher quelque chose de temps en temps » lorsqu’on tire suffisamment, laissant planer le doute sur l’implication d’un tir ami ou ennemi.",
+        "Le haut commandement militaire iranien a, quant à lui, déclaré que l’avion avait été abattu par un missile tiré par un autre F-16 américain, qualifiant l’incident de « tir ami ». Cette affirmation s’inscrit dans le contexte plus large du conflit au Moyen-Orient, où l’Iran réagit régulièrement aux passages de navires dans le détroit d’Ormuz, zone stratégique traversée par un cinquième du pétrole et du gaz naturel liquéfié mondial.",
+        "Des médias américains, dont le Washington Post, ont rapporté que le Pentagone penche pour une cause liée à un missile sol‑air iranien, tandis que le Wall Street Journal a indiqué que le pilote avait été récupéré à l’aide d’un drone naval. Les deux versions montrent que les autorités américaines n’ont pas encore tranché sur la responsabilité du crash, et que l’enquête reste en cours."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Mosques_in_Great_Britain-_Islamic_Architecture_in_the_UK%2C_c_1945_D24089.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Monde musulman",
+        "credit": "Ministry of Information Photo Division Photographer",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Mosques_in_Great_Britain-_Islamic_Architecture_in_the_UK%2C_c_1945_D24089.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran",
+          "language": "fr",
+          "published_at": "2026-12-05T16:32:54Z"
+        },
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/monde/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran",
+          "language": "fr",
+          "published_at": "2026-12-05T06:22:29Z"
+        }
+      ],
+      "word_count": 262,
+      "minutes": 2
+    },
+    {
+      "id": "2e1d2b7c01e90f3ceaa1bb",
+      "category": "Santé",
+      "title": "Santé : avancées du dialogue social entre le ministère et les syndicats du secteur",
+      "paragraphs": [
+        "Le ministère de la Santé et de la Protection sociale a tenu, les 3 et 4 décembre 2026, une série de réunions techniques avec les partenaires sociaux, sous l’égide de la Direction des ressources humaines, afin d’examiner plusieurs dossiers liés aux situations professionnelles et sociales des personnels de santé. Ces rencontres s’inscrivent dans la continuité des réunions présidées par le ministre les 13 et 14 novembre, visant à concrétiser les engagements pris avec les syndicats représentatifs du secteur.",
+        "Parmi les dossiers prioritaires, le projet de décret relatif au statut particulier du corps des assistants de santé a été revu. Le ministère a intégré les observations formulées lors des précédentes rencontres et prévoit de transmettre le texte à la procédure d’approbation le jeudi 10 décembre 2026, marquant ainsi une étape clé pour définir les missions et les parcours de carrière de cette catégorie de professionnels.",
+        "Le ministère a également présenté les grandes orientations du projet de décret concernant l’indemnité liée à la participation aux programmes sanitaires nationaux et l’indemnisation du travail dans les zones difficiles. Le texte a été transmis aux partenaires sociaux et sera soumis avant la fin du mois de décembre, avec l’objectif de parvenir à un accord lors d’une réunion prévue le 21 janvier 2027, afin de valoriser les efforts des professionnels et d’assurer une plus grande équité dans l’attribution des indemnités.",
+        "Le dossier de la mobilité des professionnels de santé figure parmi les priorités. Une réunion de coordination prévue le 7 décembre réunira les directions régionales de la santé, les groupements sanitaires territoriaux, l’Agence marocaine des médicaments et des produits de santé ainsi que l’Agence marocaine du sang. Elle visera à finaliser les projets de textes d’application relatifs au décret sur la mobilité, à examiner les contraintes d’application et à élaborer la liste des actes professionnels, avec une première base de discussion soumise aux partenaires sociaux avant la fin décembre."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Easter_Craiglockhart_Hill_-_geograph.org.uk_-_36913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Santé",
+        "credit": "Kevin Rae",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Easter_Craiglockhart_Hill_-_geograph.org.uk_-_36913.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "Hespress Français",
+          "url": "https://fr.hespress.com/499250-sante-le-ministere-annonce-de-nouvelles-avancees-dans-le-dialogue-social-avec-les-syndicats.html",
+          "language": "fr",
+          "published_at": "2026-12-05T10:37:34Z"
+        }
+      ],
+      "word_count": 313,
+      "minutes": 2
+    },
+    {
+      "id": "693e6475fb2fca360b4c22",
+      "category": "Science et technologie",
+      "title": "Audition du PDG de Nvidia, Jensen Huang, sur le détournement présumé de puces IA vers la Chine",
+      "paragraphs": [
+        "Lors d’une audition de trois heures au Sénat américain, Jensen Huang, PDG de Nvidia, a été fortement interrogé par les sénateurs sur le risque que les puces d’intelligence artificielle de son entreprise aient été introduites illégalement en Chine. Il a reconnu que, « regretfully, I do believe that computers are being smuggled with our chips in it », tout en précisant que ces fuites ne provenaient pas directement de Nvidia mais de ses clients, notamment le groupe Megaspeed, le plus grand acheteur de puces Nvidia en Asie du Sud‑Est.",
+        "Le contexte de cette audition s’inscrit dans une enquête américaine qui suit Megaspeed depuis 2024 pour suspicion d’avoir aidé à expédier des puces avancées vers la Chine. Huang a indiqué que des visites sur site en Malaisie avaient permis de constater que les boîtes contenant les puces n’étaient pas toujours accessibles aux équipes de Nvidia, ce qui a renforcé ses doutes. Malgré ces investigations, il a affirmé que les investigations internes n’avaient trouvé aucune preuve concrète de détournement.",
+        "L’interrogatoire a également abordé la relation extraconjugale de Huang avec Alice Huang, une femme accusée d’être liée à l’intelligence chinoise. Le PDG a admis la relation mais a nié toute transmission d’informations sensibles ou connaissance de son éventuel statut d’espionne. Les sénateurs, dont John Kennedy, ont vivement contesté ces affirmations, soulignant le volume d’achats de puces par la société d’Alice Huang et les risques géopolitiques associés.",
+        "Le président Donald Trump, qui avait soutenu le retour de Huang à la tête de Nvidia après son départ suite au scandale, a déclaré qu’il pouvait « très facilement changer d’avis » et a appelé à une enquête complète, tout en affirmant que le ministère de la Justice n’en menait pas encore une à ce jour. Par ailleurs, le vice‑président JD Vance aurait rassuré le conseil d’administration de Nvidia sur l’absence de preuve de faute, mais les sénateurs ont annoncé leur intention de convoquer le conseil pour vérifier les déclarations de Huang."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+          "language": "en",
+          "published_at": "2026-12-04T12:41:08Z"
+        }
+      ],
+      "word_count": 325,
+      "minutes": 2
+    },
+    {
+      "id": "4b8f9d37f10788259f5230",
+      "category": "Environnement",
+      "title": "« Je ne peux pas rentrer chez moi », la survivante népalaise Laxmi Pandey témoigne 100 jours après les inondations",
+      "paragraphs": [
+        "Laxmi Pandey, originaire de Baidur sur les rives du fleuve Trishuli, raconte qu’elle a cru mourir lorsque les eaux ont submergé la maison de sa famille en août, alors que la crue traversait la frontière Népal‑Tibet. Elle et ses proches ont été filmés, serrés sur le balcon de leur habitation, faisant signe à l’aide alors que les courants les emportaient, image qui est devenue virale. Elle explique à Merlyn Thomas de BBC Verify qu’elle n’a toujours pas pu regagner son domicile, même 100 jours après le drame.",
+        "Les autorités népalaises ont annoncé cette semaine que près de 4 000 personnes, initialement répertoriées comme disparues, sont désormais confirmées mortes, portant le bilan total du désastre à plus de 5 300 victimes."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o",
+          "language": "en",
+          "published_at": "2026-12-04T11:37:49Z"
+        },
+        {
+          "publisher": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo",
+          "language": "en",
+          "published_at": "2026-12-04T06:01:06Z"
+        }
+      ],
+      "word_count": 120,
+      "minutes": 1
+    },
+    {
+      "id": "aaeac9d887beb3380f4e76",
+      "category": "Économie",
+      "title": "Bitcoin chute à son plus bas niveau depuis deux ans face aux craintes liées à l'IA et à l'encryptage",
+      "paragraphs": [
+        "Le cours du bitcoin a atteint son plus bas niveau depuis deux ans, après une chute de plus de 14 % depuis jeudi matin. Cette baisse intervient alors que plusieurs des plus grandes entreprises technologiques ont appelé les organisations à mettre à jour leurs systèmes d’encryptage « au plus vite possible », craignant que les avancées récentes de l’intelligence artificielle ne permettent de contourner les protections cryptographiques. Les inquiétudes sont alimentées par la perspective d’une capacité future à « harvest now, decrypt later », c’est‑à‑dire voler des données chiffrées aujourd’hui pour les déchiffrer plus tard lorsque la technologie le permettra.",
+        "Les firmes signataires de l’accord, dont OpenAI, Anthropic, Microsoft et Google, ont souligné la nécessité d’établir des contrôles techniques internes afin de garantir la sécurité des modèles d’IA. Elles rappellent que la cryptographie, qui protège les portefeuilles de crypto‑actifs, repose sur des mathématiques complexes qui pourraient être compromises par des ordinateurs quantiques ou par des IA capables de résoudre ces problèmes plus rapidement. Selon un responsable d’une société de gestion d’actifs, le bitcoin se trouve « au cœur de la tempête » parce que la sécurité de la cryptomonnaie est directement mise en cause par ces risques technologiques.",
+        "Le gouvernement américain a convenu d’un calendrier volontaire avec six grandes entreprises technologiques pour définir des standards d’encryptage applicables à l’IA, tandis que le président Donald Trump a qualifié les modèles avancés de « superintelligence ». Aux États‑Unis, la NSA a averti que des découvertes non divulguées par les leaders de l’IA pourraient menacer les systèmes d’encryptage, bien qu’elle précise qu’il n’y a pas de menace « immédiate et généralisée ».",
+        "Aucun risque immédiat n’est confirmé, mais les acteurs du secteur crypto restent prudents. Certains observateurs estiment que le marché a « sur‑réagi » à l’avertissement, rappelant que les protocoles de sécurité sont déjà renforcés au niveau du code. D’autres, comme le gestionnaire de fonds Obe Ejikeme, jugent la chute du bitcoin comme une réaction attendue face à la mise sous les projecteurs de la sécurité des cryptomonnaies."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/The_Stock_Exchange_Building%2C_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Économie",
+        "credit": "Rharris",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Stock_Exchange_Building%2C_Brussels.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+          "language": "en",
+          "published_at": "2026-12-04T10:09:32Z"
+        }
+      ],
+      "word_count": 336,
+      "minutes": 2
+    }
+  ]
+}

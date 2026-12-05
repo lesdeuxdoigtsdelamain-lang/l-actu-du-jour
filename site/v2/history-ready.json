@@ -1,25 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:26:34.118771Z",
+  "updated_at": "2026-12-05T17:59:32.538892Z",
   "history": [
-    {
-      "edition_date": "2026-12-04",
-      "event_date": "1942-12-04",
-      "lines": [
-        "Le 4 décembre 1942, la Carlson's patrol prend fin à Guadalcanal, après une opération du 2nd Raider Battalion menée par le capitaine Evans Carlson.",
-        "Cette patrouille, aussi appelée The Long Patrol, a marqué la fin d'une des actions les plus longues contre l'armée japonaise pendant la bataille."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/4_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Carlson's_patrol"
-        }
-      ]
-    },
     {
       "edition_date": "2026-12-05",
       "event_date": "1933-12-05",
@@ -35,6 +17,24 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Prohibition"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-12-06",
+      "event_date": "2021-12-06",
+      "lines": [
+        "Le 6 décembre 2021, en Birmanie, Aung San Suu Kyi a été condamnée à deux ans de prison par la junte au pouvoir.",
+        "Cette décision a été prise par le Conseil administratif d'État, dirigé par le général Min Aung Hlaing, qui dirige la junte depuis le coup d’État de février 2021."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/6_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Conseil_administratif_d'%C3%89tat"
         }
       ]
     }

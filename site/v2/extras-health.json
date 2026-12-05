@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-05T17:25:50.848587+00:00",
+  "checked_at": "2026-12-05T17:59:32.538892+00:00",
   "feeds": {
-    "hespress-fr": {
-      "ok": 10
-    },
     "france24-france": {
       "ok": 24
     },
     "france24": {
       "ok": 23
     },
-    "rfi-france": {
-      "ok": 8
+    "hespress-fr": {
+      "ok": 10
+    },
+    "franceinfo": {
+      "ok": 28
     },
     "rfi": {
       "ok": 23
     },
-    "franceinfo": {
-      "ok": 28
+    "rfi-france": {
+      "ok": 7
     },
     "telquel": {
       "ok": 29
@@ -32,14 +32,14 @@
   "alert_count": 0,
   "alert_memory": [],
   "history_available": true,
-  "history_attempted_for": "2026-12-05",
+  "history_attempted_for": "2026-12-06",
   "history_ai_usage": {
     "calls": 1,
     "neurons": 0.0,
     "groq_requests": 1,
-    "groq_tokens": 860,
-    "groq_prompt_tokens": 583,
-    "groq_completion_tokens": 277,
+    "groq_tokens": 855,
+    "groq_prompt_tokens": 581,
+    "groq_completion_tokens": 274,
     "groq_usage_breakdown_complete": true,
     "groq_usage_breakdown_calls": 1,
     "groq_usage_breakdown_missing_calls": 0,
@@ -59,7 +59,7 @@
       "requests_limit_per_day": 1000,
       "requests_remaining_per_day": 985,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 5187
+      "tokens_remaining_per_minute": 4880
     },
     "diagnostics": []
   },
@@ -86,10 +86,16 @@
       "retryable": false,
       "state": "generated",
       "attempted_at": "2026-12-04T18:11:59.584357+00:00"
+    },
+    "2026-12-06": {
+      "count": 1,
+      "retryable": false,
+      "state": "generated",
+      "attempted_at": "2026-12-05T17:59:32.538892+00:00"
     }
   },
-  "history_ready_date": "2026-12-05",
-  "history_ready_state": "cached",
+  "history_ready_date": "2026-12-06",
+  "history_ready_state": "generated",
   "history_ready_available": true,
-  "history_ai_requests_this_run": 0
+  "history_ai_requests_this_run": 1
 }
