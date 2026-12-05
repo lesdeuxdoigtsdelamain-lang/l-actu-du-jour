@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T23:31:44.563797Z",
+  "updated_at": "2026-12-05T00:33:54.035721Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-05",
+      "event_date": "1933-12-05",
+      "lines": [
+        "Le 5 décembre 1933, le vingt‑et‑unième amendement a été ratifié, abolissant la prohibition du commerce et de la consommation d’alcool aux États‑Unis.",
+        "Cette décision a mis fin à la période de prohibition qui durait de 1920 à 1933."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/5_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Prohibition"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-04",
       "event_date": "1942-12-04",
@@ -107,28 +125,6 @@
         {
           "publisher": "ONU — Assemblée générale",
           "url": "https://unispal.un.org/pdfs/7F0AF2BD897689B785256C330061D253.pdf"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-11-28",
-      "event_date": "2023-11-28",
-      "lines": [
-        "Le 28 novembre 2023, Virgin Atlantic a effectué un vol transatlantique de Londres‑Heathrow à New York‑JFK.",
-        "Ce vol a été réalisé avec un Boeing 787 alimenté à 100 % de carburant durable d'aviation."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/28_novembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Carburant_durable_d'aviation"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/A%C3%A9roport_de_Londres-Heathrow"
         }
       ]
     }
