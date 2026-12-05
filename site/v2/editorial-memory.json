@@ -298,5 +298,70 @@
       ]
     }
   ],
-  "2026-12-05": []
+  "2026-12-05": [
+    {
+      "id": "a79f8469ba12b1fd6169fc",
+      "title": "Trois cas de diphtérie ont été diagnostiqués au sein d’une même famille au CHU de Lille.",
+      "category": "France",
+      "paragraphs": [
+        "Trois cas de diphtérie ont été diagnostiqués au sein d’une même famille au CHU de Lille. Le premier cas, un enfant en bas âge, a été admis aux urgences pédiatriques du CHU, ce qui a déclenché un dépistage immédiat auprès des membres de la famille et des soignants ayant eu contact avec lui. Au total, deux enfants et un adulte de la même famille ont été confirmés porteurs de la maladie bactérienne rare."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/maladie/trois-cas-de-diphterie-diagnostiques-au-sein-d-une-meme-famille-au-chu-de-lille_8316237.html",
+          "language": "fr",
+          "published_at": "2026-12-05T15:11:10+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0e266758c680322a3dd5b7",
+      "title": "Deux anciens proches de Marine Le Pen, Frédéric Chatillon et Axel Loustau, ont été mis en examen pour détournement de fonds publics en bande organisée, escroquerie au préjudice",
+      "category": "France",
+      "paragraphs": [
+        "Deux anciens proches de Marine Le Pen, Frédéric Chatillon et Axel Loustau, ont été mis en examen pour détournement de fonds publics en bande organisée, escroquerie au préjudice d’une personne publique et blanchiment en bande organisée. L’enquête, relancée depuis juillet 2024, porte également sur d’éventuels prêts illégaux et des prestations surfacturées lors des campagnes électorales du Rassemblement national en 2022 et 2024, les deux hommes étant placés sous contrôle judiciaire puis libérés sous caution."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/front-national/ce-que-l-on-sait-de-l-enquete-sur-les-frais-de-campagne-du-rn-en-2022-et-2024-apres-la-mise-en-examen-de-deux-ex-proches-de-marine-le-pen_8315916.html",
+          "language": "fr",
+          "published_at": "2026-12-05T14:40:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4b3fd981f4d214ff68d2f4",
+      "title": "L’équipe de France de handball a remporté son premier match de l’Euro en battant la Pologne 30‑17.",
+      "category": "France",
+      "paragraphs": [
+        "L’équipe de France de handball a remporté son premier match de l’Euro en battant la Pologne 30‑17. Le sélectionneur Sébastien Gardillou a souligné la mobilité défensive et la performance collective, 12 joueuses sur les 16 ayant inscrit au moins un but. Les Bleues ont affiché près de 70 % d’efficacité au tir, avec Hatadou Sako en garde et Léa Fargues marquant lors de sa première grande compétition internationale."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sports/handball/l-equipe-de-france-de-handball-entre-parfaitement-dans-son-euro-en-battant-la-pologne_8316381.html",
+          "language": "fr",
+          "published_at": "2026-12-05T18:29:28+00:00"
+        }
+      ]
+    },
+    {
+      "id": "16a5b44bc311805e5aea56",
+      "title": "Lors d’un déplacement au marché de Noël d’Amiens, le candidat d’extrême droite Éric Zemmour a dû écourter sa visite après avoir été ciblé par des slogans hostiles, des jets d’œufs",
+      "category": "France",
+      "paragraphs": [
+        "Lors d’un déplacement au marché de Noël d’Amiens, le candidat d’extrême droite Éric Zemmour a dû écourter sa visite après avoir été ciblé par des slogans hostiles, des jets d’œufs et d’autres projectiles. Un dispositif de police renforcé a permis son extraction vers la cathédrale Notre‑Dame d’Amiens, où il a été escorté hors du site sous la surveillance des forces de l’ordre."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-cible-par-des-slogans-hostiles-et-des-jets-d-ufs-lors-d-un-deplacement-a-amiens_8316459.html",
+          "language": "fr",
+          "published_at": "2026-12-05T18:18:02+00:00"
+        }
+      ]
+    }
+  ]
 }

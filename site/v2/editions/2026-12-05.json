@@ -2,11 +2,11 @@
   "schema_version": 1,
   "edition_id": "2026-12-05-fr-FR",
   "edition_date": "2026-12-05",
-  "generated_at": "2026-12-05T17:46:47.805646Z",
+  "generated_at": "2026-12-05T19:12:57.863753Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
-  "status": "partielle",
-  "minutes": 11,
+  "status": "complete",
+  "minutes": 13,
   "articles": [
     {
       "id": "8f20de3c76ed4746328677",
@@ -167,6 +167,46 @@
         }
       ],
       "word_count": 336,
+      "minutes": 2
+    },
+    {
+      "id": "france-tour-2026-12-05",
+      "category": "France",
+      "title": "Tour de l’actu en France — 5 décembre 2026",
+      "paragraphs": [
+        "Trois cas de diphtérie ont été diagnostiqués au sein d’une même famille au CHU de Lille. Le premier cas, un enfant en bas âge, a été admis aux urgences pédiatriques du CHU, ce qui a déclenché un dépistage immédiat auprès des membres de la famille et des soignants ayant eu contact avec lui. Au total, deux enfants et un adulte de la même famille ont été confirmés porteurs de la maladie bactérienne rare.",
+        "Deux anciens proches de Marine Le Pen, Frédéric Chatillon et Axel Loustau, ont été mis en examen pour détournement de fonds publics en bande organisée, escroquerie au préjudice d’une personne publique et blanchiment en bande organisée. L’enquête, relancée depuis juillet 2024, porte également sur d’éventuels prêts illégaux et des prestations surfacturées lors des campagnes électorales du Rassemblement national en 2022 et 2024, les deux hommes étant placés sous contrôle judiciaire puis libérés sous caution.",
+        "L’équipe de France de handball a remporté son premier match de l’Euro en battant la Pologne 30‑17. Le sélectionneur Sébastien Gardillou a souligné la mobilité défensive et la performance collective, 12 joueuses sur les 16 ayant inscrit au moins un but. Les Bleues ont affiché près de 70 % d’efficacité au tir, avec Hatadou Sako en garde et Léa Fargues marquant lors de sa première grande compétition internationale.",
+        "Lors d’un déplacement au marché de Noël d’Amiens, le candidat d’extrême droite Éric Zemmour a dû écourter sa visite après avoir été ciblé par des slogans hostiles, des jets d’œufs et d’autres projectiles. Un dispositif de police renforcé a permis son extraction vers la cathédrale Notre‑Dame d’Amiens, où il a été escorté hors du site sous la surveillance des forces de l’ordre."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/maladie/trois-cas-de-diphterie-diagnostiques-au-sein-d-une-meme-famille-au-chu-de-lille_8316237.html",
+          "language": "fr",
+          "published_at": "2026-12-05T15:11:10Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/front-national/ce-que-l-on-sait-de-l-enquete-sur-les-frais-de-campagne-du-rn-en-2022-et-2024-apres-la-mise-en-examen-de-deux-ex-proches-de-marine-le-pen_8315916.html",
+          "language": "fr",
+          "published_at": "2026-12-05T14:40:24Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sports/handball/l-equipe-de-france-de-handball-entre-parfaitement-dans-son-euro-en-battant-la-pologne_8316381.html",
+          "language": "fr",
+          "published_at": "2026-12-05T18:29:28Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-cible-par-des-slogans-hostiles-et-des-jets-d-ufs-lors-d-un-deplacement-a-amiens_8316459.html",
+          "language": "fr",
+          "published_at": "2026-12-05T18:18:02Z"
+        }
+      ],
+      "word_count": 277,
       "minutes": 2
     }
   ]
