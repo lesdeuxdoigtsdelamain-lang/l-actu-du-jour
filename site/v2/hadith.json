@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T23:08:05.309940Z",
+  "updated_at": "2026-12-06T00:02:32.797939Z",
   "hadiths": [
+    {
+      "id": "hadith-five-pillars",
+      "arabic": "بُنِيَ الإسلام على خمسٍ: شهادة أن لا إله إلا الله، وأن محمدًا رسول الله، وإقام الصلاة، وإيتاء الزكاة، وحجّ البيت، وصوم رمضان.",
+      "narrator_ar": "عبدالله بن عمر",
+      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
+      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
+      "translation_fr": "L'islam est bâti sur cinq fondements : attester que nul ne mérite l'adoration sauf Allah et que Muhammad est le Messager d'Allah, accomplir la prière, verser la zakat, effectuer le pèlerinage à la Maison sacrée et jeûner le Ramadan.",
+      "explanation_fr": "Ibn Bâz présente les cinq piliers comme les fondations sur lesquelles repose l’islam. Le témoignage de foi signifie réserver l’adoration à Allah et reconnaître Muhammad comme Son Messager, ce qui implique de suivre son enseignement. La conviction se traduit ensuite par la prière, la zakât, le jeûne de Ramadan et le pèlerinage selon la capacité.\n\nLe commentaire précise que ces fondations s’accompagnent d’autres devoirs : bien traiter ses parents, entretenir les liens familiaux et respecter les interdits. Le hadith permet donc de reconnaître les obligations centrales tout en gardant à l’esprit l’ensemble de la conduite demandée au musulman.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/3853/02-من-حديث-بني-الاسلام-على-خمس",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-06"
+    },
     {
       "id": "hadith-neighbor-and-speech",
       "arabic": "مَنْ كَانَ يُؤمِنُ بِاللَّهِ والْيَوْمِ الآخِرِ فَلْيُحْسِنْ إلى جارِهِ، ومَنْ كَانَ يُؤْمِنُ بِاللَّهِ واليومِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، ومَنْ كانَ يُؤمنُ باللَّهِ واليومِ الآخرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَسْكُتْ",
@@ -109,24 +127,6 @@
         }
       ],
       "edition_date": "2026-11-30"
-    },
-    {
-      "id": "hadith-not-deprived-of-kindness",
-      "arabic": "مَنْ يُحْرَمِ الرِّفْقَ يُحْرمِ الخيْرَ كُلَّهُ",
-      "narrator_ar": "جرير بن عبدالله",
-      "reference_ar": "رواه مسلم.",
-      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
-      "translation_fr": "Celui qui est privé de douceur est privé de tout bien.",
-      "explanation_fr": "Ibn Bâz présente la douceur comme une qualité importante dans les conseils, les relations familiales et la réconciliation. La dureté habituelle risque d’écarter les personnes du bien que l’on souhaite leur transmettre. Le hadith fait donc mesurer ce que l’on perd lorsque la rudesse domine les échanges.\n\nLe commentaire rappelle l’enseignement patient du Prophète ﷺ à un homme ignorant des règles de la mosquée. Il lui expliqua leur sens tout en demandant aux présents de le traiter avec douceur. Sagesse, humilité et attention à la personne accompagnent ainsi la correction et l’appel au bien.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/2540/217-من-حديث-ان-الله-رفيق-يحب-الرفق-ويعطي-على-الرفق-ما-لا-يعطي-على-العنف",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-11-29"
     }
   ]
 }

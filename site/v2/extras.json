@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T23:07:59.359068Z",
+  "updated_at": "2026-12-06T00:02:26.276534Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-06",
+      "event_date": "2021-12-06",
+      "lines": [
+        "Le 6 décembre 2021, en Birmanie, Aung San Suu Kyi a été condamnée à deux ans de prison par la junte au pouvoir.",
+        "Cette décision a été prise par le Conseil administratif d'État, dirigé par le général Min Aung Hlaing, qui dirige la junte depuis le coup d’État de février 2021."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/6_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Conseil_administratif_d'%C3%89tat"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-05",
       "event_date": "1933-12-05",
@@ -110,21 +128,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Convention-cadre_des_Nations_unies_sur_les_changements_climatiques"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-11-29",
-      "event_date": "1947-11-29",
-      "lines": [
-        "Le 29 novembre 1947, l’Assemblée générale de l’ONU adopte la résolution 181, qui recommande le partage de la Palestine sous mandat britannique.",
-        "Le plan prévoit un État arabe et un État juif, avec un régime international spécial pour Jérusalem.",
-        "Il prévoit également une union économique entre les deux États."
-      ],
-      "sources": [
-        {
-          "publisher": "ONU — Assemblée générale",
-          "url": "https://unispal.un.org/pdfs/7F0AF2BD897689B785256C330061D253.pdf"
         }
       ]
     }

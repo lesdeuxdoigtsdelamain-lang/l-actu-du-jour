@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T23:08:05.434984Z",
+  "updated_at": "2026-12-06T00:02:32.973462Z",
   "portraits": [
+    {
+      "id": "portrait-abu-ayyub",
+      "name_fr": "Abû Ayyûb al-Ansârî",
+      "name_ar": "أبو أيوب الأنصاري",
+      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
+      "lines": [
+        "Abû Ayyûb, de son nom Khâlid ibn Zayd, appartenait aux Ansâr de Médine.",
+        "Il accueillit le Prophète ﷺ chez lui lors de son arrivée dans la ville.",
+        "Cet hébergement dura jusqu’à la construction de la mosquée et d’un logement pour sa famille.",
+        "Il participa à Badr et transmit de nombreux hadiths, dont plusieurs figurent chez al-Bukhârî et Muslim.",
+        "Des Compagnons et des savants de la génération suivante apprirent auprès de lui, prolongeant son rôle de témoin des débuts médinois."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://islamweb.net/ar/library/content/60/217/أبو-أيوب-الأنصاري",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-06"
+    },
     {
       "id": "portrait-zayd-ibn-thabit",
       "name_fr": "Zayd ibn Thâbit",
@@ -139,29 +161,6 @@
         }
       ],
       "edition_date": "2026-11-30"
-    },
-    {
-      "id": "portrait-al-arqam",
-      "name_fr": "Al-Arqam ibn Abî al-Arqam",
-      "name_ar": "الأرقم بن أبي الأرقم",
-      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
-      "lines": [
-        "Al-Arqam était un Compagnon de La Mecque, parmi les premiers à embrasser l’islam.",
-        "Sa maison, située près d’al-Safâ, servit de refuge au Prophète ﷺ pendant les débuts de sa mission.",
-        "Il apporta ainsi un soutien concret à cette période où le Prophète devait se tenir à l’abri.",
-        "Il participa ensuite à la bataille de Badr aux côtés des musulmans.",
-        "Le Prophète ﷺ lui confia aussi une responsabilité liée à la collecte de l’aumône.",
-        "Al-Dhahabî le décrit comme un homme avisé de Quraysh, qui mourut à Médine."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://islamweb.net/ar/library/content/60/230/الأرقم-بن-أبي-الأرقم",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-11-29"
     }
   ]
 }
