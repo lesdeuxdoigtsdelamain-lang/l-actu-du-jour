@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-06T17:24:00.388291+00:00",
+  "checked_at": "2026-12-06T17:57:43.669969+00:00",
   "feeds": {
     "rfi-france": {
       "ok": 5
     },
-    "hespress-fr": {
-      "ok": 10
+    "franceinfo": {
+      "ok": 28
     },
     "rfi": {
       "ok": 23
     },
-    "franceinfo": {
-      "ok": 29
+    "hespress-fr": {
+      "ok": 10
     },
     "france24": {
       "ok": 24
     },
     "france24-france": {
-      "ok": 4
+      "ok": 5
     },
     "telquel": {
       "ok": 1
@@ -34,19 +34,17 @@
   "history_available": true,
   "history_attempted_for": "2026-12-06",
   "history_ai_usage": {
-    "calls": 1,
+    "calls": 0,
     "neurons": 0.0,
-    "groq_requests": 1,
-    "groq_tokens": 855,
-    "groq_prompt_tokens": 581,
-    "groq_completion_tokens": 274,
+    "groq_requests": 0,
+    "groq_tokens": 0,
+    "groq_prompt_tokens": 0,
+    "groq_completion_tokens": 0,
     "groq_usage_breakdown_complete": true,
-    "groq_usage_breakdown_calls": 1,
+    "groq_usage_breakdown_calls": 0,
     "groq_usage_breakdown_missing_calls": 0,
     "cloudflare_requests": 0,
-    "providers": [
-      "groq"
-    ],
+    "providers": [],
     "disabled_providers": [],
     "limits": {
       "writer_calls": 18,
@@ -55,12 +53,7 @@
       "cloudflare_calls": 4,
       "cloudflare_neurons": 3800
     },
-    "groq_rate_limits": {
-      "requests_limit_per_day": 1000,
-      "requests_remaining_per_day": 985,
-      "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 4880
-    },
+    "groq_rate_limits": {},
     "diagnostics": []
   },
   "history_attempts": {
@@ -94,8 +87,9 @@
       "attempted_at": "2026-12-05T17:59:32.538892+00:00"
     }
   },
-  "history_ready_date": "2026-12-06",
-  "history_ready_state": "cached",
-  "history_ready_available": true,
-  "history_ai_requests_this_run": 0
+  "history_ready_date": "2026-12-07",
+  "history_ready_state": "unavailable",
+  "history_ready_available": false,
+  "history_ai_requests_this_run": 0,
+  "history_ready_error": "ValueError"
 }
