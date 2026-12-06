@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T20:26:03.465789+00:00",
+  "checked_at": "2026-12-06T21:26:35.803581+00:00",
   "feeds": {
     "hespress-fr": {
       "ok": 9
@@ -7,17 +7,17 @@
     "france24": {
       "ok": 24
     },
-    "france24-france": {
-      "ok": 6
+    "rfi-france": {
+      "ok": 7
     },
     "rfi": {
-      "ok": 24
-    },
-    "rfi-france": {
-      "ok": 5
+      "ok": 23
     },
     "franceinfo": {
       "ok": 27
+    },
+    "france24-france": {
+      "ok": 6
     },
     "telquel": {
       "ok": 1
