@@ -1,11 +1,14 @@
 {
-  "checked_at": "2026-12-06T14:37:55.921214+00:00",
+  "checked_at": "2026-12-06T15:31:43.427445+00:00",
   "feeds": {
     "hespress-fr": {
       "ok": 10
     },
     "rfi": {
       "ok": 22
+    },
+    "franceinfo": {
+      "ok": 29
     },
     "rfi-france": {
       "ok": 5
@@ -16,11 +19,8 @@
     "france24": {
       "ok": 24
     },
-    "franceinfo": {
-      "ok": 29
-    },
     "telquel": {
-      "ok": 1
+      "error": "Disallowed host / scheme"
     },
     "un-fr": {
       "error": "HTTP 404"
