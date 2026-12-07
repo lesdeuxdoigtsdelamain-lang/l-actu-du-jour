@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T23:22:26.887119Z",
+  "updated_at": "2026-12-07T00:22:14.706475Z",
   "alerts": [],
   "history": [
     {
@@ -110,24 +110,6 @@
         {
           "publisher": "Bibliothèque du Congrès des États-Unis",
           "url": "https://www.loc.gov/exhibitions/rosa-parks-in-her-own-words/about-this-exhibition/the-bus-boycott/"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-11-30",
-      "event_date": "2023-11-30",
-      "lines": [
-        "Le 30 novembre 2023, la COP28 a débuté à Dubaï, aux Émirats arabes unis, et se poursuivra jusqu'au 12 décembre.",
-        "Elle réunit les représentants des pays signataires de la convention-cadre des Nations unies sur les changements climatiques (CCNUCC)."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/30_novembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Convention-cadre_des_Nations_unies_sur_les_changements_climatiques"
         }
       ]
     }

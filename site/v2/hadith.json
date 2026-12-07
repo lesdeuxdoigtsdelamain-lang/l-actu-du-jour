@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T23:22:32.883735Z",
+  "updated_at": "2026-12-07T00:22:20.599993Z",
   "hadiths": [
+    {
+      "id": "hadith-every-kindness",
+      "arabic": "كُلُّ مَعْرُوفٍ صَدَقَةٌ.",
+      "narrator_ar": "جابر",
+      "reference_ar": "رواه البخاري.",
+      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî.",
+      "translation_fr": "Tout acte de bien est une aumône.",
+      "explanation_fr": "Ibn Bâz explique que l’aumône comprend toutes les formes de bien utiles à autrui. Il cite le salut, la réponse au salut, la visite au malade, l’accompagnement des funérailles, l’orientation vers une bonne action et l’intervention en faveur d’une aide bénéfique. Le don d’argent fait donc partie d’un ensemble plus vaste.\n\nLe commentaire encourage à saisir ces occasions, même lorsque l’effort paraît modeste. Il rappelle que les petites bonnes actions comptent auprès d’Allah. Chacun peut ainsi participer au bien par une présence, une parole ou un service, en recherchant la récompense d’Allah selon ce qu’il est capable d’accomplir.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/2190/52-من-حديث-من-صلى-البردين-دخل-الجنة",
+          "language": "ar"
+        },
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/154/4--من-حديث-لا-يحل-لمسلم-ان-يهجر-اخاه-فوق-ثلاث-ليال",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-07"
+    },
     {
       "id": "hadith-five-pillars",
       "arabic": "بُنِيَ الإسلام على خمسٍ: شهادة أن لا إله إلا الله، وأن محمدًا رسول الله، وإقام الصلاة، وإيتاء الزكاة، وحجّ البيت، وصوم رمضان.",
@@ -109,24 +133,6 @@
         }
       ],
       "edition_date": "2026-12-01"
-    },
-    {
-      "id": "hadith-intentions",
-      "arabic": "إنما الأعمال بالنيات، وإنما لكل امرئٍ ما نوى، فمَن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله، ومَن كانت هجرته لدنيا يُصيبها أو امرأةٍ ينكحها فهجرته إلى ما هاجر إليه.",
-      "narrator_ar": "عمر بن الخطاب",
-      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
-      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
-      "translation_fr": "Les actes ne valent que par les intentions, et chacun n'obtient que ce qu'il a eu l'intention d'accomplir. Celui dont l'émigration est pour Allah et Son Messager, son émigration est pour Allah et Son Messager. Celui dont l'émigration vise un bien de ce monde ou une femme à épouser, son émigration est vers ce pour quoi il a émigré.",
-      "explanation_fr": "Ibn Bâz rappelle que l’intention du cœur compte dans la valeur des actes et leur récompense. L’exemple de l’émigration montre qu’un même déplacement peut être accompli pour Allah et Son Messager, ou pour un avantage matériel. Le croyant examine donc ce qu’il recherche réellement en agissant.\n\nCette vigilance concerne la prière et le jeûne, mais aussi la visite d’un malade, l’accompagnement d’un défunt ou les transactions. Le commentaire invite à rechercher l’agrément d’Allah, sans ostentation. Il précise également qu’une intention sincère doit s’accompagner d’un acte conforme à l’enseignement du Prophète ﷺ : ces deux exigences se complètent.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/3852/01-من-حديث-انما-الاعمال-بالنيات-وانما-لكل-امرى-ما-نوى",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-11-30"
     }
   ]
 }
