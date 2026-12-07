@@ -1,84 +1,84 @@
 {
-  "checked_at": "2026-12-06T17:44:58.740656+00:00",
+  "checked_at": "2026-12-07T18:02:07.210646+00:00",
   "state": "success",
-  "reason": "Édition complete: 6 articles, 11 min; Maroc au maximum une fois, contrôle des événements sur sept jours.",
+  "reason": "Édition complete: 6 articles, 10 min; Maroc au maximum une fois, contrôle des événements sur sept jours.",
   "feeds": {
     "bbc-world": {
-      "ok": 29
-    },
-    "rfi": {
-      "ok": 23
-    },
-    "bbc-business": {
-      "ok": 11
+      "ok": 30
     },
     "france24": {
       "ok": 24
     },
-    "aljazeera-en": {
-      "ok": 23
-    },
-    "bbc-science": {
-      "ok": 8
-    },
-    "sky-world": {
-      "ok": 8
-    },
-    "hespress-fr": {
-      "ok": 10
-    },
-    "hespress-ar": {
+    "bbc-ar": {
       "ok": 12
     },
     "bbc-uk": {
-      "ok": 25
+      "ok": 22
     },
-    "bbc-ar": {
+    "rfi": {
+      "ok": 24
+    },
+    "bbc-business": {
+      "ok": 19
+    },
+    "aljazeera-en": {
+      "ok": 22
+    },
+    "bbc-science": {
+      "ok": 12
+    },
+    "sky-world": {
+      "ok": 4
+    },
+    "hespress-fr": {
       "ok": 9
+    },
+    "franceinfo": {
+      "ok": 30
     },
     "aljazeera-ar": {
       "ok": 25
     },
-    "nasa": {
-      "ok": 1
+    "hespress-ar": {
+      "ok": 12
     },
-    "telquel": {
-      "error": "Disallowed host / scheme"
+    "nasa": {
+      "ok": 5
     },
     "nsf": {
-      "ok": 0
-    },
-    "nps": {
-      "error": "Payload too large"
-    },
-    "gov-uk": {
-      "ok": 5
-    },
-    "franceinfo": {
-      "ok": 28
-    },
-    "rfi-france": {
-      "ok": 5
-    },
-    "france24-france": {
-      "ok": 5
+      "ok": 1
     },
     "alarabiya": {
       "error": "HTTP 403"
     },
+    "nps": {
+      "error": "Payload too large"
+    },
+    "france24-france": {
+      "ok": 11
+    },
+    "rfi-france": {
+      "ok": 19
+    },
     "sky-uk": {
-      "ok": 9
+      "ok": 10
+    },
+    "gov-uk": {
+      "ok": 20
+    },
+    "telquel": {
+      "error": "Disallowed host / scheme"
     },
     "globalvoices": {
-      "ok": 2
+      "ok": 3
     },
     "globalvoices-ar": {
       "ok": 0
     },
-    "un-fr": {
+    "un-en": {
       "error": "HTTP 404"
     },
-    "un-en": {
+    "un-fr": {
       "error": "HTTP 404"
     }
   },
@@ -86,9 +86,9 @@
     "calls": 14,
     "neurons": 0.0,
     "groq_requests": 14,
-    "groq_tokens": 48517,
-    "groq_prompt_tokens": 38607,
-    "groq_completion_tokens": 9910,
+    "groq_tokens": 47990,
+    "groq_prompt_tokens": 37664,
+    "groq_completion_tokens": 10326,
     "groq_usage_breakdown_complete": true,
     "groq_usage_breakdown_calls": 14,
     "groq_usage_breakdown_missing_calls": 0,
@@ -108,11 +108,11 @@
       "requests_limit_per_day": 1000,
       "requests_remaining_per_day": 986,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 4719
+      "tokens_remaining_per_minute": 6166
     },
     "diagnostics": [],
     "quality_rejections": {
-      "chiffre sans preuve dans les sources": 2
+      "passage source recopie sans reformulation": 2
     },
     "quality_rejections_total": 2
   }

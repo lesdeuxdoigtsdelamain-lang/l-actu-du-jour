@@ -1,40 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:14:16.682611Z",
+  "updated_at": "2026-12-07T18:14:56.972124Z",
   "history": [
     {
-      "edition_date": "2026-12-05",
-      "event_date": "1933-12-05",
+      "edition_date": "2026-12-08",
+      "event_date": "2024-12-08",
       "lines": [
-        "Le 5 décembre 1933, le vingt‑et‑unième amendement a été ratifié, abolissant la prohibition du commerce et de la consommation d’alcool aux États‑Unis.",
-        "Cette décision a mis fin à la période de prohibition qui durait de 1920 à 1933."
+        "Le 8 décembre 2024, des rebelles ont pris le contrôle de Damas et ont renversé le président Bachar al‑Assad.",
+        "Bachar al‑Assad était président de la Syrie depuis le 17 juillet 2000 jusqu’à ce renversement."
       ],
       "sources": [
         {
           "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/5_décembre"
+          "url": "https://fr.wikipedia.org/wiki/8_décembre"
         },
         {
           "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Prohibition"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-06",
-      "event_date": "2021-12-06",
-      "lines": [
-        "Le 6 décembre 2021, en Birmanie, Aung San Suu Kyi a été condamnée à deux ans de prison par la junte au pouvoir.",
-        "Cette décision a été prise par le Conseil administratif d'État, dirigé par le général Min Aung Hlaing, qui dirige la junte depuis le coup d’État de février 2021."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/6_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Conseil_administratif_d'%C3%89tat"
+          "url": "https://fr.wikipedia.org/wiki/Bachar_el-Assad"
         }
       ]
     }
