@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T23:43:46.681956Z",
+  "updated_at": "2026-12-08T00:42:09.754233Z",
   "portraits": [
+    {
+      "id": "portrait-ubayy-ibn-kaab",
+      "name_fr": "Ubayy ibn Ka‘b",
+      "name_ar": "أبي بن كعب",
+      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
+      "lines": [
+        "Ubayy ibn Ka‘b était un Compagnon des Ansâr, issu de la famille des Banû al-Najjâr à Médine.",
+        "Il participa à l’engagement d’al-‘Aqaba et à la bataille de Badr.",
+        "Il apprit le Coran auprès du Prophète ﷺ et compta parmi les grandes autorités de sa récitation.",
+        "Ibn ‘Abbâs, Anas ibn Mâlik et Abû al-‘Âliya figurent parmi ceux qui reçurent son enseignement.",
+        "Par ces élèves, son savoir contribua à la transmission du Coran entre les Compagnons et les générations suivantes."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://islamweb.net/ar/library/content/60/96/أبي-بن-كعب",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-08"
+    },
     {
       "id": "portrait-abu-al-darda",
       "name_fr": "Abû al-Dardâ’",
@@ -133,34 +155,6 @@
         }
       ],
       "edition_date": "2026-12-02"
-    },
-    {
-      "id": "portrait-musab-ibn-umayr",
-      "name_fr": "Mus‘ab ibn ‘Umayr",
-      "name_ar": "مصعب بن عمير",
-      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
-      "lines": [
-        "Mus‘ab ibn ‘Umayr était un jeune Mecquois de Quraysh, devenu musulman dès les premiers temps.",
-        "Le Prophète ﷺ l’envoya à Médine pour enseigner le Coran et les principes de l’islam.",
-        "Il logeait chez As‘ad ibn Zurâra et dirigeait aussi la prière des nouveaux musulmans.",
-        "Cette mission d’enseignement contribua à établir la communauté médinoise avant l’arrivée du Prophète ﷺ.",
-        "Il participa à Badr, puis mourut à Uhud, où il portait l’étendard des musulmans."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://www.islamweb.net/ar/library/index.php?ID=13&bk_no=60&flag=1&page=bookcontents",
-          "language": "ar"
-        },
-        {
-          "publisher": "مكتبة إسلام ويب — السيرة النبوية",
-          "scholar": "الإمام عبد الملك بن هشام، عن محمد بن إسحاق",
-          "url": "https://islamweb.net/ar/library/content/58/511/إرسال-الرسول-مصعبا-مع-وفد-العقبة",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-01"
     }
   ]
 }

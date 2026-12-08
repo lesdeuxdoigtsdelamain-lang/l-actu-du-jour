@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T23:43:46.523617Z",
+  "updated_at": "2026-12-08T00:42:09.555400Z",
   "hadiths": [
+    {
+      "id": "hadith-mercy-for-others",
+      "arabic": "مَنْ لا يَرْحَمْ لا يُرْحَمْ",
+      "narrator_ar": "أبو هريرة",
+      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
+      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
+      "translation_fr": "Celui qui ne fait pas miséricorde ne recevra pas miséricorde.",
+      "explanation_fr": "Ibn Bâz replace cette parole dans son contexte : le Prophète ﷺ embrassait son petit-fils al-Hasan, tandis qu’un homme s’étonnait de cette tendresse envers les enfants. Le hadith souligne la valeur de la compassion et la gravité d’un cœur qui s’habitue à la dureté.\n\nLe commentaire élargit cette attention aux personnes faibles et aux malades. Il rappelle aussi que le Prophète ﷺ pleura devant la souffrance d’un enfant. La miséricorde se traduit donc par une affection réelle, des gestes de douceur et une attitude humble. Montrer sa tendresse envers un enfant fait partie de ce bon comportement.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/2295/295-من-حديث-لا-تحقرن-من-المعروف-شيىا-ولو-ان-تلقى-اخاك-بوجه-طليق",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-08"
+    },
     {
       "id": "hadith-every-kindness",
       "arabic": "كُلُّ مَعْرُوفٍ صَدَقَةٌ.",
@@ -115,24 +133,6 @@
         }
       ],
       "edition_date": "2026-12-02"
-    },
-    {
-      "id": "hadith-small-kindness",
-      "arabic": "لا تَحقِرَنَّ مِنَ المَعْرُوف شَيْئًا، وَلَو أنْ تَلقَى أخَاكَ بوجهٍ طليقٍ",
-      "narrator_ar": "أبو ذر",
-      "reference_ar": "رواه مسلم.",
-      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
-      "translation_fr": "Ne méprise aucun bien, ne serait-ce que de rencontrer ton frère avec un visage souriant.",
-      "explanation_fr": "Pour Ibn Bâz, le bien comprend des gestes accessibles, comme saluer et accueillir son frère avec un visage ouvert. On peut manquer d’argent tout en faisant preuve de bienveillance. Le hadith invite donc à prendre au sérieux ces attentions que leur simplicité pourrait faire négliger.\n\nLe commentaire relie cette attitude à l’humilité et au bon comportement : répandre le salut, offrir à manger et accueillir chaleureusement les autres. Ces gestes concernent aussi les rencontres ordinaires. Il s’agit de rechercher le bien que l’on peut réellement apporter, sans attendre de disposer de grandes ressources.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/2295/295-من-حديث-لا-تحقرن-من-المعروف-شيىا-ولو-ان-تلقى-اخاك-بوجه-طليق",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-01"
     }
   ]
 }

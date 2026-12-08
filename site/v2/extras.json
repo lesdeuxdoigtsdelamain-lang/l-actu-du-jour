@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T23:43:41.034346Z",
+  "updated_at": "2026-12-08T00:42:03.969544Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-08",
+      "event_date": "2024-12-08",
+      "lines": [
+        "Le 8 décembre 2024, des rebelles ont pris le contrôle de Damas et ont renversé le président Bachar al‑Assad.",
+        "Bachar al‑Assad était président de la Syrie depuis le 17 juillet 2000 jusqu’à ce renversement."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/8_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Bachar_el-Assad"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-06",
       "event_date": "2021-12-06",
@@ -91,25 +109,6 @@
         {
           "publisher": "Bibliothèque du Congrès des États-Unis",
           "url": "https://www.loc.gov/item/today-in-history/december-02/"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-01",
-      "event_date": "1955-12-01",
-      "lines": [
-        "Le 1er décembre 1955, Rosa Parks est arrêtée à Montgomery, en Alabama, après avoir refusé de céder sa place à un passager blanc dans un autobus.",
-        "Son arrestation déclenche un boycott des bus de la ville.",
-        "Cette mobilisation devient un moment majeur du mouvement américain pour les droits civiques."
-      ],
-      "sources": [
-        {
-          "publisher": "Bibliothèque du Congrès des États-Unis",
-          "url": "https://www.loc.gov/item/today-in-history/december-01/"
-        },
-        {
-          "publisher": "Bibliothèque du Congrès des États-Unis",
-          "url": "https://www.loc.gov/exhibitions/rosa-parks-in-her-own-words/about-this-exhibition/the-bus-boycott/"
         }
       ]
     }
