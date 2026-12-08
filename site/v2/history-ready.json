@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T19:43:14.527855Z",
+  "updated_at": "2026-12-08T18:11:52.824089Z",
   "history": [
     {
       "edition_date": "2026-12-08",
@@ -17,6 +17,24 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Bachar_el-Assad"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-12-09",
+      "event_date": "2016-12-09",
+      "lines": [
+        "Le 9 décembre 2016, le Parlement sud‑coréen vote la destitution de la présidente Park Geun‑hye.",
+        "Cette décision suit le scandale Choi Soon‑sil, qui a révélé l’influence de la confidente sur le président."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/9_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Scandale_Choi_Soon-sil"
         }
       ]
     }

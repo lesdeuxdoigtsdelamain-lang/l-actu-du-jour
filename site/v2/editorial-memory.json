@@ -1,54 +1,4 @@
 {
-  "2026-12-01": [
-    {
-      "id": "eca75edc26a66922d4de3d",
-      "title": "À l'occasion de la journée mondiale de lutte contre le sida, l'association Sida info service a constaté une hausse des sollicitations adressées à l'intelligence artificielle pour",
-      "category": "France",
-      "paragraphs": [
-        "À l'occasion de la journée mondiale de lutte contre le sida, l'association Sida info service a constaté une hausse des sollicitations adressées à l'intelligence artificielle pour obtenir des informations sur le VIH et d'autres IST. La directrice de l'association, la docteure Arame Mbodje, indique que les internautes posent des questions telles que les modes de transmission du VIH ou les risques liés aux chlamydias et au papillomavirus humain. L'IA, testée par l'association, fournit des réponses correctes mais renvoie souvent les usagers vers les conseillers de Sida info service pour des informations complémentaires."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/sida/on-va-beaucoup-plus-loin-l-intelligence-artificielle-peut-repondre-aux-questions-sur-le-vih-mais-n-offre-pas-d-accompagnement-souligne-sida-info-service_8309643.html",
-          "language": "fr",
-          "published_at": "2026-12-01T16:56:16+00:00"
-        }
-      ]
-    },
-    {
-      "id": "74478ca8b22d88d1a2946f",
-      "title": "Les fouilles ont repris mardi à Sérignac-sur-Garonne, à une dizaine de kilomètres d'Agen, dans le cadre de l'enquête sur la disparition de Marion Wagon, âgée de 10 ans en 1996.",
-      "category": "France",
-      "paragraphs": [
-        "Les fouilles ont repris mardi à Sérignac-sur-Garonne, à une dizaine de kilomètres d'Agen, dans le cadre de l'enquête sur la disparition de Marion Wagon, âgée de 10 ans en 1996. Une trentaine de gendarmes, mobilisés par le pôle \"cold cases\" du parquet de Nanterre, ratisseront la propriété d'un agriculteur de 76 ans, présent sur les lieux mais non placé en garde à vue. Les investigations, qui pourraient durer jusqu'à deux semaines, visent à élucider ce dossier qui avait suscité un fort retentissement national à l'époque des faits, le 14 novembre 1996."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-ce-que-l-on-sait-de-l-agriculteur-qui-possede-la-propriete-sur-laquelle-des-fouilles-sont-menees_8309697.html",
-          "language": "fr",
-          "published_at": "2026-12-01T18:34:57+00:00"
-        }
-      ]
-    },
-    {
-      "id": "98cd4628ce1a2836cfb6cd",
-      "title": "L'Inserm a publié une modélisation de l'épidémie d'Ebola en République démocratique du Congo, identifiant onze pays africains à haut risque d'importation du virus.",
-      "category": "France",
-      "paragraphs": [
-        "L'Inserm a publié une modélisation de l'épidémie d'Ebola en République démocratique du Congo, identifiant onze pays africains à haut risque d'importation du virus. Cette analyse, basée sur la mobilité aérienne et terrestre ainsi que sur l'état des systèmes de santé, souligne que la combinaison d'une incubation prolongée (de 2 à 21 jours), d'une forte mobilité transfrontalière et du transport aérien favorise la propagation régionale. L'Inserm rappelle que la souche Bundibugyo présente un taux de létalité proche de 50 % et signale qu'un cas a été détecté en France le 24 juin 2026."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-inserm-a-mene-une-modelisation-du-virus-ebola-pour-freiner-l-epidemie-en-republique-democratique-du-congo_8309883.html",
-          "language": "fr",
-          "published_at": "2026-12-01T17:30:35+00:00"
-        }
-      ]
-    }
-  ],
   "2026-12-02": [],
   "2026-12-03": [
     {
@@ -376,6 +326,72 @@
           "url": "https://www.franceinfo.fr/environnement/crise-climatique/pose-de-volets-travaux-dans-les-etablissements-scolaires-financement-ce-qu-il-faut-retenir-du-plan-du-gouvernement-pour-accelerer-l-adaptation-de-la-france-un-climat-a-4-c_8318109.html",
           "language": "fr",
           "published_at": "2026-12-07T12:59:12+00:00"
+        }
+      ]
+    }
+  ],
+  "2026-12-08": [
+    {
+      "id": "9d4355da90668d04403e41",
+      "title": "Les députés socialistes, La France insoumise, les écologistes et les communistes annoncent chacun le dépôt d’une motion de censure après le déclenchement du 49.3 sur la première",
+      "category": "France",
+      "paragraphs": [
+        "Les députés socialistes, La France insoumise, les écologistes et les communistes annoncent chacun le dépôt d’une motion de censure après le déclenchement du 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale. Sandrine Runel, cheffe de file des députés socialistes, dénonce que le gouvernement n’a « jamais cherché un compromis » et affirme que la macronie a refusé toutes les propositions possibles. Olivier Faure, président du PS, reproche au gouvernement d’avoir choisi une rigueur extrême sans mobiliser les ressources financières disponibles, avant que le Premier ministre Sébastien Lecornu ne confirme l’usage du 49.3."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html",
+          "language": "fr",
+          "published_at": "2026-12-08T16:26:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "caac23df88f93d4836b205",
+      "title": "La NASA a présenté les premières images du Nancy Grace Roman Telescope, un nouvel instrument d’observation coûtant plus de 4 milliards de dollars, lancé fin août 2026.",
+      "category": "France",
+      "paragraphs": [
+        "La NASA a présenté les premières images du Nancy Grace Roman Telescope, un nouvel instrument d’observation coûtant plus de 4 milliards de dollars, lancé fin août 2026. Ce télescope, qui succède aux missions Hubble (1990) et James Webb (2021), permet de cartographier le cosmos et d’étudier la matière noire et l’énergie noire, qui représentent 95 % de l’univers. Les scientifiques qualifient les clichés obtenus de « rien de moins que magiques », soulignant le potentiel de cet outil pour percer les grands mystères de la physique."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sciences/astronomie/on-a-l-impression-de-voir-le-ciel-avec-des-yeux-superpuissants-que-montrent-les-premieres-images-du-nouveau-telescope-spatial-de-la-nasa_8319798.html",
+          "language": "fr",
+          "published_at": "2026-12-08T17:00:03+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2e4748b7cc0d45e9bfd704",
+      "title": "Michael Jordan a annoncé un don de 20 millions de dollars (environ 18 millions d’euros) destiné à un fonds d’aide aux anciens joueurs de la NBA confrontés à des problèmes de santé",
+      "category": "France",
+      "paragraphs": [
+        "Michael Jordan a annoncé un don de 20 millions de dollars (environ 18 millions d’euros) destiné à un fonds d’aide aux anciens joueurs de la NBA confrontés à des problèmes de santé mentale ou à des difficultés financières. Cette initiative s’inscrit dans un contexte où plusieurs anciens basketteurs, comme Kevin Love ou DeMar DeRozan, ont rendu publics leurs combats contre la dépression, les crises d’angoisse et des gestions financières précaires après leur carrière."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sports/basket/nba/michael-jordan-verse-20-millions-de-dollars-pour-aider-les-anciens-joueurs-de-nba-en-difficulte_8320395.html",
+          "language": "fr",
+          "published_at": "2026-12-08T16:26:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "1a8f299ba07d6b91ad17d3",
+      "title": "Le milliardaire français Vincent Bolloré, visé par des accusations de corruption et de détournement de confiance liées à des campagnes électorales au Togo et en Guinée, a été",
+      "category": "France",
+      "paragraphs": [
+        "Le milliardaire français Vincent Bolloré, visé par des accusations de corruption et de détournement de confiance liées à des campagnes électorales au Togo et en Guinée, a été agressé à l’entrée d’un tribunal parisien. Un manifestant de 74 ans, qui a refusé de serrer la main du dirigeant, l’a frappé au visage en l’accusant d’avoir volé à Michel Rocard, ancien Premier ministre décédé en 2016. Bolloré nie toute implication dans les faits reprochés."
+      ],
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo",
+          "language": "en",
+          "published_at": "2026-12-08T02:05:35+00:00"
         }
       ]
     }

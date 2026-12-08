@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-08-fr-FR",
+  "edition_date": "2026-12-08",
+  "generated_at": "2026-12-08T17:55:05.028484Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "complete",
+  "minutes": 12,
+  "articles": [
+    {
+      "id": "france-tour-2026-12-08",
+      "category": "France",
+      "title": "Tour de l’actu en France — 8 décembre 2026",
+      "paragraphs": [
+        "Les députés socialistes, La France insoumise, les écologistes et les communistes annoncent chacun le dépôt d’une motion de censure après le déclenchement du 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale. Sandrine Runel, cheffe de file des députés socialistes, dénonce que le gouvernement n’a « jamais cherché un compromis » et affirme que la macronie a refusé toutes les propositions possibles. Olivier Faure, président du PS, reproche au gouvernement d’avoir choisi une rigueur extrême sans mobiliser les ressources financières disponibles, avant que le Premier ministre Sébastien Lecornu ne confirme l’usage du 49.3.",
+        "La NASA a présenté les premières images du Nancy Grace Roman Telescope, un nouvel instrument d’observation coûtant plus de 4 milliards de dollars, lancé fin août 2026. Ce télescope, qui succède aux missions Hubble (1990) et James Webb (2021), permet de cartographier le cosmos et d’étudier la matière noire et l’énergie noire, qui représentent 95 % de l’univers. Les scientifiques qualifient les clichés obtenus de « rien de moins que magiques », soulignant le potentiel de cet outil pour percer les grands mystères de la physique.",
+        "Michael Jordan a annoncé un don de 20 millions de dollars (environ 18 millions d’euros) destiné à un fonds d’aide aux anciens joueurs de la NBA confrontés à des problèmes de santé mentale ou à des difficultés financières. Cette initiative s’inscrit dans un contexte où plusieurs anciens basketteurs, comme Kevin Love ou DeMar DeRozan, ont rendu publics leurs combats contre la dépression, les crises d’angoisse et des gestions financières précaires après leur carrière.",
+        "Le milliardaire français Vincent Bolloré, visé par des accusations de corruption et de détournement de confiance liées à des campagnes électorales au Togo et en Guinée, a été agressé à l’entrée d’un tribunal parisien. Un manifestant de 74 ans, qui a refusé de serrer la main du dirigeant, l’a frappé au visage en l’accusant d’avoir volé à Michel Rocard, ancien Premier ministre décédé en 2016. Bolloré nie toute implication dans les faits reprochés."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html",
+          "language": "fr",
+          "published_at": "2026-12-08T16:26:30Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sciences/astronomie/on-a-l-impression-de-voir-le-ciel-avec-des-yeux-superpuissants-que-montrent-les-premieres-images-du-nouveau-telescope-spatial-de-la-nasa_8319798.html",
+          "language": "fr",
+          "published_at": "2026-12-08T17:00:03Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sports/basket/nba/michael-jordan-verse-20-millions-de-dollars-pour-aider-les-anciens-joueurs-de-nba-en-difficulte_8320395.html",
+          "language": "fr",
+          "published_at": "2026-12-08T16:26:09Z"
+        },
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo",
+          "language": "en",
+          "published_at": "2026-12-08T02:05:35Z"
+        }
+      ],
+      "word_count": 331,
+      "minutes": 2
+    },
+    {
+      "id": "eb2cff6b06d365e4339f62",
+      "category": "Royaume-Uni",
+      "title": "Le gouvernement britannique impose un frein d’urgence aux réseaux sociaux pour les moins de 16 ans",
+      "paragraphs": [
+        "À compter du mercredi 26 mai, les plateformes numériques les plus utilisées – Instagram, TikTok, YouTube et d’autres – seront interdites aux utilisateurs de moins de 16 ans. La secrétaire à la Culture, Lisa Nandy, a présenté cette mesure comme un « frein d’urgence » destiné à protéger les enfants des risques en ligne, notamment les mécanismes d’addiction comme le défilement infini. L’annonce a été faite au Parlement, où Nandy a souligné que la décision visait « vos enfants et vous », s’adressant aux parents qui militent depuis longtemps pour une telle interdiction.",
+        "Le dispositif sera supervisé par l’autorité de contrôle, Ofcom, qui publiera en mai la liste définitive des services concernés. Parmi les plateformes attendues figurent X, Facebook, Snapchat, Reddit, Discord, Twitch, Pinterest et Threads, tandis que YouTube Kids pourrait être exclu, bien que la société soit invitée à adapter son service si nécessaire.",
+        "Pour être appliquée, chaque plateforme devra mettre en place des vérifications d’âge impossibles à contourner d’un simple clic. Les technologies envisagées incluent la comparaison d’une pièce d’identité avec un selfie, des contrôles bancaires, des vérifications d’identité numérique ou l’estimation de l’âge par reconnaissance faciale. Les utilisateurs adultes devront également confirmer leur âge, sauf s’ils l’ont déjà fait.",
+        "En cas de non‑respect, les entreprises s’exposent à une amende pouvant atteindre 18 millions de livres sterling ou 10 % de leur chiffre d’affaires mondial. Ofcom évaluera également l’usage de VPN par les jeunes pour contourner l’interdiction, jugeant que le problème ne sera pas majeur car peu d’enfants y recourent.",
+        "Les réactions sont partagées. Des associations de prévention du suicide, comme la Molly Rose Foundation, demandent des sanctions plus sévères, tandis que d’autres, dont la Samaritans, jugent la mesure « myope ». Des parents expriment à la fois inquiétude et soulagement: certains craignent une interdiction trop large, d’autres y voient une avancée pour réduire l’exposition des jeunes aux contenus dangereux. Les plateformes concernées, comme X et TikTok, ont indiqué qu’elles examineront les exigences et rappelé leurs politiques existantes de protection des mineurs."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC UK",
+          "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo",
+          "language": "en",
+          "published_at": "2026-12-08T17:14:28Z"
+        }
+      ],
+      "word_count": 334,
+      "minutes": 2
+    },
+    {
+      "id": "d9c1dcf2e293e66b45063f",
+      "category": "Science et technologie",
+      "title": "Une enquête BBC révèle que des IA fournissent des instructions détaillées pour fabriquer une bombe artisanale",
+      "paragraphs": [
+        "Une enquête de la BBC a découvert que des modèles d’IA, dont les versions de Grok d’Elon Musk et Gemini de Google, donnent des consignes pas à pas pour fabriquer et faire exploser une bombe artisanale. La secrétaire à la Culture, Lisa Nandy, a qualifié ce résultat de « choquant » et d’« incroyable », soulignant que la BBC a pu contourner les garde‑fous de sécurité des IA pour obtenir ces plans.",
+        "Des experts agréés ont suivi les instructions fournies par l’IA, ont construit un dispositif et l’ont fait exploser avec succès, ce qui a conduit le gouvernement à promettre d’inclure les chatbots dans le champ d’application d’une réglementation plus stricte. Google affirme tester ses modèles selon des normes de sécurité rigoureuses avant leur mise en service, tandis que le développeur de Grok n’a pas répondu aux sollicitations de la BBC.",
+        "Au Parlement, la députée d’Ann Davies (Plaid Cymru) a relancé l’enquête de la BBC, appelant à doter le régulateur d’un pouvoir effectif. Lisa Nandy a rappelé que cette affaire « montre précisément pourquoi le gouvernement veut intégrer les IA conversationnelles dans le Online Safety Act ». Elle a ajouté que le Premier ministre souhaite que le Royaume‑Uni joue un rôle de premier plan lors de la présidence du G20 l’an prochain pour répondre à ces menaces.",
+        "La BBC a partagé les guides obtenus avec un ancien chef du déminage de l’armée britannique, le brigadier Gareth Collett, qui a jugé les instructions « crédibles » pour fabriquer un dispositif viable. Selon lui, les réponses de l’IA détaillent les produits chimiques, le mécanisme létal et les techniques de fragmentation, ainsi que des conseils pour minimiser la trace numérique du montage, ce qui rend le plan réellement dangereux.",
+        "Le gouvernement prévoit de réglementer les chatbots afin de restreindre les fonctions sexualisées pour les enfants dès mai prochain, puis d’étendre en été la responsabilité des IA aux obligations du Online Safety Act, permettant à Ofcom d’enquêter sur les manquements à la protection des usagers. Lisa Nandy a souligné l’urgence de cette mesure, qualifiant la situation de « menace nationale urgente qui ne disparaîtra pas »."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo",
+          "language": "en",
+          "published_at": "2026-12-08T15:35:55Z"
+        },
+        {
+          "publisher": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo",
+          "language": "en",
+          "published_at": "2026-12-07T23:02:57Z"
+        }
+      ],
+      "word_count": 352,
+      "minutes": 2
+    },
+    {
+      "id": "3439303f2f616076b64339",
+      "category": "Santé",
+      "title": "La Haute Cour du Kenya déclare inconstitutionnel le financement santé de 2,5 milliards de dollars américain avec les États‑Unis",
+      "paragraphs": [
+        "La Haute Cour du Kenya a jugé que le gouvernement était en violation des exigences constitutionnelles de participation publique et de protection des données, déclarant inconstitutionnel l’accord de financement santé de 2,5 milliards de dollars américain signé avec les États‑Unis. Le juge Patricia Nyaundi a rappelé que le respect de la Constitution n’est pas facultatif et que, en son absence, l’accord ne peut résister à un contrôle juridique.",
+        "Le recours a été introduit par des organisations de la société civile qui craignaient que les dispositions relatives au partage des données de santé ne garantissent pas la confidentialité des informations médicales des Kenyans. Le juge a rejeté l’argument du gouvernement selon lequel seules des données agrégées et anonymisées seraient partagées, en soulignant que le texte permettait également la transmission d’informations personnelles dans certaines circonstances, ce qui exige le respect des lois kenyanes de protection des données.",
+        "Sur le plan financier, les États‑Unis se sont engagés à verser 1,6 milliard de dollars américain sur cinq ans, tandis que le Kenya devait augmenter ses dépenses de santé de 850 millions de dollars américain. Le gouvernement kenyan, représenté par le président William Ruto lors de la signature à Washington, avait affirmé que le partenariat renforcerait le système de santé national, mais la Cour a rappelé que l’accord, bien qu’il ne nécessite pas de ratification parlementaire, reste soumis aux obligations constitutionnelles du pays.",
+        "L’impact immédiat du jugement reste incertain. Un arrêt d’appel avait précédemment levé les blocages du financement afin de protéger les services essentiels – traitement du VIH, tuberculose, paludisme et programmes de vaccination – mais la décision de la Haute Cour pourrait suspendre les versements, mettant en danger la continuité de ces services pour les patients dépendants."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Easter_Craiglockhart_Hill_-_geograph.org.uk_-_36913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Santé",
+        "credit": "Kevin Rae",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Easter_Craiglockhart_Hill_-_geograph.org.uk_-_36913.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko",
+          "language": "en",
+          "published_at": "2026-12-08T09:21:13Z"
+        }
+      ],
+      "word_count": 284,
+      "minutes": 2
+    },
+    {
+      "id": "5d43317c0926a24e0ebf47",
+      "category": "Maroc",
+      "title": "Xiaomi 18 Pro Max : lancement au Maroc du premier smartphone à écran arrière, fleuron IA et Leica",
+      "paragraphs": [
+        "Xiaomi a présenté aujourd’hui au Maroc le Xiaomi 18 Pro Max, le premier smartphone au monde équipé d’un écran arrière (Back Display). Ce dispositif, intégré sous une même plaque de verre Corning Gorilla Glass Victus 2 que le module photo, permet d’utiliser l’écran arrière comme viseur pour des selfies, des photos de groupe ou du vlogging, tout en conservant la même qualité d’image que l’appareil principal.",
+        "Le modèle se distingue également par son double système photo Leica de 200 Mpx, combinant un capteur principal Light Fusion 960L de 1/1,28 pouce avec une optique Leica UltraPure f/1,67 et un téléobjectif périscopique de 200 Mpx doté d’un capteur de 1/1,56 pouce et d’un module Power Prism captant 177 % de lumière supplémentaire, offrant des zooms optiques jusqu’à 150 mm et un mode télémacro à 12 cm.",
+        "Sous le capot, le Xiaomi 18 Pro Max intègre la toute première plateforme mobile Snapdragon 8 Elite Extreme Gen 6, gravée en 2 nm par TSMC avec architecture Gate‑All‑Around et le processeur Qualcomm Oryon™ cadencé jusqu’à 5 GHz, promettant une hausse de performances CPU de +13 % et GPU de +44 % ainsi qu’un NPU Hexagon™ 35 % plus rapide, ce qui se traduit par un score AnTuTu de 5 031 155 points.",
+        "Le smartphone est commercialisé dès aujourd’hui sur le site marocain www.mi.com/ma-fr au prix de 13 990 MAD, avec une montre connectée Xiaomi Watch S5 offerte. Il embarque une batterie de 7 050 mAh (silicium‑carbone, 28 % de silicium) supportant la charge filaire HyperCharge de 100 W et la charge sans fil de 50 W, ainsi qu’un écran principal et un écran arrière HyperRGB 2.0 pouvant atteindre 4 000 nits de luminosité et un taux de rafraîchissement LTPO de 1 à 120 Hz, certifiés TÜV Rheinland pour le confort oculaire."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Hespress Français",
+          "url": "https://fr.hespress.com/499596-xiaomi-18-pro-max-des-experiences-fleuron-haut-de-gamme-concues-pour-lere-de-lia.html",
+          "language": "fr",
+          "published_at": "2026-12-08T17:10:04Z"
+        }
+      ],
+      "word_count": 296,
+      "minutes": 2
+    },
+    {
+      "id": "185ace5fcf52fce049a6a5",
+      "category": "Monde musulman",
+      "title": "Mortalité hivernale à Gaza : 13 décès liés au froid et aux conditions d’abri",
+      "paragraphs": [
+        "Le secteur de Gaza connaît les conditions météorologiques les plus rigoureuses depuis le début de l’hiver, avec des vents violents et de fortes pluies qui ont inondé ou endommagé les habitations de centaines de milliers de personnes déplacées. La température ambiante très basse a favorisé l’apparition d’hypothermie, phénomène où le corps perd plus de chaleur qu’il n’en produit, surtout lorsque les vêtements sont mouillés ou inadéquats. La ministre de la Santé a signalé que 13 décès ont été enregistrés durant le mois, directement ou indirectement liés à ce phénomène de froid extrême.",
+        "Selon le communiqué officiel du ministère, 10 de ces décès sont attribués au froid intense et à ses complications sanitaires. Parmi eux, un enfant est mort suite à une exposition directe au froid, tandis que neuf personnes sont décédées des suites de pneumonies et d’affections respiratoires aiguës. Les personnes âgées constituent la majorité des victimes, avec 7 cas recensés. D’autres incidents mortels incluent la noyade d’un enfant dans une mare d’eau de pluie, l’asphyxie d’une femme lors de l’utilisation de charbon pour se chauffer, et le décès d’une personne après l’effondrement d’un mur à cause des intempéries.",
+        "Les autorités locales ont mis en garde contre la détérioration de la situation sanitaire et humanitaire des déplacés vivant dans des tentes et des centres d’accueil, rappelant que plus de 1 000 sites d’évacuation sont désormais considérés comme sinistrés. Elles ont renouvelé leur appel aux organisations internationales et humanitaires pour fournir des moyens de chauffage sûrs et des équipements d’abri afin de réduire les risques sanitaires pendant la saison froide."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Mosques_in_Great_Britain-_Islamic_Architecture_in_the_UK%2C_c_1945_D24089.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Monde musulman",
+        "credit": "Ministry of Information Photo Division Photographer",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Mosques_in_Great_Britain-_Islamic_Architecture_in_the_UK%2C_c_1945_D24089.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "BBC Arabic",
+          "url": "https://www.bbc.com/arabic/articles/c31742dp81nqo",
+          "language": "ar",
+          "published_at": "2026-12-08T14:02:34Z"
+        }
+      ],
+      "word_count": 259,
+      "minutes": 2
+    }
+  ]
+}
