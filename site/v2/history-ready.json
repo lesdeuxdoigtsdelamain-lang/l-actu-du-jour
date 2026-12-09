@@ -1,25 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:21:04.508575Z",
+  "updated_at": "2026-12-09T18:31:57.767081Z",
   "history": [
-    {
-      "edition_date": "2026-12-08",
-      "event_date": "2024-12-08",
-      "lines": [
-        "Le 8 décembre 2024, des rebelles ont pris le contrôle de Damas et ont renversé le président Bachar al‑Assad.",
-        "Bachar al‑Assad était président de la Syrie depuis le 17 juillet 2000 jusqu’à ce renversement."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/8_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Bachar_el-Assad"
-        }
-      ]
-    },
     {
       "edition_date": "2026-12-09",
       "event_date": "2016-12-09",
@@ -35,6 +17,28 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Scandale_Choi_Soon-sil"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-12-10",
+      "event_date": "1935-12-10",
+      "lines": [
+        "Le 10 décembre 1935, les Français Irène et Frédéric Joliot‑Curie reçoivent le prix Nobel de chimie.",
+        "Cette distinction récompense leur découverte de la radioactivité induite et de la radioactivité artificielle."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/10_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Ir%C3%A8ne_Joliot-Curie"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Joliot-Curie"
         }
       ]
     }

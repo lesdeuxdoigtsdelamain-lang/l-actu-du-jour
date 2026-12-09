@@ -1,5 +1,4 @@
 {
-  "2026-12-02": [],
   "2026-12-03": [
     {
       "id": "e5f5a9a0171f6002d4a8ac",
@@ -392,6 +391,72 @@
           "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo",
           "language": "en",
           "published_at": "2026-12-08T02:05:35+00:00"
+        }
+      ]
+    }
+  ],
+  "2026-12-09": [
+    {
+      "id": "470c20a0cc9300a14eee9a",
+      "title": "Le Premier ministre Sébastien Lecornu a fait adopter, via l'article 49.3 de la Constitution, la première partie du projet de loi de financement de la Sécurité sociale.",
+      "category": "France",
+      "paragraphs": [
+        "Le Premier ministre Sébastien Lecornu a fait adopter, via l'article 49.3 de la Constitution, la première partie du projet de loi de financement de la Sécurité sociale. Deux motions de censure, déposées par le Parti socialiste et par La France insoumise (avec écologistes et communistes), seront débattues vendredi à 9 h à l'Assemblée nationale. Le groupe du Rassemblement national, qui compte 120 députés, a indiqué qu’il ne déposerait pas de motion de censure contre le gouvernement et ne voterait pas celles présentées par la gauche, estimant que le gouvernement a reculé sur l’indexation des retraites."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html",
+          "language": "fr",
+          "published_at": "2026-12-09T18:16:13+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e118a04ab55f2b9ce8a300",
+      "title": "Le Rassemblement national, qui à l’automne 2024 s’était opposé à l’abattement fiscal de 10 % pour les retraités, réclame désormais son maintien intégral.",
+      "category": "France",
+      "paragraphs": [
+        "Le Rassemblement national, qui à l’automne 2024 s’était opposé à l’abattement fiscal de 10 % pour les retraités, réclame désormais son maintien intégral. Marine Le Pen a conditionné cette position au maintien de l’abattement, que le gouvernement prévoit de plafonner à 1 000 euros. Le parti a annoncé déposer deux amendements: l’un pour rétablir totalement l’abattement et l’autre pour garantir qu’aucun retraité non imposable en 2026 ne devienne imposable en 2027. Le député Laurent Jacobelli a indiqué que le RN choisirait « la moins mauvaise décision » entre censurer le gouvernement ou accepter un budget qu’il juge méprisant pour les retraités."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/le-rn-voulait-il-supprimer-en-2024-la-niche-fiscale-des-retraites-qu-il-veut-desormais-sacraliser-sous-peine-de-censurer-le-gouvernement_8321811.html",
+          "language": "fr",
+          "published_at": "2026-12-09T17:05:42+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c57fa3abb0edf322b12708",
+      "title": "Le coût des catastrophes naturelles en France en 2026 a atteint 7,3 milliards d’euros, presque le double du record de 2022, selon le ministre de l’Économie Roland Lescure.",
+      "category": "France",
+      "paragraphs": [
+        "Le coût des catastrophes naturelles en France en 2026 a atteint 7,3 milliards d’euros, presque le double du record de 2022, selon le ministre de l’Économie Roland Lescure. Cette facture, basée sur les données de la Caisse centrale de réassurance (CCR), résulte principalement de la sécheresse. Le régime de réassurance publique, en place depuis 1982, implique que les assurés financent ces coûts via leurs contrats d’assurance. Les cabinets spécialisés anticipent une hausse de 5 % à 7 % des primes d’assurance multirisques habitation en 2027, bien au‑delà de l’inflation."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/l-impact-des-catastrophes-naturelles-estime-a-7-3-milliards-d-euros-en-2026-un-record-annonce-le-gouvernement_8321862.html",
+          "language": "fr",
+          "published_at": "2026-12-09T15:31:09+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f795998bd0e3b9750f53be",
+      "title": "Le président Emmanuel Macron a demandé au ministre de l’Intérieur Laurent Nuñez d’entamer de nouvelles consultations avec les candidats et les partis sur les dates du premier et",
+      "category": "France",
+      "paragraphs": [
+        "Le président Emmanuel Macron a demandé au ministre de l’Intérieur Laurent Nuñez d’entamer de nouvelles consultations avec les candidats et les partis sur les dates du premier et du second tour de l’élection présidentielle de 2027. Le premier tour est actuellement prévu le 18 avril et le second le 2 mai, ce qui coïncide avec les défilés du 1er mai. Plusieurs candidats et le président du Sénat, Gérard Larcher, ont appelé à avancer le calendrier d’une semaine, option permise par la Constitution, pour tenir le premier tour le 11 avril et le second le 25 avril. Le porte‑parole du gouvernement, Mathieu Lefèvre, a refusé de préjuger du résultat de ces consultations."
+      ],
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/france/20261209-france-pr%C3%A9sidentielle-2027-macron-a-demand%C3%A9-nu%C3%B1ez-nouvelles-consultations-sur-dates-%C3%A9lection",
+          "language": "fr",
+          "published_at": "2026-12-09T10:32:06+00:00"
         }
       ]
     }

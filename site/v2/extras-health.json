@@ -1,11 +1,8 @@
 {
-  "checked_at": "2026-12-09T18:07:14.802910+00:00",
+  "checked_at": "2026-12-09T18:31:57.767081+00:00",
   "feeds": {
     "hespress-fr": {
-      "ok": 9
-    },
-    "rfi-france": {
-      "ok": 14
+      "ok": 8
     },
     "rfi": {
       "ok": 23
@@ -13,14 +10,17 @@
     "france24": {
       "ok": 24
     },
-    "franceinfo": {
-      "ok": 32
-    },
     "france24-france": {
       "ok": 18
     },
+    "franceinfo": {
+      "ok": 32
+    },
+    "rfi-france": {
+      "ok": 14
+    },
     "telquel": {
-      "ok": 59
+      "error": "Disallowed host / scheme"
     },
     "un-fr": {
       "error": "HTTP 404"
@@ -32,14 +32,14 @@
   "alert_count": 0,
   "alert_memory": [],
   "history_available": true,
-  "history_attempted_for": "2026-12-09",
+  "history_attempted_for": "2026-12-10",
   "history_ai_usage": {
     "calls": 1,
     "neurons": 0.0,
     "groq_requests": 1,
-    "groq_tokens": 883,
-    "groq_prompt_tokens": 636,
-    "groq_completion_tokens": 247,
+    "groq_tokens": 802,
+    "groq_prompt_tokens": 606,
+    "groq_completion_tokens": 196,
     "groq_usage_breakdown_complete": true,
     "groq_usage_breakdown_calls": 1,
     "groq_usage_breakdown_missing_calls": 0,
@@ -57,9 +57,9 @@
     },
     "groq_rate_limits": {
       "requests_limit_per_day": 1000,
-      "requests_remaining_per_day": 982,
+      "requests_remaining_per_day": 985,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 6075
+      "tokens_remaining_per_minute": 5785
     },
     "diagnostics": []
   },
@@ -99,10 +99,16 @@
       "retryable": false,
       "state": "generated",
       "attempted_at": "2026-12-08T18:11:52.824089+00:00"
+    },
+    "2026-12-10": {
+      "count": 1,
+      "retryable": false,
+      "state": "generated",
+      "attempted_at": "2026-12-09T18:31:57.767081+00:00"
     }
   },
-  "history_ready_date": "2026-12-09",
-  "history_ready_state": "cached",
+  "history_ready_date": "2026-12-10",
+  "history_ready_state": "generated",
   "history_ready_available": true,
-  "history_ai_requests_this_run": 0
+  "history_ai_requests_this_run": 1
 }
