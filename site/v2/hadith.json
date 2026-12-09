@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T23:02:10.584742Z",
+  "updated_at": "2026-12-09T00:03:33.730038Z",
   "hadiths": [
+    {
+      "id": "hadith-do-what-benefits",
+      "arabic": "المُؤْمِنُ الْقَوِيُّ خَيْرٌ وأَحَبُّ إِلَى اللَّهِ مِنَ الْمُؤْمِنِ الضَّعِيفِ، وفِي كُلٍّ خَيْرٌ، احْرِصْ عَلَى مَا يَنْفَعُكَ، واسْتَعِنْ بِاللَّهِ، ولَا تَعْجَزْ، وإِنْ أَصَابَكَ شَيْءٌ فَلَا تَقُلْ: لَوْ أَنِّي فَعَلْتُ كَذَا كَانَ كَذَا وكَذَا، ولَكِنْ قُلْ: قَدَّرَ اللَّهُ، ومَا شَاءَ الله فَعَلَ؛ فَإِنَّ لَوْ تَفْتَحُ عَمَلَ الشَّيْطَانِ.",
+      "narrator_ar": "أبو هريرة",
+      "reference_ar": "رواه مسلم.",
+      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
+      "translation_fr": "Le croyant fort est meilleur et plus aimé d'Allah que le croyant faible, et il y a du bien en chacun. Recherche ce qui t'est utile, demande l'aide d'Allah et ne renonce pas. Si quelque chose t'atteint, ne dis pas : « Si j'avais fait ceci, il serait arrivé cela », mais dis : « Allah l'a décrété et Il fait ce qu'Il veut », car le « si » ouvre la voie à l'œuvre du diable.",
+      "explanation_fr": "Ibn Bâz souligne que le croyant prend les moyens utiles et demande l’aide d’Allah. Il cite le travail, le commerce, l’agriculture et les métiers manuels pour gagner sa subsistance et éviter de dépendre des autres. Cette activité s’accompagne des devoirs religieux et de l’aide au bien.\n\nLe hadith associe donc effort et confiance : agir avec sérieux, puis reconnaître ce qui échappe à sa maîtrise. Après une difficulté, il met en garde contre les regrets qui nourrissent la contestation du destin. La reconnaissance de la volonté d’Allah accompagne une conduite active et responsable.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/161/11--من-حديث-المومن-القوي-خير-واحب-الى-الله-من-المومن-الضعيف",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-09"
+    },
     {
       "id": "hadith-mercy-for-others",
       "arabic": "مَنْ لا يَرْحَمْ لا يُرْحَمْ",
@@ -115,24 +133,6 @@
         }
       ],
       "edition_date": "2026-12-03"
-    },
-    {
-      "id": "hadith-sincere-advice",
-      "arabic": "الدِّين النَّصيحة، قلنا: لمَن؟ قال: لله، ولكتابه، ولرسوله، ولأئمَّة المسلمين وعامَّتهم.",
-      "narrator_ar": "تميم بن أوس الداري",
-      "reference_ar": "رواه مسلم.",
-      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
-      "translation_fr": "La religion, c'est la sincérité et le conseil loyal. Nous demandâmes : « Envers qui ? » Il répondit : « Envers Allah, Son Livre, Son Messager, les dirigeants des musulmans et l'ensemble des musulmans. »",
-      "explanation_fr": "Ibn Bâz explique la nasîha comme une loyauté sincère qui embrasse les droits d’Allah et ceux des personnes. Envers Allah, elle implique l’adoration exclusive et la sincérité. Envers le Coran, elle demande de l’étudier, de le méditer et de l’appliquer. Envers le Messager, elle se traduit par le suivi de son enseignement.\n\nEnvers les responsables musulmans, le commentaire évoque le conseil, la coopération dans le bien et l’obéissance dans ce qui est convenable. Envers les autres musulmans, il insiste sur l’enseignement, l’entraide et l’honnêteté. Conseiller véritablement suppose ainsi de chercher leur bien, notamment en s’abstenant de les tromper dans les transactions.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/1844/07-من-حديث-الدين-النصيحة",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-02"
     }
   ]
 }

@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T23:02:10.795907Z",
+  "updated_at": "2026-12-09T00:03:33.851870Z",
   "portraits": [
+    {
+      "id": "portrait-amra-bint-abd-al-rahman",
+      "name_fr": "‘Amra bint ‘Abd al-Rahmân",
+      "name_ar": "عمرة بنت عبد الرحمن",
+      "period_fr": "VIIe–VIIIe siècles — Savante de Médine",
+      "lines": [
+        "‘Amra bint ‘Abd al-Rahmân était une savante de Médine, formée dans l’entourage de ‘Â’isha.",
+        "Elle apprit auprès d’elle et transmit aussi des enseignements reçus d’autres Compagnons.",
+        "Reconnue pour sa connaissance du droit et des hadiths, elle fut consultée par de grands savants.",
+        "Al-Zuhrî et Yahyâ ibn Sa‘îd figurent parmi les personnes qui apprirent auprès d’elle.",
+        "Son apport fut particulièrement précieux pour transmettre le savoir de ‘Â’isha à ceux qui ne l’avaient pas connue."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://www.islamweb.net/ar/library/content/60/649/عمرة",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-09"
+    },
     {
       "id": "portrait-ubayy-ibn-kaab",
       "name_fr": "Ubayy ibn Ka‘b",
@@ -133,28 +155,6 @@
         }
       ],
       "edition_date": "2026-12-03"
-    },
-    {
-      "id": "portrait-khabbab-ibn-al-aratt",
-      "name_fr": "Khabbâb ibn al-Aratt",
-      "name_ar": "خباب بن الأرت",
-      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
-      "lines": [
-        "Khabbâb ibn al-Aratt était un artisan qui travaillait le fer à La Mecque.",
-        "Il fit partie des premiers musulmans à déclarer ouvertement leur foi, malgré les persécutions.",
-        "Un client refusa même de lui payer son travail s’il ne reniait pas le Prophète ﷺ.",
-        "Khabbâb resta musulman, participa à Badr et transmit ensuite des hadiths à plusieurs élèves.",
-        "Parmi eux figuraient Masrûq et Abû Wâ’il, qui contribuèrent à transmettre son témoignage aux générations suivantes."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://islamweb.net/ar/library/index.php?ID=195&bk_no=60&flag=1&page=bookcontents",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-02"
     }
   ]
 }

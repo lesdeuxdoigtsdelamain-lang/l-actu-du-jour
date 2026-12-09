@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T23:02:04.992411Z",
+  "updated_at": "2026-12-09T00:03:27.527429Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-09",
+      "event_date": "2016-12-09",
+      "lines": [
+        "Le 9 décembre 2016, le Parlement sud‑coréen vote la destitution de la présidente Park Geun‑hye.",
+        "Cette décision suit le scandale Choi Soon‑sil, qui a révélé l’influence de la confidente sur le président."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/9_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Scandale_Choi_Soon-sil"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-08",
       "event_date": "2024-12-08",
@@ -90,25 +108,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Aegean_Sea_(p%C3%A9trolier)"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-02",
-      "event_date": "1942-12-02",
-      "lines": [
-        "Le 2 décembre 1942, à Chicago, l’équipe d’Enrico Fermi réalise la première réaction nucléaire en chaîne contrôlée et auto-entretenue.",
-        "L’expérience se déroule sous les tribunes du stade de l’université.",
-        "Elle ouvre la voie au développement des réacteurs nucléaires."
-      ],
-      "sources": [
-        {
-          "publisher": "Département de l’Énergie des États-Unis",
-          "url": "https://www.energy.gov/ne/articles/7-moments-december-changed-nuclear-energy-history"
-        },
-        {
-          "publisher": "Bibliothèque du Congrès des États-Unis",
-          "url": "https://www.loc.gov/item/today-in-history/december-02/"
         }
       ]
     }
