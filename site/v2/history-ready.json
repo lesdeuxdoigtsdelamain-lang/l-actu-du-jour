@@ -1,25 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T19:25:13.203993Z",
+  "updated_at": "2026-12-10T19:48:48.106977Z",
   "history": [
-    {
-      "edition_date": "2026-12-09",
-      "event_date": "2016-12-09",
-      "lines": [
-        "Le 9 décembre 2016, le Parlement sud‑coréen vote la destitution de la présidente Park Geun‑hye.",
-        "Cette décision suit le scandale Choi Soon‑sil, qui a révélé l’influence de la confidente sur le président."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/9_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Scandale_Choi_Soon-sil"
-        }
-      ]
-    },
     {
       "edition_date": "2026-12-10",
       "event_date": "1935-12-10",
@@ -39,6 +21,24 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Joliot-Curie"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-12-11",
+      "event_date": "1946-12-11",
+      "lines": [
+        "Le 11 décembre 1946, le Fonds des Nations unies pour l'enfance (UNICEF) est créé par l'Organisation des Nations unies.",
+        "Il porte d'abord le nom United Nations International Children's Emergency Fund et conserve cet acronyme lorsqu'il devient un organe permanent du système des Nations unies en 1953."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/11_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Fonds_des_Nations_unies_pour_l'enfance"
         }
       ]
     }

@@ -2,11 +2,11 @@
   "schema_version": 1,
   "edition_id": "2026-12-10-fr-FR",
   "edition_date": "2026-12-10",
-  "generated_at": "2026-12-10T18:27:16.544543Z",
+  "generated_at": "2026-12-10T19:47:29.593970Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
-  "status": "partielle",
-  "minutes": 7,
+  "status": "complete",
+  "minutes": 9,
   "articles": [
     {
       "id": "france-tour-2026-12-10",
@@ -145,6 +145,34 @@
         }
       ],
       "word_count": 274,
+      "minutes": 2
+    },
+    {
+      "id": "0da4f2b36793d4cc6616aa",
+      "category": "Économie",
+      "title": "Inflation américaine stable à 3,7 % en novembre 2026 : causes, mesures de la Fed et perspectives",
+      "paragraphs": [
+        "Les chiffres officiels publiés par le Bureau of Labor Statistics indiquent que l’inflation aux États-Unis est restée à 3,7 % sur l’année glissante jusqu’en novembre, identique au taux enregistré en septembre. Cette stabilité s’explique en partie par une forte baisse du prix du carburant, qui a chuté de 8,6 % en novembre, entraînant une légère diminution mensuelle de l’indice des prix à la consommation (-0,1 %). Le prix moyen de l’essence a ainsi atteint 3,82 dollars le gallon, la première fois depuis juillet qu’il est inférieur à 4 dollars.",
+        "Parmi les facteurs structurels qui influencent l’inflation, la demande excédant l’offre joue un rôle majeur, comme le montre l’exemple des poupées Labubu dont la popularité a fait grimper les prix de revente. De même, des hausses de revenus peuvent stimuler la consommation et pousser les prix à la hausse. L’offre, quant à elle, a été affectée par des tensions géopolitiques: la guerre entre les États‑Unis et l’Iran a limité l’approvisionnement en pétrole, faisant grimper le cours du brut de plus de 70 à plus de 100 dollars le baril, ce qui a alimenté la hausse des prix de l’énergie et, par ricochet, de l’inflation globale.",
+        "Face à ce contexte, la Réserve fédérale a relevé son taux directeur à une fourchette de 4 % à 4,25 % lors de sa dernière réunion de 2026, afin de ramener l’inflation vers son objectif de 2 %. Le président de la Fed, Kevin Warsh, a souligné la volonté de l’institution de « réduire les pressions inflationnistes » et a rappelé que les consommateurs, en tant que principaux bénéficiaires d’une inflation maîtrisée, verraient leur pouvoir d’achat s’améliorer. Le mécanisme de la Fed repose sur la hausse des taux pour inciter à l’épargne et freiner la demande, ce qui, à terme, devrait ralentir la progression des prix.",
+        "Les analystes rappellent toutefois que même une décélération de l’inflation ne signifie pas une baisse des prix: les coûts continuent d’augmenter, mais à un rythme plus lent. Un taux d’inflation modéré, autour de 2 %, est considéré comme favorable à la stabilité économique. Si la tendance se poursuit, les ménages pourraient retarder leurs achats en anticipant de nouvelles baisses, ce qui pourrait pousser les entreprises à réduire leurs effectifs ou leurs salaires pour ajuster la demande."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/The_Stock_Exchange_Building%2C_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Économie",
+        "credit": "Rharris",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Stock_Exchange_Building%2C_Brussels.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
+          "language": "en",
+          "published_at": "2026-12-10T14:37:50Z"
+        }
+      ],
+      "word_count": 376,
       "minutes": 2
     }
   ]
