@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T23:14:52.712796Z",
+  "updated_at": "2026-12-10T00:28:57.239180Z",
   "portraits": [
+    {
+      "id": "portrait-ata-ibn-abi-rabah",
+      "name_fr": "‘Atâ’ ibn Abî Rabâh",
+      "name_ar": "عطاء بن أبي رباح",
+      "period_fr": "VIIe–VIIIe siècles — Juriste de La Mecque",
+      "lines": [
+        "‘Atâ’ ibn Abî Rabâh grandit à La Mecque et devint l’une de ses principales autorités religieuses.",
+        "Ancien esclave affranchi, il apprit notamment auprès d’Ibn ‘Abbâs et d’autres Compagnons.",
+        "Les pèlerins le consultaient pour comprendre les rites du pèlerinage et leurs obligations.",
+        "Sa compétence fut telle qu’il reçut une place privilégiée parmi ceux autorisés à répondre pendant le pèlerinage.",
+        "Son enseignement contribua à transmettre le droit et les traditions des Compagnons dans le sanctuaire mecquois."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://islamweb.net/ar/library/content/60/728/عطاء-بن-أبي-رباح",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-10"
+    },
     {
       "id": "portrait-amra-bint-abd-al-rahman",
       "name_fr": "‘Amra bint ‘Abd al-Rahmân",
@@ -133,28 +155,6 @@
         }
       ],
       "edition_date": "2026-12-04"
-    },
-    {
-      "id": "portrait-nusayba-bint-kaab",
-      "name_fr": "Nusayba bint Ka‘b — Umm ‘Umâra",
-      "name_ar": "نسيبة بنت كعب — أم عمارة",
-      "period_fr": "VIIe siècle — Compagnonne du Prophète ﷺ",
-      "lines": [
-        "Nusayba bint Ka‘b, connue comme Umm ‘Umâra, était une Compagnonne issue des Ansâr de Médine.",
-        "Elle assista à l’engagement d’al-‘Aqaba, avant l’installation du Prophète ﷺ dans la ville.",
-        "Sa biographie rapporte qu’à Uhud elle participa à sa défense, avec des membres de sa famille.",
-        "Elle fut également présente à al-Hudaybiya, à Hunayn et, plus tard, à al-Yamâma.",
-        "Al-Dhahabî mentionne aussi des hadiths transmis par elle : son héritage comprend donc le témoignage et la transmission."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://islamweb.net/ar/library/content/60/183/أم-عمارة",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-03"
     }
   ]
 }

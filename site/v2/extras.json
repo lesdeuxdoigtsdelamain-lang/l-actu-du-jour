@@ -1,8 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T23:14:46.586951Z",
+  "updated_at": "2026-12-10T00:28:51.430919Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-10",
+      "event_date": "1935-12-10",
+      "lines": [
+        "Le 10 décembre 1935, les Français Irène et Frédéric Joliot‑Curie reçoivent le prix Nobel de chimie.",
+        "Cette distinction récompense leur découverte de la radioactivité induite et de la radioactivité artificielle."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/10_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Ir%C3%A8ne_Joliot-Curie"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Joliot-Curie"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-09",
       "event_date": "2016-12-09",
@@ -90,24 +112,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Carlson's_patrol"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-03",
-      "event_date": "1992-12-03",
-      "lines": [
-        "Le 3 décembre 1992, le pétrolier grec Aegean Sea, chargé de 80 000 tonnes de brut, s’échoue près de La Corogne (Espagne) lors d’une tempête.",
-        "L’accident provoque une marée noire sur les côtes de la Galice."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/3_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Aegean_Sea_(p%C3%A9trolier)"
         }
       ]
     }
