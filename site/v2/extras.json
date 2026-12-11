@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:25:24.243193Z",
+  "updated_at": "2026-12-11T00:42:15.071288Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-11",
+      "event_date": "1946-12-11",
+      "lines": [
+        "Le 11 décembre 1946, le Fonds des Nations unies pour l'enfance (UNICEF) est créé par l'Organisation des Nations unies.",
+        "Il porte d'abord le nom United Nations International Children's Emergency Fund et conserve cet acronyme lorsqu'il devient un organe permanent du système des Nations unies en 1953."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/11_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Fonds_des_Nations_unies_pour_l'enfance"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-10",
       "event_date": "1935-12-10",
@@ -94,24 +112,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Prohibition"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-04",
-      "event_date": "1942-12-04",
-      "lines": [
-        "Le 4 décembre 1942, la Carlson's patrol prend fin à Guadalcanal, après une opération du 2nd Raider Battalion menée par le capitaine Evans Carlson.",
-        "Cette patrouille, aussi appelée The Long Patrol, a marqué la fin d'une des actions les plus longues contre l'armée japonaise pendant la bataille."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/4_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Carlson's_patrol"
         }
       ]
     }

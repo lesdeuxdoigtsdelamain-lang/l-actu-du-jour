@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:25:29.877616Z",
+  "updated_at": "2026-12-11T00:42:20.556656Z",
   "hadiths": [
+    {
+      "id": "hadith-sincere-worship",
+      "arabic": "مَن أحدث في أمرنا هذا ما ليس منه فهو ردٌّ",
+      "narrator_ar": "عائشة",
+      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
+      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
+      "translation_fr": "Quiconque introduit dans notre religion ce qui n'en fait pas partie verra cela rejeté.",
+      "explanation_fr": "Ibn Bâz explique que ce hadith complète celui sur les intentions. L’adoration doit réunir deux conditions : une intention sincère pour Allah et une pratique conforme à l’enseignement du Messager. Le premier texte éclaire ce qui se passe dans le cœur ; celui-ci demande d’examiner la manière d’accomplir l’acte religieux.\n\nLe terme « rejeté » indique qu’un acte introduit dans la religion sans fondement recevable n’est pas accepté. Le commentaire rappelle aussi la version qui vise celui qui accomplit un tel acte, même s’il ne l’a pas inventé. Il invite ainsi à apprendre la pratique transmise et à vérifier son fondement avant de l’adopter.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/3855/04-من-حديث-من-احدث-في-امرنا-هذا-ما-ليس-منه-فهو-رد",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-11"
+    },
     {
       "id": "hadith-reconcile-first",
       "arabic": "لَا يَحِلُّ لِمُسْلِمٍ أَنْ يَهْجُرَ أَخَاهُ فَوْقَ ثَلَاثِ لَيَالٍ، يَلْتَقِيَانِ، فَيُعْرِضُ هَذَا، ويُعْرِضُ هَذَا، وخَيْرُهُمَا الَّذِي يَبْدَأُ بِالسَّلَامِ.",
@@ -115,24 +133,6 @@
         }
       ],
       "edition_date": "2026-12-05"
-    },
-    {
-      "id": "hadith-quran-learning",
-      "arabic": "خَيرُكُم مَنْ تَعَلَّمَ القُرْآنَ وَعلَّمَهُ",
-      "narrator_ar": "عثمان بن عفان",
-      "reference_ar": "رواه البخاري.",
-      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî.",
-      "translation_fr": "Les meilleurs d'entre vous sont ceux qui apprennent le Coran et l'enseignent.",
-      "explanation_fr": "Ibn Bâz explique que l’apprentissage du Coran comprend sa récitation, la compréhension de ses enseignements et leur mise en pratique. Le mérite évoqué concerne ainsi une relation vivante avec le Livre : apprendre pour se guider, puis transmettre ce savoir à d’autres avec attention.\n\nIl rappelle également que la Sunna éclaire le Coran et aide à comprendre les devoirs qu’il contient. Celui qui enseigne cherche donc à expliquer et à encourager une conduite conforme aux textes. Le commentaire invite à unir l’effort de lecture, la réflexion sur le sens et l’application dans la vie quotidienne.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/2318/319-من-كتاب-الفضاىل",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-04"
     }
   ]
 }

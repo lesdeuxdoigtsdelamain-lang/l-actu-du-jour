@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:25:30.010608Z",
+  "updated_at": "2026-12-11T00:42:20.678576Z",
   "portraits": [
+    {
+      "id": "portrait-hafsa-bint-sirin",
+      "name_fr": "Hafsa bint Sîrîn",
+      "name_ar": "حفصة بنت سيرين",
+      "period_fr": "VIIe–VIIIe siècles — Savante de la génération des successeurs",
+      "lines": [
+        "Hafsa bint Sîrîn était une savante de la génération qui suivit celle des Compagnons.",
+        "Elle apprit notamment auprès d’Umm ‘Atiyya, d’Anas ibn Mâlik et d’Abû al-‘Âliya.",
+        "Al-Dhahabî souligne sa connaissance religieuse et rapporte la considération que lui témoignaient les savants de son temps.",
+        "Son frère Muhammad ibn Sîrîn, Qatâda et Ayyûb figurent parmi ceux qui transmirent d’après elle.",
+        "Elle participa ainsi à la conservation des hadiths, en reliant directement des témoins de l’époque prophétique à de nouveaux élèves."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://www.islamweb.net/ar/library/content/60/648/حفصة-بنت-سيرين",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-11"
+    },
     {
       "id": "portrait-ata-ibn-abi-rabah",
       "name_fr": "‘Atâ’ ibn Abî Rabâh",
@@ -133,28 +155,6 @@
         }
       ],
       "edition_date": "2026-12-05"
-    },
-    {
-      "id": "portrait-abdallah-ibn-rawaha",
-      "name_fr": "‘Abd Allâh ibn Rawâha",
-      "name_ar": "عبد الله بن رواحة",
-      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
-      "lines": [
-        "‘Abd Allâh ibn Rawâha était un Compagnon médinois, poète et l’un des représentants des Ansâr.",
-        "Il participa à l’engagement d’al-‘Aqaba et à la bataille de Badr.",
-        "Il comptait parmi ceux qui savaient écrire et mit sa poésie au service de la communauté musulmane.",
-        "Le Prophète ﷺ lui confia temporairement la responsabilité de Médine lors d’une expédition.",
-        "Il fut ensuite désigné parmi les commandants de Mu’ta, où il mourut après Zayd et Ja‘far."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://islamweb.net/ar/library/index.php?ID=46&bk_no=60&flag=1&page=bookcontents",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-04"
     }
   ]
 }
