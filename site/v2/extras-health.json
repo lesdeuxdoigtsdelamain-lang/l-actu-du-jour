@@ -1,26 +1,26 @@
 {
-  "checked_at": "2026-12-11T14:35:06.243568+00:00",
+  "checked_at": "2026-12-11T16:08:38.983979+00:00",
   "feeds": {
-    "rfi": {
-      "ok": 23
+    "hespress-fr": {
+      "ok": 10
     },
     "france24": {
       "ok": 23
     },
-    "france24-france": {
-      "error": "HTTP 403"
-    },
-    "hespress-fr": {
-      "ok": 10
+    "rfi": {
+      "ok": 23
     },
     "franceinfo": {
-      "ok": 31
-    },
-    "rfi-france": {
-      "ok": 15
+      "ok": 32
     },
     "telquel": {
-      "ok": 51
+      "error": "Disallowed host / scheme"
+    },
+    "france24-france": {
+      "ok": 14
+    },
+    "rfi-france": {
+      "ok": 17
     },
     "un-fr": {
       "error": "HTTP 404"
