@@ -2,11 +2,11 @@
   "schema_version": 1,
   "edition_id": "2026-12-11-fr-FR",
   "edition_date": "2026-12-11",
-  "generated_at": "2026-12-11T18:23:47.200093Z",
+  "generated_at": "2026-12-11T19:44:03.530842Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
-  "status": "partielle",
-  "minutes": 8,
+  "status": "complete",
+  "minutes": 10,
   "articles": [
     {
       "id": "france-tour-2026-12-11",
@@ -148,6 +148,34 @@
         }
       ],
       "word_count": 290,
+      "minutes": 2
+    },
+    {
+      "id": "ca8d996abc6ee57e9b0d8c",
+      "category": "Monde musulman",
+      "title": "Pénurie de gaz et de médicaments en Iran : mesures d’urgence, causes structurelles et risques de contestation",
+      "paragraphs": [
+        "Face à une pénurie de carburant aggravée par l’hiver, les autorités iraniennes ont décrété une série de mesures d’urgence: le mercredi 9 décembre, une journée de fermeture générale a été annoncée, puis, le lendemain, seize provinces ont fermé leurs écoles et universités pendant dix jours, et enfin, un nouveau jour férié a été instauré pour suspendre l’activité du pays. Ces décisions visent à réduire la consommation d’énergie dans un contexte de crise aiguë.",
+        "Selon l’historien Jonathan Piron, la pénurie résulte d’une combinaison de facteurs structurels et de pressions extérieures. Depuis longtemps, la gouvernance du gaz en Iran est déficiente, avec un prix fortement subventionné qui encourage la surconsommation. À cela s’ajoutent les sanctions internationales, notamment le blocus imposé par les États‑Unis, qui compliquent l’accès aux ressources et aux investissements nécessaires au maintien des infrastructures gazières.",
+        "Outre le manque de gaz, la population subit une flambée des prix des médicaments, liée au même blocus américain. L’inflation des médicaments a dépassé les 500 %, rendant l’accès aux traitements difficile pour de nombreux Iraniens. Cette double pénurie – énergie et santé – a conduit le gouvernement à imposer les journées de fermeture afin de limiter la demande et de préserver les stocks restants.",
+        "Ces difficultés économiques rappellent les précédentes crises liées aux hausses du prix du carburant, qui ont déclenché d’importantes manifestations en 2017 et 2018. Le président du Conseil, Pezeshkian, avait déjà averti en novembre d’une possible pénurie de gaz en décembre, anticipant un hiver très froid. Le régime craint que la réduction des subventions ou l’augmentation des prix ne relance une contestation sociale, d’autant que la répression s’est renforcée ces dernières années."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Mosques_in_Great_Britain-_Islamic_Architecture_in_the_UK%2C_c_1945_D24089.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Monde musulman",
+        "credit": "Ministry of Information Photo Division Photographer",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Mosques_in_Great_Britain-_Islamic_Architecture_in_the_UK%2C_c_1945_D24089.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261211-en-iran-les-p%C3%A9nuries-de-gaz-et-de-m%C3%A9dicaments-pourraient-nourrir-la-contestation",
+          "language": "fr",
+          "published_at": "2026-12-11T18:39:41Z"
+        }
+      ],
+      "word_count": 271,
       "minutes": 2
     }
   ]
