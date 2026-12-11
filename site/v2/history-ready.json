@@ -1,29 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T19:48:48.106977Z",
+  "updated_at": "2026-12-11T18:40:42.529470Z",
   "history": [
-    {
-      "edition_date": "2026-12-10",
-      "event_date": "1935-12-10",
-      "lines": [
-        "Le 10 décembre 1935, les Français Irène et Frédéric Joliot‑Curie reçoivent le prix Nobel de chimie.",
-        "Cette distinction récompense leur découverte de la radioactivité induite et de la radioactivité artificielle."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/10_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Ir%C3%A8ne_Joliot-Curie"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Joliot-Curie"
-        }
-      ]
-    },
     {
       "edition_date": "2026-12-11",
       "event_date": "1946-12-11",
@@ -39,6 +17,24 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Fonds_des_Nations_unies_pour_l'enfance"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-12-12",
+      "event_date": "1999-12-12",
+      "lines": [
+        "Le 12 décembre 1999, le pétrolier Erika, affrété par Total Fina, fait naufrage dans le Golfe de Gascogne, au large et au sud de la pointe de Penmarch.",
+        "La fuite de dix mille tonnes d’hydrocarbures souille les côtes du sud de la Bretagne, de la Loire‑Atlantique, de la Vendée et de l’île de Ré."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/12_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Erika_(p%C3%A9trolier)"
         }
       ]
     }

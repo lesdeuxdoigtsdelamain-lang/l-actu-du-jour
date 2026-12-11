@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-11-fr-FR",
+  "edition_date": "2026-12-11",
+  "generated_at": "2026-12-11T18:23:47.200093Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "partielle",
+  "minutes": 8,
+  "articles": [
+    {
+      "id": "france-tour-2026-12-11",
+      "category": "France",
+      "title": "Tour de l’actu en France — 11 décembre 2026",
+      "paragraphs": [
+        "Les ministres des Finances des 27 États membres de l'Union européenne se sont réunis à Bruxelles le 11 décembre et ont approuvé une hausse des taxes minimales sur le tabac, étendue désormais au vapotage et aux sachets de nicotine à usage oral, afin de protéger la santé publique. Ces produits, qui ciblent souvent les jeunes, échappaient jusqu’ici aux taux de taxation appliqués aux cigarettes, cigares et tabacs à rouler. Le ministre irlandais Simon Harris, président tournant de l'UE, a dénoncé ce qu’il considère comme une « vengeance de l'industrie du tabac » et a souligné l’importance de ne pas perdre les progrès réalisés dans la lutte contre le tabagisme.",
+        "Le gouvernement français a finalement renoncé à son projet initial de réduire l’indexation des pensions de retraite supérieures à 1 260 euros (85 % du SMIC net) afin d’économiser environ 4 milliards d’euros, suite à une forte opposition parlementaire. Après avoir utilisé l’article 49.3, le Premier ministre a présenté le 9 décembre une version finale du budget 2027 où toutes les retraites seront indexées à 100 % de l’inflation, comme annoncé par le ministre du Travail Jean‑Pierre Farandou le 8 décembre. Cette décision vise à éviter une censure et à garantir le pouvoir d’achat des retraités dès le 1er janvier 2027.",
+        "Sur France 2, le maire de Cannes David Lisnard, 57 ans, s’est présenté comme un antidote aux extrêmes lors de son interview du 10 décembre, affirmant qu’il ne gouvernerait jamais avec Marine Le Pen et qu’il incarnerait le « président du bon sens, le président du réel ». Il a également mis en avant son image d’homme hors du microcosme politique, se comparant à un vendeur de voitures de la Croisette, une comparaison qu’il a accueillie avec fierté.",
+        "Le 11 décembre, l’Assemblée nationale a rejeté les deux motions de censure déposées par la gauche contre le recours à l’article 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale 2027. La France insoumise a obtenu le soutien de 125 députés, tandis que les socialistes en ont rassemblé 172, bien en dessous du seuil de 288 voix nécessaire pour renverser le gouvernement. Le Rassemblement national a confirmé son abstention, satisfait de l’indexation intégrale des pensions à l’inflation."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/l-union-europeenne-va-taxer-le-vapotage-au-nom-de-la-sante-publique_8325297.html",
+          "language": "fr",
+          "published_at": "2026-12-11T14:55:00Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/retraite/faire-contribuer-davantage-les-retraites-sans-imposer-un-plus-grand-nombre-de-foyers-on-vous-resume-l-arbitrage-final-du-gouvernement-sur-le-budget_8323434.html",
+          "language": "fr",
+          "published_at": "2026-12-11T14:47:07Z"
+        },
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261211-pr%C3%A9sidentielle-en-france-sur-france-2-david-lisnard-se-pr%C3%A9sente-comme-un-antidote-aux-extr%C3%AAmes",
+          "language": "fr",
+          "published_at": "2026-12-11T05:23:14Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/le-gouvernement-lecornu-surmonte-deux-premieres-motions-de-censure-sur-le-budget-de-la-securite-sociale-l-examen-se-poursuit_8324778.html",
+          "language": "fr",
+          "published_at": "2026-12-11T11:43:48Z"
+        }
+      ],
+      "word_count": 371,
+      "minutes": 2
+    },
+    {
+      "id": "16d635e7ef27de383a53c8",
+      "category": "Royaume-Uni",
+      "title": "Le RAF signe un contrat de 3,85 milliards de livres avec BAE Systems pour la maintenance des Typhoons, intégrant IA, lasers et impression 3D",
+      "paragraphs": [
+        "Le ministère de la Défense a annoncé la signature d’un accord de dix ans avec BAE Systems, d’une valeur de 3,85 milliards de livres, destiné à entretenir la flotte britannique de chasseurs Typhoon. Ce contrat doit soutenir environ 750 emplois à RAF Lossiemouth et RAF Coningsby, ainsi que 450 postes supplémentaires dans les sites de Warton et Samlesbury, tout en maintenant 200 apprentissages.",
+        "Le nouveau dispositif prévoit l’usage croissant de l’intelligence artificielle, de la technologie laser et de l’impression 3D pour optimiser les opérations de maintenance. L’IA aidera les ingénieurs à planifier et à améliorer les interventions, les lasers serviront à détecter les défauts et à éliminer la corrosion, tandis que l’impression tridimensionnelle sera employée pour fabriquer des pièces de rechange.",
+        "Les Typhoons, piliers de la défense aérienne du Royaume‑Uni, sont déployés sur les bases de Lossiemouth et Coningsby dans le cadre du système d’alerte rapide (QRA). Ces avions peuvent être décollés à la minute pour répondre à d’éventuelles menaces sur l’espace aérien britannique et sont également mobilisés à l’étranger, comme lors d’opérations de défense contre des drones au Moyen‑Orient.",
+        "Le secrétaire à la Défense, Wes Streeting, a déclaré que cet investissement vise à maximiser le temps de vol des Typhoons."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC UK",
+          "url": "https://www.bbc.co.uk/news/articles/c5m2lj1e89pwo",
+          "language": "en",
+          "published_at": "2026-12-11T06:17:49Z"
+        }
+      ],
+      "word_count": 201,
+      "minutes": 1
+    },
+    {
+      "id": "422ad1dfecf37081e6f479",
+      "category": "Maroc",
+      "title": "La Commission Nationale des Investissements approuve 8 nouveaux projets et 2 avenants",
+      "paragraphs": [
+        "Le vendredi 11 décembre, la Cheffe du Gouvernement, Fatima Ezzahra El Mansouri, a présidé la 12ᵉ session de la Commission Nationale des Investissements (CNI). Au cours de cette réunion, la commission a validé huit nouveaux projets d’investissement ainsi que deux projets d’avenants à des conventions existantes.",
+        "Dans le dispositif de soutien principal, six conventions d’investissement et un avenant ont été approuvés, pour un montant global d’environ 13 milliards de dirhams. Ces projets concernent six provinces – Driouch, Fès, Kénitra, Marrakech, Nador et Rabat – réparties dans quatre régions, et couvrent six secteurs clés dont l’industrie automobile, l’enseignement supérieur et la santé, le tourisme, la chimie, le dessalement et le transport urbain. Le secteur de l’enseignement supérieur et de la santé représente 43 % des emplois créés, suivi de l’automobile à 34 % et du tourisme à 20 %.",
+        "Le dispositif de soutien stratégique a quant à lui reçu l’approbation de deux projets d’investissement, pour un montant total d’environ 11,5 milliards de dirhams, avec l’objectif de générer près de 900 emplois directs.",
+        "Parallèlement, la commission a validé un avenant stratégique dans le secteur automobile, situé dans la région de Rabat‑Salé‑Kénitra. La première réunion de la Commission ministérielle de recours, issue de la réforme des Centres Régionaux d’Investissement, a traité 78 demandes de recours, représentant un investissement global de 2,54 milliards de dirhams et la création d’environ 3 500 emplois."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Hespress Français",
+          "url": "https://fr.hespress.com/500049-la-cni-approuve-8-nouveaux-projets-dinvestissement-et-2-projets-davenants.html",
+          "language": "fr",
+          "published_at": "2026-12-11T18:05:17Z"
+        }
+      ],
+      "word_count": 228,
+      "minutes": 1
+    },
+    {
+      "id": "d231ff3e5afdf0e1875ef5",
+      "category": "Santé",
+      "title": "Santé mentale à Cuba : la crise s’intensifie sous la pression américaine",
+      "paragraphs": [
+        "La politique de « maximum pressure » du gouvernement américain, instaurée sous l’administration Trump, a aggravé la crise énergétique déjà sévère à Cuba, en contraignant les partenaires traditionnels comme le Venezuela et le Mexique à cesser leurs livraisons de pétrole. Les coupures d’électricité, parfois de plusieurs jours, rendent le carburant rare et très cher, plongeant la population dans un quotidien de pénurie d’énergie.",
+        "Dans ce contexte, les habitants voient leur santé physique et mentale se détériorer. Stanislao, 78 ans, ancien révolutionnaire cubain, ne peut plus travailler comme veilleur de nuit après un infarctus et ne perçoit qu’une pension d’environ 4 dollars américains par mois, le contraignant à dépendre des soupes populaires. Il décrit son état comme « à la limite », craignant de ne pas atteindre les 80 ans.",
+        "Une étude menée cette année sur les effets des coupures d’électricité prolongées montre que plus de la moitié des personnes interrogées souffrent de dépression et près de deux tiers d’anxiété aiguë et de stress, malgré la petite taille de l’échantillon. Le directeur de la santé mentale à La Havane, le Dr Tania Peón Valdéz, confirme observer une accumulation de troubles psychiques chez ses patients, liée à l’incertitude permanente sur le retour du courant et de l’eau.",
+        "La tension s’accentue après qu’un avion civil américain, piloté par un Canadien affirmant agir seul, a survolé bas Havana et largué des tracts de propagande dans le quartier Centro. Le gouvernement cubain a intercepté l’appareil avec ses chasseurs et a dénoncé l’incident comme une « violation flagrante de l’espace aérien cubain » et une « provocation contre‑révolutionnaire ».",
+        "Face à ces pressions, la population cherche des stratégies d’adaptation. À La Shambhala, un studio de yoga à Vedado, l’instructeur Lisandro Cabezas propose des cours subventionnés, où les participants plus aisés financent ceux qui ne peuvent pas se permettre de payer. Il encourage la méditation comme moyen de gérer le stress, tandis que d’autres, comme Aurora Chil Mencio, 73 ans, ont recours à l’automédication ou à l’alcool, faute d’accès aux médicaments essentiels dont le coût atteint parfois un dollar pour dix comprimés.",
+        "Le Dr Peón Valdéz souligne que le stress constant érode la capacité d’autodétermination des Cubains, affectant la sécurité alimentaire, la santé physique et la résilience psychologique, tout en augmentant le risque de troubles graves si la situation persiste."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Easter_Craiglockhart_Hill_-_geograph.org.uk_-_36913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Santé",
+        "credit": "Kevin Rae",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Easter_Craiglockhart_Hill_-_geograph.org.uk_-_36913.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o",
+          "language": "en",
+          "published_at": "2026-12-11T06:03:06Z"
+        }
+      ],
+      "word_count": 383,
+      "minutes": 2
+    },
+    {
+      "id": "c14829b49731c89cb1a271",
+      "category": "Économie",
+      "title": "Des « blackspots » carburant : les conducteurs facturés jusqu’à 12 pence de plus par litre dans les zones à faible concurrence",
+      "paragraphs": [
+        "Le Competition and Markets Authority (CMA) a indiqué que les conducteurs paient entre 10 et 12 pence de plus par litre d’essence dans certaines zones du pays, créant un « loto postal » des prix. Ces disparités sont observées dans la plupart des régions, y compris dans des zones rurales et dans des localités comme Braintree (Essex) ou Hull, et ne sont pas principalement liées aux coûts de fonctionnement locaux.",
+        "L’autorité de contrôle a relevé que les détaillants fixent volontairement des prix plus élevés dans ces « blackspots », même au sein de leurs propres réseaux nationaux, en fonction de l’intensité de la concurrence locale. Les différences de coûts ne justifient pas la plupart des écarts observés, ce qui montre une stratégie de tarification hyper‑locale visant à maximiser les marges lorsque la concurrence est faible.",
+        "Pour les usagers, l’impact est concret: le rapport estime qu’un conducteur qui utilise régulièrement une station chère pourrait économiser jusqu’à 200 £ par an en comparant les prix, voire 145 £ pour le diesel. Le chancelier John Healey a appelé à l’usage du service gouvernemental Fuel Finder, qui recense les prix en temps réel, afin de mettre la pression sur les stations pour qu’elles baissent leurs tarifs.",
+        "Les organisations de défense des automobilistes, l’AA et le RAC, ont qualifié les résultats de « verdict dévastateur » et « décevant », soulignant que les détaillants, notamment les petites stations rurales, invoquent des coûts d’exploitation plus élevés et des pressions financières (salaires, taxes locales, factures d’énergie). Gordon Balmer, directeur exécutif de la Petrol Retailers Association, a rappelé que les marges bénéficiaires ne doivent pas être confondues avec la rentabilité globale, tandis que la CMA a rappelé que même les supermarchés adaptent leurs prix selon la concurrence locale."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/The_Stock_Exchange_Building%2C_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Économie",
+        "credit": "Rharris",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Stock_Exchange_Building%2C_Brussels.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
+          "language": "en",
+          "published_at": "2026-12-11T13:47:05Z"
+        }
+      ],
+      "word_count": 290,
+      "minutes": 2
+    }
+  ]
+}

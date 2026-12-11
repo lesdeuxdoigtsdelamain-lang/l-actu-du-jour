@@ -3,6 +3,13 @@
   "editions": [
     {
       "schema_version": 1,
+      "date": "2026-12-11",
+      "path": "editions/2026-12-11.json",
+      "sha256": "4ef8dc71e473eeb950f90a7ad8e68ee05541949aa75b26bd26014c93d9e35885",
+      "published_at": "2026-12-11T18:23:47.200093Z"
+    },
+    {
+      "schema_version": 1,
       "date": "2026-12-10",
       "path": "editions/2026-12-10.json",
       "sha256": "843671712622ce5c6d86403ed52ce501ea26be2f6d21ee42e1c5dc3ba41e1384",
@@ -42,13 +49,6 @@
       "path": "editions/2026-12-05.json",
       "sha256": "ff6e5a49113a76d220f4f72acb2177addb27c3bc50640a038c4960151c42fc96",
       "published_at": "2026-12-05T19:12:57.863753Z"
-    },
-    {
-      "schema_version": 1,
-      "date": "2026-12-04",
-      "path": "editions/2026-12-04.json",
-      "sha256": "45114c5451a65050e922bf9b3d95a2947715c570623b8a140f9115f803edd28d",
-      "published_at": "2026-12-04T17:58:13.605749Z"
     }
   ]
 }
