@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T22:53:57.344835Z",
+  "updated_at": "2026-12-12T00:07:15.420879Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-12",
+      "event_date": "1999-12-12",
+      "lines": [
+        "Le 12 décembre 1999, le pétrolier Erika, affrété par Total Fina, fait naufrage dans le Golfe de Gascogne, au large et au sud de la pointe de Penmarch.",
+        "La fuite de dix mille tonnes d’hydrocarbures souille les côtes du sud de la Bretagne, de la Loire‑Atlantique, de la Vendée et de l’île de Ré."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/12_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Erika_(p%C3%A9trolier)"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-11",
       "event_date": "1946-12-11",
@@ -94,24 +112,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Conseil_administratif_d'%C3%89tat"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-05",
-      "event_date": "1933-12-05",
-      "lines": [
-        "Le 5 décembre 1933, le vingt‑et‑unième amendement a été ratifié, abolissant la prohibition du commerce et de la consommation d’alcool aux États‑Unis.",
-        "Cette décision a mis fin à la période de prohibition qui durait de 1920 à 1933."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/5_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Prohibition"
         }
       ]
     }

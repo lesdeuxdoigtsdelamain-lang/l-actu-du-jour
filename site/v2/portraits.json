@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T22:54:03.226051Z",
+  "updated_at": "2026-12-12T00:07:21.180599Z",
   "portraits": [
+    {
+      "id": "portrait-urwa-ibn-al-zubayr",
+      "name_fr": "‘Urwa ibn al-Zubayr",
+      "name_ar": "عروة بن الزبير",
+      "period_fr": "VIIe–VIIIe siècles — Juriste de Médine",
+      "lines": [
+        "‘Urwa ibn al-Zubayr était le fils d’Asmâ’ bint Abî Bakr et le neveu de ‘Â’isha.",
+        "Il étudia longuement auprès de sa tante et recueillit aussi des hadiths auprès d’autres Compagnons.",
+        "Al-Dhahabî le compte parmi les sept grands juristes de Médine, réputés pour leur savoir religieux.",
+        "Son fils Hishâm et al-Zuhrî figurent parmi ses nombreux élèves et transmetteurs.",
+        "Il joua ainsi un rôle important dans le passage du savoir des Compagnons aux premières générations de savants."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://www.islamweb.net/ar/library/content/60/618/عروة",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-12"
+    },
     {
       "id": "portrait-hafsa-bint-sirin",
       "name_fr": "Hafsa bint Sîrîn",
@@ -133,28 +155,6 @@
         }
       ],
       "edition_date": "2026-12-06"
-    },
-    {
-      "id": "portrait-zayd-ibn-thabit",
-      "name_fr": "Zayd ibn Thâbit",
-      "name_ar": "زيد بن ثابت",
-      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
-      "lines": [
-        "Zayd ibn Thâbit était un Compagnon médinois qui écrivit la révélation pour le Prophète ﷺ.",
-        "Après la mort du Prophète, Abû Bakr lui confia la collecte du texte du Coran.",
-        "Il confronta les supports écrits et les témoignages des personnes qui le connaissaient par cœur.",
-        "Il participa également au travail de copie des exemplaires du Coran sous le califat de ‘Uthmân.",
-        "Connu aussi pour les règles d’héritage, il joua un rôle majeur dans la transmission du Coran et du savoir médinois."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://islamweb.net/ar/library/index.php?ID=219&bk_no=60&flag=1&page=bookcontents",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-05"
     }
   ]
 }

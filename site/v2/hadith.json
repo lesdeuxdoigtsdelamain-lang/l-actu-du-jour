@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T22:54:03.016467Z",
+  "updated_at": "2026-12-12T00:07:20.986824Z",
   "hadiths": [
+    {
+      "id": "hadith-humility-and-justice",
+      "arabic": "إِنَّ اللَّهَ تعالى أَوْحَى إِلَيَّ أَنْ تَوَاضَعُوا، حَتَّى لَا يَبْغِيَ أَحَدٌ عَلَى أَحَدٍ، ولَا يَفْخَرَ أَحَدٌ عَلَى أَحَدٍ.",
+      "narrator_ar": "عياض بن حمار",
+      "reference_ar": "رواه مسلم.",
+      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
+      "translation_fr": "Allah, le Très-Haut, m'a révélé que vous devez être humbles, afin que personne ne commette d'injustice envers un autre et que personne ne se vante au détriment d'un autre.",
+      "explanation_fr": "Ibn Bâz explique que l’humilité protège les relations contre l’injustice et l’orgueil. La richesse, le savoir ou la force physique ne donnent aucun droit de mépriser autrui. Le commentaire rappelle l’origine commune des êtres humains et le fait que leur valeur auprès d’Allah dépend de la piété.\n\nCette humilité se manifeste dans les actes : respecter les droits des autres, accomplir ses devoirs et rechercher la justice. Le hadith associe directement modestie et refus de l’oppression. Celui qui possède un avantage veille donc à ne pas en faire un motif de supériorité envers les personnes.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/161/11--من-حديث-المومن-القوي-خير-واحب-الى-الله-من-المومن-الضعيف",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-12"
+    },
     {
       "id": "hadith-sincere-worship",
       "arabic": "مَن أحدث في أمرنا هذا ما ليس منه فهو ردٌّ",
@@ -115,24 +133,6 @@
         }
       ],
       "edition_date": "2026-12-06"
-    },
-    {
-      "id": "hadith-neighbor-and-speech",
-      "arabic": "مَنْ كَانَ يُؤمِنُ بِاللَّهِ والْيَوْمِ الآخِرِ فَلْيُحْسِنْ إلى جارِهِ، ومَنْ كَانَ يُؤْمِنُ بِاللَّهِ واليومِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، ومَنْ كانَ يُؤمنُ باللَّهِ واليومِ الآخرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَسْكُتْ",
-      "narrator_ar": "أبو شريح الخزاعي",
-      "reference_ar": "رواه مسلم.",
-      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
-      "translation_fr": "Que celui qui croit en Allah et au Jour dernier fasse du bien à son voisin. Que celui qui croit en Allah et au Jour dernier honore son invité. Que celui qui croit en Allah et au Jour dernier dise du bien ou se taise.",
-      "explanation_fr": "Ibn Bâz montre que la foi se manifeste dans les relations quotidiennes : bien traiter le voisin, honorer l’invité et surveiller sa parole. Le droit du voisin comprend l’attention, l’aide possible et le fait de lui épargner tout tort. L’accueil de l’invité fait également partie des comportements encouragés.\n\nPour la parole, le hadith donne un critère concret : rechercher ce qui apporte un bien et garder le silence devant ce qui nuit. Le commentaire relie ces attitudes à une bonne compagnie, capable de conseiller, d’enseigner et de soutenir les personnes dans le besoin. La bienveillance s’exprime ainsi dans les gestes comme dans les mots.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/2402/113--من-حديث-من-كان-يومن-بالله-واليوم-الاخر-فليحسن-الى-جاره",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-05"
     }
   ]
 }
