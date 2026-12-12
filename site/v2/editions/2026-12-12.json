@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-12-fr-FR",
+  "edition_date": "2026-12-12",
+  "generated_at": "2026-12-12T18:00:30.869500Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "complete",
+  "minutes": 8,
+  "articles": [
+    {
+      "id": "france-tour-2026-12-12",
+      "category": "France",
+      "title": "Tour de l’actu en France — 12 décembre 2026",
+      "paragraphs": [
+        "Des manifestations ont eu lieu dans plusieurs villes françaises le samedi 12 décembre, organisées par la coalition « CMort » et des associations antiracistes, antifascistes et féministes. Elles réclamaient à l’Arcom, l’autorité de contrôle de l’audiovisuel, de « débrancher » la chaîne CNews, qu’elles accusent de diffuser des discours de rejet et de haine, accusation que la chaîne, appartenant au milliardaire Vincent Bolloré, réfute. À Paris, entre 3 000 et 4 000 manifestants ont défilé du quartier des Invalides jusqu’au quartier Javel, près des locaux du groupe Canal+, actionnaire principal de CNews, brandissant des slogans tels que « Une claque pour Bolloré » et « CNews, t'es foutu ».",
+        "À l’approche de la présidentielle de 2027, les partis politiques cherchent à toucher les électeurs jeunes via les influenceurs. Franceinfo a relevé que les formations politiques invitent ces créateurs de contenus – youtubeurs, streamers, Instagrammers ou TikTokers – à assister à leurs meetings, en leur accordant des accréditations de presse « sans aucune contrepartie », comme l’a confirmé l’équipe de campagne de Raphaël Glucksmann. Cette stratégie vise à capter l’audience des réseaux sociaux, où plusieurs millions de personnes suivent ces influenceurs.",
+        "Marine Le Pen, candidate du Rassemblement national, a effectué une visite à Mayotte le samedi 12 décembre, première étape d’une tournée en outre‑mer centrée sur l’immigration, sujet sensible dans ce département. Arrivée à Dzaoudzi vers 11 heures locales, son vol a été retardé de près de quatre heures à cause d’une annulation, mais elle a maintenu son programme, insistant sur la fin du droit du sol, la menace de couper l’aide au développement des Comores et le principe du « zéro régularisation ».",
+        "Le 12 décembre, le Parlement a promulgué une loi introduisant la « réparation résiliente » après une catastrophe naturelle, modifiant le Code des assurances. Le texte, adopté le 4 décembre, autorise l’usage des indemnités d’assurance non seulement pour reconstruire à l’identique, mais aussi pour financer des travaux plus coûteux et mieux adaptés aux risques climatiques. Selon le député socialiste Fabrice Barusseau, l’objectif est de cesser de financer des réparations qui reproduisent les vulnérabilités d’hier, même si une telle réparation coûte en moyenne 20 % de plus, selon la direction générale du Trésor."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/medias/des-manifestations-organisees-pour-debrancher-cnews-dans-plusieurs-villes-de-france-samedi_8326710.html",
+          "language": "fr",
+          "published_at": "2026-12-12T17:01:52Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/elections/invitations-a-des-meetings-participation-a-des-emissions-echanges-avec-les-equipes-de-campagne-comment-les-partis-politiques-cherchent-a-seduire-les-influenceurs-pour-la-presidentielle-2027_8323920.html",
+          "language": "fr",
+          "published_at": "2026-12-12T15:43:40Z"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration",
+          "language": "fr",
+          "published_at": "2026-12-12T10:55:40Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/la-loi-introduisant-la-reparation-resiliente-apres-une-catastrophe-naturelle-a-ete-promulguee_8326746.html",
+          "language": "fr",
+          "published_at": "2026-12-12T17:56:03Z"
+        }
+      ],
+      "word_count": 365,
+      "minutes": 2
+    },
+    {
+      "id": "ed59f75888863a3c98b977",
+      "category": "Royaume-Uni",
+      "title": "Arrestation d'un homme de 24 ans pour tentative d'enlèvement d'une fillette à Streatham",
+      "paragraphs": [
+        "Le 7 décembre, la police métropolitaine de Londres a arrêté un homme de 24 ans à Greenwich, après qu'il ait été identifié comme suspect d'une tentative d'enlèvement d'une fillette de trois ans à Streatham. Les agents sont intervenus vers 18 h00 GMT sur Leigham Court Road, où le suspect a été filmé par les caméras de surveillance en train de courir après l'enfant et de se jeter sur elle alors qu'elle marchait aux côtés de sa mère.",
+        "La mère a réussi à arracher sa fille, indemne, des bras de l'homme, qui a ensuite tenté de la frapper au pied. Le suspect a été placé en détention sous le Mental Health Act, conformément aux informations communiquées par la Metropolitan Police."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC UK",
+          "url": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o",
+          "language": "en",
+          "published_at": "2026-12-12T12:29:00Z"
+        }
+      ],
+      "word_count": 119,
+      "minutes": 1
+    },
+    {
+      "id": "897edb453b18ff8b638d67",
+      "category": "Maroc",
+      "title": "Belgique : le Roi Philippe accepte la démission du gouvernement De Wever suite à l’impasse budgétaire",
+      "paragraphs": [
+        "Le 12 décembre 2026, le Premier ministre Bart De Wever a présenté la démission de son exécutif au Roi Philippe, qui l’a acceptée après une audience de près de deux heures au Palais royal. Cette décision intervient après plusieurs mois de négociations budgétaires infructueuses au sein d’une coalition de cinq partis, déjà en sursis depuis début novembre, lorsque De Wever avait déjà envisagé de quitter le poste. Le souverain a chargé le gouvernement démissionnaire d’assurer la continuité des affaires courantes.",
+        "Les divergences portent principalement sur le financement d’un effort budgétaire de 10 milliards d’euros prévu d’ici 2029. Le Mouvement réformateur (MR) réclame de limiter les nouvelles recettes, tandis que les socialistes flamands de Vooruit exigent une contribution fiscale accrue des hauts revenus et le maintien de l’indexation des salaires. Ces désaccords structurels, combinés à la pression des syndicats, ont conduit De Wever à conclure qu’aucun accord de principe ne pouvait être trouvé, comme il l’a indiqué dans un message aux partenaires.",
+        "La démission a des conséquences immédiates: le gouvernement doit désormais se concentrer sur les affaires courantes, notamment la gestion du déficit public qui dépasse 5 % du PIB. Les réformes socio‑économiques engagées depuis février 2025, comme la réduction des allocations chômage, restent en suspens. Les syndicats, déjà mobilisés dans la rue, voient dans cette impasse un risque de dommages durables pour le soutien populaire et la situation financière du pays.",
+        "Il s’agit de la deuxième fois que De Wever sollicite le Roi pour mettre fin à son mandat. Le souverain, qui n’a pas repoussé le geste cette fois, pourra éventuellement convoquer de nouvelles négociations ou envisager la formation d’un gouvernement intérimaire. Le futur du parti N‑VA et la composition de la prochaine coalition restent incertains, alors que la Belgique, l’un des pires élèves de la zone euro en matière d’endettement, devra rapidement trouver un accord pour rétablir la confiance des marchés."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Hespress Français",
+          "url": "https://fr.hespress.com/500127-belgique-le-roi-philippe-accepte-la-demission-du-gouvernement-sur-fond-de-crise-sur-le-budget.html",
+          "language": "fr",
+          "published_at": "2026-12-12T15:03:05Z"
+        },
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261212-crise-budg%C3%A9taire-en-belgique-le-roi-philippe-a-accept%C3%A9-la-d%C3%A9mission-du-gouvernement-de-wever",
+          "language": "fr",
+          "published_at": "2026-12-12T14:33:52Z"
+        }
+      ],
+      "word_count": 312,
+      "minutes": 2
+    },
+    {
+      "id": "a2f5dd471adbd44c7ab344",
+      "category": "Monde",
+      "title": "Le Premier ministre belge Bart De Wever démissionne après l’impasse budgétaire",
+      "paragraphs": [
+        "Le palais royal a annoncé que le roi Philippe a accepté la démission du Premier ministre Bart De Wever, qui restera à la tête du gouvernement en charge de la gestion courante jusqu’à la nomination d’un successeur.",
+        "Depuis plusieurs mois, le gouvernement de coalition à cinq partis était bloqué parce qu’un des partenaires refusait d’approuver le projet de budget accepté par les quatre autres, poussant le roi à rencontrer De Wever à plusieurs reprises et à refuser sa première demande de démission en novembre.",
+        "Cette crise ouvre deux scénarios: soit les partis tenteront de former une nouvelle coalition, soit la Belgique pourrait être contrainte d’organiser de nouvelles élections législatives, comme le soulignent plusieurs acteurs politiques, dont le leader des Engagés Yvan Verougstraete qui appelle au compromis, tandis que le chef du Parti socialiste Paul Magnette réclame un changement de cap.",
+        "Le pays n’est pas étranger aux négociations prolongées; il détient d’ailleurs le record du plus long gouvernement sans majorité en temps de paix, avec 541 jours d’impasse entre 2010 et 2011, ce qui montre la difficulté récurrente à obtenir un consensus budgétaire.",
+        "Par ailleurs, pendant son mandat De Wever s’est montré prudent vis‑à‑vis de certaines initiatives européennes, notamment le plan de saisie des avoirs russes gelés, insistant sur la nécessité de garanties concrètes avant tout soutien."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Monde",
+        "credit": "NASA Earth Observatory",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+          "language": "en",
+          "published_at": "2026-12-12T17:15:24Z"
+        }
+      ],
+      "word_count": 216,
+      "minutes": 1
+    },
+    {
+      "id": "90849bea864c72416d1654",
+      "category": "Monde",
+      "title": "Corée du Sud : les écologistes protestent contre un projet de loi sur les zones industrielles",
+      "paragraphs": [
+        "Une coalition d'organisations écologistes s'est rassemblée près du palais présidentiel à Séoul le 12 décembre 2026 pour dénoncer le manque de concertation citoyenne dans les grands projets d'infrastructure du pays.",
+        "Noh Hyeon‑Sok, 37 ans, originaire de Busan, a rejoint la manifestation pour s'opposer à la construction d'un nouvel aéroport dans sa région, qu'il juge dangereux pour les oiseaux migrateurs et dont le gouvernement a accordé une dérogation à l'étude d'impact environnemental.",
+        "Selon Choi Jong‑Hee, secrétaire général du Parti vert, la proposition de loi présentée en octobre par le parti démocrate au pouvoir vise à créer de vastes zones industrielles stratégiques afin de renforcer la compétitivité, au détriment de la revitalisation des rivières, de la protection des forêts et de la vie des agriculteurs locaux."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Monde",
+        "credit": "NASA Earth Observatory",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261212-cor%C3%A9e-du-sud-le-gouvernement-d%C3%A9truit-la-vie-l-eau-et-la-nature-%C3%A0-s%C3%A9oul-les-%C3%A9cologistes-en-col%C3%A8re",
+          "language": "fr",
+          "published_at": "2026-12-12T10:59:34Z"
+        }
+      ],
+      "word_count": 124,
+      "minutes": 1
+    },
+    {
+      "id": "65492024bd8af9b5e6a0de",
+      "category": "Environnement",
+      "title": "Mort massive de poissons à Kingsteignton Leat : enquête de l'Environment Agency",
+      "paragraphs": [
+        "L'Environment Agency a été alertée mercredi soir après la découverte de centaines de poissons morts dans le Kingsteignton Leat, affluent du River Teign près de Newton Abbot. Six agents sont intervenus le jeudi et ont recensé 514 carcasses, dont 433 sticklebacks, cinq bullheads et 76 spécimens non encore identifiés.",
+        "L'agence a indiqué qu'elle avait identifié des travaux de réparation effectués par un tiers sur le cours d'eau, entraînant une modification du débit, et qu'elle collaborait avec le Devon County Council, autorité de gestion du risque d'inondation, pour vérifier les autorisations et les conditions de ces travaux. Elle a déjà sécurisé les poissons morts comme preuves et prévoit des évaluations environnementales complémentaires afin de déterminer la nécessité d'éventuelles sanctions."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro",
+          "language": "en",
+          "published_at": "2026-12-12T15:02:22Z"
+        }
+      ],
+      "word_count": 118,
+      "minutes": 1
+    }
+  ]
+}
