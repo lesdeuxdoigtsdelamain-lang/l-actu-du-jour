@@ -2,11 +2,11 @@
   "schema_version": 1,
   "edition_id": "2026-12-13-fr-FR",
   "edition_date": "2026-12-13",
-  "generated_at": "2026-12-13T18:02:53.244659Z",
+  "generated_at": "2026-12-13T19:30:25.351326Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
-  "status": "partielle",
-  "minutes": 7,
+  "status": "complete",
+  "minutes": 8,
   "articles": [
     {
       "id": "0ddee58a2ca9bd065efffd",
@@ -134,6 +134,46 @@
       ],
       "word_count": 370,
       "minutes": 2
+    },
+    {
+      "id": "france-tour-2026-12-13",
+      "category": "France",
+      "title": "Tour de l’actu en France — 13 décembre 2026",
+      "paragraphs": [
+        "Le président de la République a récemment évoqué un « réarmement démographique » et, avec la sage‑femme Sophia Rakrouki, a fait le point sur la fertilité en France, soulignant les enjeux médicaux, sociétaux et politiques de la baisse de natalité.",
+        "Les militants écologistes ont voté du 10 au 13 décembre et, à 67 % des suffrages exprimés, ont approuvé le ralliement à la candidature de Jean‑Luc Mélenchon, entraînant le retrait de Marine Tondelier. L’accord prévoit notamment 95 circonscriptions pour les écologistes aux législatives et la participation de ministres écologistes à un éventuel gouvernement insoumis.",
+        "Emmanuel Macron est revenu à Saint‑Martin, neuf ans après l’ouragan Irma, pour inaugurer le collège Soualiga, construit après la destruction d’un établissement en 2017. Le nouveau collège, qui accueille plus de 500 élèves, dispose d’un grand gymnase pouvant servir d’abri anticyclonique avec une autonomie d’une semaine.",
+        "Environ 500 personnes se sont rassemblées à Nîmes le 13 décembre pour rendre hommage à Valentin, mortellement poignardé dans la nuit du 5 au 6 décembre, malgré l’interdiction de la préfecture du Gard confirmée par la justice administrative. Le cortège a traversé l’esplanade Charles‑de‑Gaulle, les arènes et s’est arrêté sur la rue du Cirque‑Romain, lieu du drame."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-france-focus-sur-la-fertilit%C3%A9-un-enjeu-de-sant%C3%A9-publique",
+          "language": "fr",
+          "published_at": "2026-12-13T15:46:45Z"
+        },
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
+          "language": "fr",
+          "published_at": "2026-12-13T09:26:59Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-de-retour-a-saint-martin-neuf-ans-apres-l-ouragan-irma-qui-avait-devaste-l-ile-des-caraibes_8328021.html",
+          "language": "fr",
+          "published_at": "2026-12-13T19:19:58Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html",
+          "language": "fr",
+          "published_at": "2026-12-13T19:17:20Z"
+        }
+      ],
+      "word_count": 197,
+      "minutes": 1
     }
   ]
 }
