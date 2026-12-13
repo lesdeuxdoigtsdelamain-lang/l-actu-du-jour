@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T23:24:16.142705Z",
+  "updated_at": "2026-12-13T00:42:07.126349Z",
   "portraits": [
+    {
+      "id": "portrait-al-layth-ibn-sad",
+      "name_fr": "Al-Layth ibn Sa‘d",
+      "name_ar": "الليث بن سعد",
+      "period_fr": "VIIIe siècle — Juriste et transmetteur en Égypte",
+      "lines": [
+        "Al-Layth ibn Sa‘d fut une grande autorité religieuse de l’Égypte du VIIIe siècle.",
+        "Il étudia auprès de savants comme ‘Atâ’ ibn Abî Rabâh, Nâfi‘ et al-Zuhrî.",
+        "Il réunissait la connaissance des hadiths et celle du droit, et forma de nombreux élèves.",
+        "Parmi ses transmetteurs figurent Ibn Wahb, Ibn al-Mubârak et ‘Abd Allâh ibn ‘Abd al-Hakam.",
+        "Selon al-Dhahabî, les responsables et les juges d’Égypte recherchaient également ses avis, signe de son influence dans la vie de la région."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://www.islamweb.net/ar/library/content/60/1300/الليث-بن-سعد",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-13"
+    },
     {
       "id": "portrait-urwa-ibn-al-zubayr",
       "name_fr": "‘Urwa ibn al-Zubayr",
@@ -133,28 +155,6 @@
         }
       ],
       "edition_date": "2026-12-07"
-    },
-    {
-      "id": "portrait-abu-ayyub",
-      "name_fr": "Abû Ayyûb al-Ansârî",
-      "name_ar": "أبو أيوب الأنصاري",
-      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
-      "lines": [
-        "Abû Ayyûb, de son nom Khâlid ibn Zayd, appartenait aux Ansâr de Médine.",
-        "Il accueillit le Prophète ﷺ chez lui lors de son arrivée dans la ville.",
-        "Cet hébergement dura jusqu’à la construction de la mosquée et d’un logement pour sa famille.",
-        "Il participa à Badr et transmit de nombreux hadiths, dont plusieurs figurent chez al-Bukhârî et Muslim.",
-        "Des Compagnons et des savants de la génération suivante apprirent auprès de lui, prolongeant son rôle de témoin des débuts médinois."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://islamweb.net/ar/library/content/60/217/أبو-أيوب-الأنصاري",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-06"
     }
   ]
 }
