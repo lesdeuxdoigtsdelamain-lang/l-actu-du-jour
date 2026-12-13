@@ -1,70 +1,4 @@
 {
-  "2026-12-06": [
-    {
-      "id": "6c2e42e10b317d168d1ec5",
-      "title": "Le gouvernement français va présenter lundi un plan de 50 milliards d’euros sur cinq ans, baptisé « Vivre à + 4 °C, la France s’adapte », destiné à préparer le pays à la hausse",
-      "category": "France",
-      "paragraphs": [
-        "Le gouvernement français va présenter lundi un plan de 50 milliards d’euros sur cinq ans, baptisé « Vivre à + 4 °C, la France s’adapte », destiné à préparer le pays à la hausse des températures. La ministre de la Transition écologique, Monique Barbut, a annoncé les grandes lignes du dispositif, dont 25 milliards d’euros seront affectés à l’adaptation et 25 milliards à de nouveaux prêts du fonds d’épargne. Ce plan s’inscrit dans le troisième plan national d’adaptation au changement climatique (Pnacc‑3), publié en mars 2025, qui vise à répondre à un scénario de réchauffement de 4 °C d’ici 2100, après les canicules et incendies qui ont frappé la France cet été."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html",
-          "language": "fr",
-          "published_at": "2026-12-06T17:19:56+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0b0a7fcce8b8db814343b6",
-      "title": "Max Verstappen a remporté le Grand Prix d’Abu Dhabi, dernier rendez‑vous de la saison de Formule 1, en partant de la quatrième place sur la grille et en prenant la tête dans",
-      "category": "France",
-      "paragraphs": [
-        "Max Verstappen a remporté le Grand Prix d’Abu Dhabi, dernier rendez‑vous de la saison de Formule 1, en partant de la quatrième place sur la grille et en prenant la tête dans l’avant‑dernier tour. Il a ainsi décroché sa 76ᵉ victoire, devançant notamment Kimi Antonelli (Mercedes) et Lando Norris. Le pilote a déclaré être très ému, évoquant la perte récente d’un membre de sa famille et son désir de gagner en son honneur. La stratégie à un arrêt des McLaren a failli porter leurs pilotes, mais Oscar Piastri a perdu la tête dans le même tour que Verstappen."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sports/auto-moto/formule-1/max-verstappen-remporte-le-dernier-grand-prix-de-la-saison-de-formule-1-a-abu-dhabi_8317176.html",
-          "language": "fr",
-          "published_at": "2026-12-06T14:36:48+00:00"
-        }
-      ]
-    },
-    {
-      "id": "951921a4c09dbf9631728b",
-      "title": "Jean‑Louis Etienne, explorateur et médecin, fête le 9 décembre ses 80 ans et les 40 ans de ses expéditions, dont la traversée du pôle Nord à pied et en solitaire en 1986.",
-      "category": "France",
-      "paragraphs": [
-        "Jean‑Louis Etienne, explorateur et médecin, fête le 9 décembre ses 80 ans et les 40 ans de ses expéditions, dont la traversée du pôle Nord à pied et en solitaire en 1986. Il profite de cet anniversaire pour rappeler les risques du réchauffement climatique sur l’Arctique, soulignant que la fonte des glaces menace l’équilibre thermique de la planète. Selon lui, la technologie a considérablement évolué depuis ses premières expéditions, mais le principal défi reste la préservation de l’environnement arctique."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/grand-entretien-on-a-ouvert-le-frigo-de-la-terre-jean-louis-etienne-raconte-ses-quarante-ans-d-exploration-et-son-inquietude-face-au-rechauffement-climatique_8056433.html",
-          "language": "fr",
-          "published_at": "2026-12-06T15:02:09+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4406fe202cf54cdbfd2b86",
-      "title": "Le porte‑parole du gouvernement, Mathieu Lefèvre, a appelé le député La France insoumise Raphaël Arnault à démissionner suite aux révélations du Figaro concernant ses échanges",
-      "category": "France",
-      "paragraphs": [
-        "Le porte‑parole du gouvernement, Mathieu Lefèvre, a appelé le député La France insoumise Raphaël Arnault à démissionner suite aux révélations du Figaro concernant ses échanges avec des militants antifascistes impliqués dans l’enquête sur la mort de Quentin Deranque à Lyon. Lefèvre a dénoncé l’absence de prise de distance claire de la part de La France insoumise, qualifiant cela de « honte » et rappelant que le groupe antifasciste cofondé par Arnault a été dissous en 2025."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html",
-          "language": "fr",
-          "published_at": "2026-12-06T12:40:01+00:00"
-        }
-      ]
-    }
-  ],
   "2026-12-07": [
     {
       "id": "389a98c2be0538c5e6700c",
@@ -460,5 +394,6 @@
         }
       ]
     }
-  ]
+  ],
+  "2026-12-13": []
 }

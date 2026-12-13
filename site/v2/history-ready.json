@@ -1,40 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T19:45:22.269565Z",
+  "updated_at": "2026-12-13T18:18:42.385098Z",
   "history": [
     {
-      "edition_date": "2026-12-11",
-      "event_date": "1946-12-11",
+      "edition_date": "2026-12-14",
+      "event_date": "2024-12-14",
       "lines": [
-        "Le 11 décembre 1946, le Fonds des Nations unies pour l'enfance (UNICEF) est créé par l'Organisation des Nations unies.",
-        "Il porte d'abord le nom United Nations International Children's Emergency Fund et conserve cet acronyme lorsqu'il devient un organe permanent du système des Nations unies en 1953."
+        "Le 14 décembre 2024, le président sud‑coréen Yoon Suk‑yeol est destitué dix jours après sa tentative avortée d’instaurer la loi martiale.",
+        "Le Premier ministre Han Duck‑soo assure l’intérim."
       ],
       "sources": [
         {
           "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/11_décembre"
+          "url": "https://fr.wikipedia.org/wiki/14_décembre"
         },
         {
           "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Fonds_des_Nations_unies_pour_l'enfance"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-12",
-      "event_date": "1999-12-12",
-      "lines": [
-        "Le 12 décembre 1999, le pétrolier Erika, affrété par Total Fina, fait naufrage dans le Golfe de Gascogne, au large et au sud de la pointe de Penmarch.",
-        "La fuite de dix mille tonnes d’hydrocarbures souille les côtes du sud de la Bretagne, de la Loire‑Atlantique, de la Vendée et de l’île de Ré."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/12_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Erika_(p%C3%A9trolier)"
+          "url": "https://fr.wikipedia.org/wiki/Han_Duck-soo"
         }
       ]
     }
