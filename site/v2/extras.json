@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T23:23:49.443248Z",
+  "updated_at": "2026-12-14T00:35:01.214827Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-14",
+      "event_date": "2024-12-14",
+      "lines": [
+        "Le 14 décembre 2024, le président sud‑coréen Yoon Suk‑yeol est destitué dix jours après sa tentative avortée d’instaurer la loi martiale.",
+        "Le Premier ministre Han Duck‑soo assure l’intérim."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/14_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Han_Duck-soo"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-12",
       "event_date": "1999-12-12",

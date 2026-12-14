@@ -1,7 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T23:23:55.027682Z",
+  "updated_at": "2026-12-14T00:35:06.767007Z",
   "portraits": [
+    {
+      "id": "portrait-abdallah-ibn-al-mubarak",
+      "name_fr": "‘Abd Allâh ibn al-Mubârak",
+      "name_ar": "عبد الله بن المبارك",
+      "period_fr": "VIIIe siècle — Savant originaire de Merv",
+      "lines": [
+        "Ibn al-Mubârak était un savant de Merv, dans le Khorasan, connu pour sa maîtrise des hadiths.",
+        "Il voyagea dans le Hedjaz, en Irak, en Syrie et en Égypte pour recueillir le savoir.",
+        "Il exerçait aussi le commerce et consacrait une partie de ses ressources à l’aide aux autres.",
+        "Sa biographie rapporte qu’il soutenait des étudiants en difficulté pour qu’ils puissent transmettre leurs connaissances.",
+        "Son apport associa donc la collecte des traditions, leur enseignement et un soutien matériel à ceux qui les étudiaient."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://www.islamweb.net/ar/library/content/60/1402/عبد-الله-بن-المبارك",
+          "language": "ar"
+        },
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://www.islamweb.net/ar/library/content/60/1404/عبد-الله-بن-المبارك",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-14"
+    },
     {
       "id": "portrait-al-layth-ibn-sad",
       "name_fr": "Al-Layth ibn Sa‘d",
@@ -133,28 +161,6 @@
         }
       ],
       "edition_date": "2026-12-08"
-    },
-    {
-      "id": "portrait-abu-al-darda",
-      "name_fr": "Abû al-Dardâ’",
-      "name_ar": "أبو الدرداء",
-      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
-      "lines": [
-        "Abû al-Dardâ’ était un Compagnon qui devint une figure de l’enseignement du Coran à Damas.",
-        "Il y exerça également la fonction de juge pendant le califat de ‘Uthmân.",
-        "Selon un récit rapporté par al-Dhahabî, il organisait des groupes de lecture encadrés par des assistants.",
-        "Les lecteurs plus avancés pouvaient ensuite réciter directement devant lui et poursuivre leur apprentissage.",
-        "Son enseignement associait le Coran et la transmission des hadiths, formant plusieurs relais du savoir dans la région."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://www.islamweb.net/ar/library/index.php?ID=201&bk_no=60&flag=1&page=bookcontents",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-07"
     }
   ]
 }
