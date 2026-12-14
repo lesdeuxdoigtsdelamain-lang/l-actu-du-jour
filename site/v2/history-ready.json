@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T19:31:41.346681Z",
+  "updated_at": "2026-12-14T18:34:40.685721Z",
   "history": [
     {
       "edition_date": "2026-12-14",
@@ -17,6 +17,24 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Han_Duck-soo"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-12-15",
+      "event_date": "1946-12-15",
+      "lines": [
+        "Le 15 décembre 1946, au Cambodge, le prince Sisowath Youtevong, dirigeant du Parti démocrate, devient Premier ministre.",
+        "Le Parti démocrate domina alors la vie politique nationale jusqu'en 1955."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/15_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Parti_d%C3%A9mocrate_(Cambodge)"
         }
       ]
     }
