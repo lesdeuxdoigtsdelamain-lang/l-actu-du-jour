@@ -2,11 +2,11 @@
   "schema_version": 1,
   "edition_id": "2026-12-14-fr-FR",
   "edition_date": "2026-12-14",
-  "generated_at": "2026-12-14T18:17:49.816928Z",
+  "generated_at": "2026-12-14T19:42:28.915844Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
   "status": "partielle",
-  "minutes": 6,
+  "minutes": 8,
   "articles": [
     {
       "id": "2aef2d7acee9834958940a",
@@ -129,6 +129,29 @@
       ],
       "word_count": 223,
       "minutes": 1
+    },
+    {
+      "id": "9d05ebcec3cc1ee34104fd",
+      "category": "Royaume-Uni",
+      "title": "Putin affirme que la guerre en Ukraine n’est pas une invasion lors du G20, alors que le Premier ministre britannique Andy Burnham l’appelle à mettre fin aux combats",
+      "paragraphs": [
+        "Lors du sommet du G20 organisé à Doral, en Floride, le président russe Vladimir Poutine a pris la parole par vidéoconférence. Il a nié que la Russie ait envahi l’Ukraine, qualifiant les combats d’« intervention légitime » et rappelant le droit à l’autodétermination des peuples, tout en critiquant les sanctions occidentales imposées à Moscou. Cette prise de parole, la première depuis plusieurs années où il s’adresse directement à l’ensemble des dirigeants présents, a été précédée d’une déclaration du Premier ministre britannique Andy Burnham qui a qualifié l’action russe d’« invasion illégale » et a exigé la fin immédiate des hostilités.",
+        "Le discours de Poutine, bien que centré sur l’économie russe – où il a vanté des performances malgré la guerre, l’inflation et les dépenses militaires élevées – a largement consacré une partie à la question ukrainienne. Il a remis en cause la légitimité du gouvernement ukrainien et a affirmé que la Russie était « prête à travailler à la résolution du conflit », tout en insistant sur le fait que les troupes russes n’étaient pas en « invasion ».",
+        "Le contexte du sommet était marqué par la présence de nombreux chefs d’État, dont le président français Emmanuel Macron, le président chinois Xi Jinping et le président brésilien Lula, ainsi que le président américain Donald Trump, qui a souligné que le G20 devait revenir à sa « mission fondamentale » de croissance économique. Trump a également réitéré son souhait de voir un accord mettre fin à la guerre, tout en accueillant la participation de la délégation russe malgré les réticences de certains dirigeants.",
+        "Les réactions des autres dirigeants ont été uniformes dans leur appel à la fin des combats. La présidente de la Commission européenne Ursula von der Leyen a déclaré que le président Poutine pouvait mettre fin à la guerre « à tout moment », tandis que le Premier ministre canadien, le Premier ministre italien et d’autres ont exprimé un message similaire. Burnham a souligné que la Russie devait cesser immédiatement les hostilités et a réaffirmé le soutien inconditionnel à l’Ukraine.",
+        "Après le discours de Poutine, la Maison-Blanche a précisé que le sommet était organisé à titre gratuit, sans profit pour le club privé de Trump, et que des accords commerciaux, notamment avec le Vietnam et l’Inde, étaient attendus. Le président russe a également annoncé que la Russie observerait un cesse‑feu de Noël en Ukraine, une mesure qui, selon les observateurs, pourrait être symbolique mais qui n’a pas encore entraîné de désescalade concrète sur le terrain."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+          "language": "en",
+          "published_at": "2026-12-14T19:35:45Z"
+        }
+      ],
+      "word_count": 416,
+      "minutes": 2
     }
   ]
 }
