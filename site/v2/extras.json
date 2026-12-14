@@ -1,25 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T04:19:54.695983Z",
-  "alerts": [
-    {
-      "id": "1cdc7edcae16c75408ee24",
-      "title": "Un séisme de 5,8 fait des dizaines de morts dans le nord-ouest de la Chine",
-      "summary": "",
-      "published_at": "2026-12-14T02:54:13Z",
-      "expires_at": "2026-12-14T05:54:13Z",
-      "sources": [
-        {
-          "publisher": "France 24",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261214-chine-seisme-tremblement-de-terre-5-8-morts-blesses-gansu"
-        },
-        {
-          "publisher": "Hespress Français",
-          "url": "https://fr.hespress.com/500273-un-seisme-de-mgnitude-58-en-chine-fait-14-morts.html"
-        }
-      ]
-    }
-  ],
+  "updated_at": "2026-12-14T06:24:11.945146Z",
+  "alerts": [],
   "history": [
     {
       "edition_date": "2026-12-14",
