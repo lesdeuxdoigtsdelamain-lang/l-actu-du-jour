@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T23:40:41.403398Z",
+  "updated_at": "2026-12-15T00:56:48.648974Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-15",
+      "event_date": "1946-12-15",
+      "lines": [
+        "Le 15 décembre 1946, au Cambodge, le prince Sisowath Youtevong, dirigeant du Parti démocrate, devient Premier ministre.",
+        "Le Parti démocrate domina alors la vie politique nationale jusqu'en 1955."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/15_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Parti_d%C3%A9mocrate_(Cambodge)"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-14",
       "event_date": "2024-12-14",
@@ -94,24 +112,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Scandale_Choi_Soon-sil"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-08",
-      "event_date": "2024-12-08",
-      "lines": [
-        "Le 8 décembre 2024, des rebelles ont pris le contrôle de Damas et ont renversé le président Bachar al‑Assad.",
-        "Bachar al‑Assad était président de la Syrie depuis le 17 juillet 2000 jusqu’à ce renversement."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/8_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Bachar_el-Assad"
         }
       ]
     }
