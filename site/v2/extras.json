@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T23:20:47.118941Z",
+  "updated_at": "2026-12-16T00:30:47.366726Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-16",
+      "event_date": "1971-12-16",
+      "lines": [
+        "Le 16 décembre 1971, pendant la troisième guerre indo‑pakistanaise, l'armée indienne occupe Dacca, capitale du Pakistan oriental, et les forces pakistanaises déposent les armes.",
+        "Cette victoire précède l'indépendance du Pakistan oriental, qui devient le Bangladesh."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/16_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_guerre_indo-pakistanaise"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-15",
       "event_date": "1946-12-15",
@@ -94,24 +112,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Joliot-Curie"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-09",
-      "event_date": "2016-12-09",
-      "lines": [
-        "Le 9 décembre 2016, le Parlement sud‑coréen vote la destitution de la présidente Park Geun‑hye.",
-        "Cette décision suit le scandale Choi Soon‑sil, qui a révélé l’influence de la confidente sur le président."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/9_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Scandale_Choi_Soon-sil"
         }
       ]
     }

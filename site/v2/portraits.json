@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T23:20:53.158469Z",
+  "updated_at": "2026-12-16T00:30:53.517897Z",
   "portraits": [
+    {
+      "id": "portrait-abu-ubayd-al-qasim",
+      "name_fr": "Abû ‘Ubayd al-Qâsim ibn Sallâm",
+      "name_ar": "أبو عبيد القاسم بن سلام",
+      "period_fr": "VIIIe–IXe siècles — Savant du Coran, du hadith et de la langue",
+      "lines": [
+        "Abû ‘Ubayd réunissait plusieurs savoirs : la langue arabe, les lectures du Coran, le hadith et le droit.",
+        "Il étudia notamment auprès d’Ibn al-Mubârak et apprit la récitation avec de grands lecteurs.",
+        "Son ouvrage sur les mots difficiles des hadiths aidait à comprendre le vocabulaire des textes transmis.",
+        "Il composa aussi le Livre des biens, ainsi que des travaux sur le Coran et ses lectures.",
+        "Ses livres mirent les connaissances linguistiques au service de la compréhension des sources et des règles religieuses."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://www.islamweb.net/ar/library/content/60/1839/أبو-عبيد",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-16"
+    },
     {
       "id": "portrait-yahya-ibn-main",
       "name_fr": "Yahyâ ibn Ma‘în",
@@ -139,28 +161,6 @@
         }
       ],
       "edition_date": "2026-12-10"
-    },
-    {
-      "id": "portrait-amra-bint-abd-al-rahman",
-      "name_fr": "‘Amra bint ‘Abd al-Rahmân",
-      "name_ar": "عمرة بنت عبد الرحمن",
-      "period_fr": "VIIe–VIIIe siècles — Savante de Médine",
-      "lines": [
-        "‘Amra bint ‘Abd al-Rahmân était une savante de Médine, formée dans l’entourage de ‘Â’isha.",
-        "Elle apprit auprès d’elle et transmit aussi des enseignements reçus d’autres Compagnons.",
-        "Reconnue pour sa connaissance du droit et des hadiths, elle fut consultée par de grands savants.",
-        "Al-Zuhrî et Yahyâ ibn Sa‘îd figurent parmi les personnes qui apprirent auprès d’elle.",
-        "Son apport fut particulièrement précieux pour transmettre le savoir de ‘Â’isha à ceux qui ne l’avaient pas connue."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://www.islamweb.net/ar/library/content/60/649/عمرة",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-09"
     }
   ]
 }
