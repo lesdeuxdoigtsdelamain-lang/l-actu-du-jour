@@ -1,25 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T19:45:06.377188Z",
+  "updated_at": "2026-12-16T17:44:02.593151Z",
   "history": [
-    {
-      "edition_date": "2026-12-15",
-      "event_date": "1946-12-15",
-      "lines": [
-        "Le 15 décembre 1946, au Cambodge, le prince Sisowath Youtevong, dirigeant du Parti démocrate, devient Premier ministre.",
-        "Le Parti démocrate domina alors la vie politique nationale jusqu'en 1955."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/15_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Parti_d%C3%A9mocrate_(Cambodge)"
-        }
-      ]
-    },
     {
       "edition_date": "2026-12-16",
       "event_date": "1971-12-16",
@@ -35,6 +17,24 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_guerre_indo-pakistanaise"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-12-17",
+      "event_date": "2022-12-17",
+      "lines": [
+        "Le 17 décembre 2022, le Chili organise un référendum pour soumettre aux électeurs une nouvelle Constitution issue des travaux de l'Assemblée constituante élue en mai 2023, et le projet est rejeté.",
+        "Cette défaite confirme le rejet du texte constitutionnel précédemment préparé par le Conseil constitutionnel, organe issu de l'Assemblée constituante."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/17_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_constituante_(Chili%2C_2023)"
         }
       ]
     }
