@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-16T02:28:58.144895+00:00",
+  "checked_at": "2026-12-16T03:17:46.968408+00:00",
   "feeds": {
+    "rfi": {
+      "ok": 23
+    },
     "hespress-fr": {
       "ok": 10
     },
+    "rfi-france": {
+      "ok": 12
+    },
     "france24-france": {
-      "ok": 13
+      "ok": 12
     },
     "france24": {
       "ok": 23
     },
-    "rfi": {
-      "ok": 23
-    },
     "franceinfo": {
       "ok": 28
-    },
-    "rfi-france": {
-      "ok": 12
     },
     "telquel": {
       "error": "Disallowed host / scheme"
