@@ -1,52 +1,55 @@
 {
-  "checked_at": "2026-12-16T17:32:22.980681+00:00",
+  "checked_at": "2026-12-17T17:32:27.835135+00:00",
   "state": "success",
   "reason": "Édition complete: 6 articles, 12 min; Maroc au maximum une fois, contrôle des événements sur sept jours.",
   "feeds": {
-    "france24": {
-      "ok": 24
-    },
-    "aljazeera-en": {
-      "ok": 24
-    },
-    "bbc-world": {
-      "ok": 23
-    },
-    "franceinfo": {
-      "ok": 28
+    "aljazeera-ar": {
+      "ok": 25
     },
     "rfi": {
       "ok": 23
     },
-    "bbc-uk": {
-      "ok": 23
-    },
-    "bbc-business": {
+    "france24": {
       "ok": 24
+    },
+    "aljazeera-en": {
+      "ok": 25
+    },
+    "franceinfo": {
+      "ok": 28
     },
     "hespress-ar": {
       "ok": 12
     },
+    "bbc-business": {
+      "ok": 28
+    },
     "hespress-fr": {
-      "ok": 9
-    },
-    "aljazeera-ar": {
-      "ok": 25
-    },
-    "bbc-ar": {
-      "ok": 12
+      "ok": 10
     },
     "bbc-science": {
       "ok": 12
     },
-    "sky-world": {
-      "ok": 1
+    "bbc-ar": {
+      "ok": 11
     },
-    "nsf": {
-      "ok": 0
+    "bbc-world": {
+      "ok": 23
+    },
+    "sky-world": {
+      "ok": 5
+    },
+    "bbc-uk": {
+      "ok": 32
     },
     "nasa": {
       "ok": 10
+    },
+    "gov-uk": {
+      "ok": 20
+    },
+    "nsf": {
+      "ok": 0
     },
     "nps": {
       "error": "Payload too large"
@@ -54,23 +57,20 @@
     "alarabiya": {
       "error": "HTTP 403"
     },
-    "gov-uk": {
-      "ok": 20
-    },
     "france24-france": {
-      "error": "HTTP 403"
+      "ok": 30
     },
     "sky-uk": {
-      "ok": 8
+      "ok": 10
     },
     "rfi-france": {
-      "ok": 8
-    },
-    "globalvoices-ar": {
-      "ok": 1
+      "ok": 16
     },
     "globalvoices": {
       "ok": 3
+    },
+    "globalvoices-ar": {
+      "ok": 1
     },
     "telquel": {
       "ok": 54
@@ -83,14 +83,14 @@
     }
   },
   "ai_usage": {
-    "calls": 12,
+    "calls": 14,
     "neurons": 0.0,
-    "groq_requests": 12,
-    "groq_tokens": 44268,
-    "groq_prompt_tokens": 34702,
-    "groq_completion_tokens": 9566,
+    "groq_requests": 14,
+    "groq_tokens": 46632,
+    "groq_prompt_tokens": 37318,
+    "groq_completion_tokens": 9314,
     "groq_usage_breakdown_complete": true,
-    "groq_usage_breakdown_calls": 12,
+    "groq_usage_breakdown_calls": 14,
     "groq_usage_breakdown_missing_calls": 0,
     "cloudflare_requests": 0,
     "providers": [
@@ -106,9 +106,9 @@
     },
     "groq_rate_limits": {
       "requests_limit_per_day": 100,
-      "requests_remaining_per_day": 88,
+      "requests_remaining_per_day": 86,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 4653
+      "tokens_remaining_per_minute": 6576
     },
     "diagnostics": [],
     "quality_rejections": {},
