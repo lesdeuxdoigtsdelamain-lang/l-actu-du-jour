@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T20:58:47.328226Z",
+  "updated_at": "2026-12-17T01:45:30.870158Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-17",
+      "event_date": "2022-12-17",
+      "lines": [
+        "Le 17 décembre 2022, le Chili organise un référendum pour soumettre aux électeurs une nouvelle Constitution issue des travaux de l'Assemblée constituante élue en mai 2023, et le projet est rejeté.",
+        "Cette défaite confirme le rejet du texte constitutionnel précédemment préparé par le Conseil constitutionnel, organe issu de l'Assemblée constituante."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/17_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_constituante_(Chili%2C_2023)"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-16",
       "event_date": "1971-12-16",
@@ -90,28 +108,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Fonds_des_Nations_unies_pour_l'enfance"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-10",
-      "event_date": "1935-12-10",
-      "lines": [
-        "Le 10 décembre 1935, les Français Irène et Frédéric Joliot‑Curie reçoivent le prix Nobel de chimie.",
-        "Cette distinction récompense leur découverte de la radioactivité induite et de la radioactivité artificielle."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/10_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Ir%C3%A8ne_Joliot-Curie"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Joliot-Curie"
         }
       ]
     }

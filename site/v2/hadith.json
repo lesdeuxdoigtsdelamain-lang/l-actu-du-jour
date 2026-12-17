@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T20:58:53.561581Z",
+  "updated_at": "2026-12-17T01:45:36.666635Z",
   "hadiths": [
+    {
+      "id": "hadith-gratitude-for-blessings",
+      "arabic": "انْظُرُوا إِلَى مَنْ هُوَ أَسْفَلَ مِنْكُمْ، ولَا تَنْظُرُوا إِلَى مَنْ هُوَ فَوْقَكُمْ، فَهُوَ أَجْدَرُ أَنْ لَا تَزْدَرُوا نِعْمَةَ اللَّهِ عَلَيْكُمْ.",
+      "narrator_ar": "أبو هريرة",
+      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
+      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
+      "translation_fr": "Regardez ceux qui ont moins que vous et ne regardez pas ceux qui ont davantage que vous : cela vous aidera à ne pas dédaigner le bienfait d'Allah envers vous.",
+      "explanation_fr": "Ibn Bâz précise que ce conseil concerne les avantages de la vie matérielle. Se comparer constamment aux personnes plus riches ou mieux favorisées peut faire oublier ce que l’on possède. Considérer la situation de ceux qui disposent de moins aide à reconnaître les bienfaits reçus, comme un logement ou des ressources suffisantes.\n\nIl distingue cela des questions religieuses : dans les bonnes œuvres, on peut prendre exemple sur ceux qui progressent davantage. Le commentaire encourage aussi à travailler et à chercher sa subsistance, tout en préservant ses devoirs. La reconnaissance accompagne ainsi l’effort, sans laisser la recherche des biens absorber toute l’attention.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/2488/165-من-حديث-انظروا-الى-من-هو-اسفل-منكم-ولا-تنظروا-الى-من-هو-فوقكم",
+          "language": "ar"
+        },
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/151/1--من-حديث-حق-المسلم-على-المسلم-ست-اذا-لقيته-فسلم-عليه",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-17"
+    },
     {
       "id": "hadith-speak-truthfully",
       "arabic": "عَلَيْكُمْ بِالصِّدْقِ، فَإِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ، ومَا يَزَالُ الرَّجُلُ يَصْدُقُ ويَتَحَرَّى الصِّدْقَ حَتَّى يُكْتَبَ عِنْدَ اللَّهِ صِدِّيقًا، وإِيَّاكُمْ والْكَذِبَ، فَإِنَّ الْكَذِبَ يَهْدِي إِلَى الْفُجُورِ، وإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ، ومَا يَزَالُ الرَّجُلُ يَكْذِبُ ويَتَحَرَّى الْكَذِبَ حَتَّى يُكْتَبَ عِنْدَ اللَّهِ كَذَّابًا.",
@@ -121,24 +145,6 @@
         }
       ],
       "edition_date": "2026-12-11"
-    },
-    {
-      "id": "hadith-reconcile-first",
-      "arabic": "لَا يَحِلُّ لِمُسْلِمٍ أَنْ يَهْجُرَ أَخَاهُ فَوْقَ ثَلَاثِ لَيَالٍ، يَلْتَقِيَانِ، فَيُعْرِضُ هَذَا، ويُعْرِضُ هَذَا، وخَيْرُهُمَا الَّذِي يَبْدَأُ بِالسَّلَامِ.",
-      "narrator_ar": "أبو أيوب",
-      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
-      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
-      "translation_fr": "Il n'est pas permis au musulman de rompre avec son frère plus de trois nuits : ils se rencontrent et chacun se détourne de l'autre. Le meilleur des deux est celui qui salue le premier.",
-      "explanation_fr": "Ibn Bâz rattache ce hadith aux querelles personnelles et à la nécessité de préserver des relations fraternelles. Une contrariété peut provoquer un éloignement passager, mais la rupture ne doit pas se prolonger au-delà de trois jours. Commencer par le salut constitue un premier geste concret pour reprendre contact.\n\nLe commentaire insiste sur la purification du cœur et l’abandon de la rancœur. Il rappelle que l’hostilité entretenue entre deux musulmans peut les priver du pardon évoqué dans d’autres textes. Celui qui fait le premier pas recherche donc la réconciliation et son mérite auprès d’Allah.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/154/4--من-حديث-لا-يحل-لمسلم-ان-يهجر-اخاه-فوق-ثلاث-ليال",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-10"
     }
   ]
 }
