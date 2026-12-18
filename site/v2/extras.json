@@ -1,8 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T23:01:57.854898Z",
+  "updated_at": "2026-12-18T02:08:30.611465Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-18",
+      "event_date": "1865-12-18",
+      "lines": [
+        "Le 18 décembre 1865, l'esclavage est aboli aux États‑Unis par la proclamation du XIIIe amendement.",
+        "Cette abolition met fin à l’esclavage qui avait perduré depuis 1619."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/18_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Esclavage_aux_%C3%89tats-Unis"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Treizi%C3%A8me_amendement_de_la_Constitution_des_%C3%89tats-Unis"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-17",
       "event_date": "2022-12-17",
@@ -90,24 +112,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Erika_(p%C3%A9trolier)"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-11",
-      "event_date": "1946-12-11",
-      "lines": [
-        "Le 11 décembre 1946, le Fonds des Nations unies pour l'enfance (UNICEF) est créé par l'Organisation des Nations unies.",
-        "Il porte d'abord le nom United Nations International Children's Emergency Fund et conserve cet acronyme lorsqu'il devient un organe permanent du système des Nations unies en 1953."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/11_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Fonds_des_Nations_unies_pour_l'enfance"
         }
       ]
     }

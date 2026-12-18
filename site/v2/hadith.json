@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T23:02:03.532047Z",
+  "updated_at": "2026-12-18T02:08:35.891590Z",
   "hadiths": [
+    {
+      "id": "hadith-share-with-neighbors",
+      "arabic": "إِذَا طَبَخْتَ مَرَقَةً فَأَكْثِرْ مَاءَهَا، وتَعَاهَدْ جِيرَانَكَ.",
+      "narrator_ar": "أبو ذر",
+      "reference_ar": "رواه مسلم.",
+      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
+      "translation_fr": "Lorsque tu prépares un bouillon, augmente la quantité d'eau et pense à en offrir à tes voisins.",
+      "explanation_fr": "Ibn Bâz souligne qu’une aide modeste peut déjà être une véritable bienfaisance. Le conseil adressé à Abû Dharr prend l’exemple d’un repas simple : augmenter le bouillon permet d’en partager avec ses voisins. Il invite ainsi à penser à eux avec les moyens dont on dispose.\n\nLe commentaire rattache ce partage à l’entraide, à l’affection et au refus de l’avarice. Il encourage particulièrement l’attention envers les personnes pauvres ou dans le besoin. La générosité se manifeste donc aussi par de petites portions et par le souci régulier d’apporter un bien utile à son voisin.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/154/4--من-حديث-لا-يحل-لمسلم-ان-يهجر-اخاه-فوق-ثلاث-ليال",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-18"
+    },
     {
       "id": "hadith-gratitude-for-blessings",
       "arabic": "انْظُرُوا إِلَى مَنْ هُوَ أَسْفَلَ مِنْكُمْ، ولَا تَنْظُرُوا إِلَى مَنْ هُوَ فَوْقَكُمْ، فَهُوَ أَجْدَرُ أَنْ لَا تَزْدَرُوا نِعْمَةَ اللَّهِ عَلَيْكُمْ.",
@@ -127,24 +145,6 @@
         }
       ],
       "edition_date": "2026-12-12"
-    },
-    {
-      "id": "hadith-sincere-worship",
-      "arabic": "مَن أحدث في أمرنا هذا ما ليس منه فهو ردٌّ",
-      "narrator_ar": "عائشة",
-      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
-      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
-      "translation_fr": "Quiconque introduit dans notre religion ce qui n'en fait pas partie verra cela rejeté.",
-      "explanation_fr": "Ibn Bâz explique que ce hadith complète celui sur les intentions. L’adoration doit réunir deux conditions : une intention sincère pour Allah et une pratique conforme à l’enseignement du Messager. Le premier texte éclaire ce qui se passe dans le cœur ; celui-ci demande d’examiner la manière d’accomplir l’acte religieux.\n\nLe terme « rejeté » indique qu’un acte introduit dans la religion sans fondement recevable n’est pas accepté. Le commentaire rappelle aussi la version qui vise celui qui accomplit un tel acte, même s’il ne l’a pas inventé. Il invite ainsi à apprendre la pratique transmise et à vérifier son fondement avant de l’adopter.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/3855/04-من-حديث-من-احدث-في-امرنا-هذا-ما-ليس-منه-فهو-رد",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-11"
     }
   ]
 }

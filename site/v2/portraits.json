@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T23:02:03.691420Z",
+  "updated_at": "2026-12-18T02:08:36.013259Z",
   "portraits": [
+    {
+      "id": "portrait-al-daraqutni",
+      "name_fr": "Al-Dâraqutnî",
+      "name_ar": "الدارقطني",
+      "period_fr": "Xe siècle — Savant du hadith à Bagdad",
+      "lines": [
+        "Al-Dâraqutnî était un savant de Bagdad, spécialiste des hadiths, de leurs narrateurs et des lectures du Coran.",
+        "Il examina les différences entre les transmissions pour identifier les erreurs parfois cachées dans les récits.",
+        "Son recueil des Sunan témoigne également de son intérêt pour les questions de droit.",
+        "Son élève al-Barqânî recueillit ses analyses sur les défauts des hadiths, diffusées sous le titre des ‘Ilal.",
+        "Il contribua aussi à organiser l’étude des lectures coraniques en présentant d’abord leurs règles générales."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://www.islamweb.net/ar/library/content/60/3731/الدارقطني",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-18"
+    },
     {
       "id": "portrait-ali-ibn-al-madini",
       "name_fr": "‘Alî ibn al-Madînî",
@@ -139,28 +161,6 @@
         }
       ],
       "edition_date": "2026-12-12"
-    },
-    {
-      "id": "portrait-hafsa-bint-sirin",
-      "name_fr": "Hafsa bint Sîrîn",
-      "name_ar": "حفصة بنت سيرين",
-      "period_fr": "VIIe–VIIIe siècles — Savante de la génération des successeurs",
-      "lines": [
-        "Hafsa bint Sîrîn était une savante de la génération qui suivit celle des Compagnons.",
-        "Elle apprit notamment auprès d’Umm ‘Atiyya, d’Anas ibn Mâlik et d’Abû al-‘Âliya.",
-        "Al-Dhahabî souligne sa connaissance religieuse et rapporte la considération que lui témoignaient les savants de son temps.",
-        "Son frère Muhammad ibn Sîrîn, Qatâda et Ayyûb figurent parmi ceux qui transmirent d’après elle.",
-        "Elle participa ainsi à la conservation des hadiths, en reliant directement des témoins de l’époque prophétique à de nouveaux élèves."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://www.islamweb.net/ar/library/content/60/648/حفصة-بنت-سيرين",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-11"
     }
   ]
 }
