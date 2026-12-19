@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T23:14:11.344113Z",
+  "updated_at": "2026-12-19T02:21:17.108309Z",
   "hadiths": [
+    {
+      "id": "hadith-make-things-easy",
+      "arabic": "يَسِّرُوا وَلا تُعَسِّروا، وَبَشِّرُوا وَلا تُنَفِّرُوا",
+      "narrator_ar": "أنس",
+      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
+      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
+      "translation_fr": "Facilitez les choses et ne les rendez pas difficiles. Annoncez de bonnes nouvelles et ne repoussez pas les gens.",
+      "explanation_fr": "Ibn Bâz explique que l’enseignement demande des paroles claires, adaptées à la compréhension des personnes, avec humilité et patience. La rudesse peut éloigner de la vérité celui que l’on souhaite aider. Le savant ou l’étudiant remercie Allah pour ce qu’il a appris et transmet sans se croire supérieur aux autres.\n\nIl cite notamment le cas d’un homme qui avait parlé pendant la prière : le Prophète ﷺ lui expliqua calmement ce qui convenait à cette adoration. La correction conservait toute sa clarté, tout en évitant l’insulte et l’humiliation. Le hadith encourage cette manière d’instruire et de rendre le bien accessible.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/fatwas/2969/حكم-الجفاء-والعنف-في-دعوة-الناس",
+          "language": "ar"
+        },
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/2540/217-من-حديث-ان-الله-رفيق-يحب-الرفق-ويعطي-على-الرفق-ما-لا-يعطي-على-العنف",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-19"
+    },
     {
       "id": "hadith-share-with-neighbors",
       "arabic": "إِذَا طَبَخْتَ مَرَقَةً فَأَكْثِرْ مَاءَهَا، وتَعَاهَدْ جِيرَانَكَ.",
@@ -127,24 +151,6 @@
         }
       ],
       "edition_date": "2026-12-13"
-    },
-    {
-      "id": "hadith-humility-and-justice",
-      "arabic": "إِنَّ اللَّهَ تعالى أَوْحَى إِلَيَّ أَنْ تَوَاضَعُوا، حَتَّى لَا يَبْغِيَ أَحَدٌ عَلَى أَحَدٍ، ولَا يَفْخَرَ أَحَدٌ عَلَى أَحَدٍ.",
-      "narrator_ar": "عياض بن حمار",
-      "reference_ar": "رواه مسلم.",
-      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
-      "translation_fr": "Allah, le Très-Haut, m'a révélé que vous devez être humbles, afin que personne ne commette d'injustice envers un autre et que personne ne se vante au détriment d'un autre.",
-      "explanation_fr": "Ibn Bâz explique que l’humilité protège les relations contre l’injustice et l’orgueil. La richesse, le savoir ou la force physique ne donnent aucun droit de mépriser autrui. Le commentaire rappelle l’origine commune des êtres humains et le fait que leur valeur auprès d’Allah dépend de la piété.\n\nCette humilité se manifeste dans les actes : respecter les droits des autres, accomplir ses devoirs et rechercher la justice. Le hadith associe directement modestie et refus de l’oppression. Celui qui possède un avantage veille donc à ne pas en faire un motif de supériorité envers les personnes.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/161/11--من-حديث-المومن-القوي-خير-واحب-الى-الله-من-المومن-الضعيف",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-12"
     }
   ]
 }

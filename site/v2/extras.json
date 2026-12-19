@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T23:14:05.709789Z",
+  "updated_at": "2026-12-19T02:21:11.681739Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-19",
+      "event_date": "2013-12-19",
+      "lines": [
+        "Gaia, satellite européen, est lancé le 19 décembre 2013 depuis la base de Kourou en Guyane.",
+        "Ce lancement a conduit à la prolongation de la mission jusqu’au 15 janvier 2025, avec un catalogue scientifique prévu fin 2030."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/19_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Gaia_(satellite)"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-18",
       "event_date": "1865-12-18",
@@ -94,24 +112,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Han_Duck-soo"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-12",
-      "event_date": "1999-12-12",
-      "lines": [
-        "Le 12 décembre 1999, le pétrolier Erika, affrété par Total Fina, fait naufrage dans le Golfe de Gascogne, au large et au sud de la pointe de Penmarch.",
-        "La fuite de dix mille tonnes d’hydrocarbures souille les côtes du sud de la Bretagne, de la Loire‑Atlantique, de la Vendée et de l’île de Ré."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/12_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Erika_(p%C3%A9trolier)"
         }
       ]
     }
