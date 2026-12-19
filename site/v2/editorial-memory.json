@@ -1,70 +1,4 @@
 {
-  "2026-12-12": [
-    {
-      "id": "74332fd91e9e233fd4b360",
-      "title": "Des manifestations ont eu lieu dans plusieurs villes françaises le samedi 12 décembre, organisées par la coalition « CMort » et des associations antiracistes, antifascistes et",
-      "category": "France",
-      "paragraphs": [
-        "Des manifestations ont eu lieu dans plusieurs villes françaises le samedi 12 décembre, organisées par la coalition « CMort » et des associations antiracistes, antifascistes et féministes. Elles réclamaient à l’Arcom, l’autorité de contrôle de l’audiovisuel, de « débrancher » la chaîne CNews, qu’elles accusent de diffuser des discours de rejet et de haine, accusation que la chaîne, appartenant au milliardaire Vincent Bolloré, réfute. À Paris, entre 3 000 et 4 000 manifestants ont défilé du quartier des Invalides jusqu’au quartier Javel, près des locaux du groupe Canal+, actionnaire principal de CNews, brandissant des slogans tels que « Une claque pour Bolloré » et « CNews, t'es foutu »."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/medias/des-manifestations-organisees-pour-debrancher-cnews-dans-plusieurs-villes-de-france-samedi_8326710.html",
-          "language": "fr",
-          "published_at": "2026-12-12T17:01:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "8bd54fa282039dd022f5a2",
-      "title": "À l’approche de la présidentielle de 2027, les partis politiques cherchent à toucher les électeurs jeunes via les influenceurs.",
-      "category": "France",
-      "paragraphs": [
-        "À l’approche de la présidentielle de 2027, les partis politiques cherchent à toucher les électeurs jeunes via les influenceurs. Franceinfo a relevé que les formations politiques invitent ces créateurs de contenus – youtubeurs, streamers, Instagrammers ou TikTokers – à assister à leurs meetings, en leur accordant des accréditations de presse « sans aucune contrepartie », comme l’a confirmé l’équipe de campagne de Raphaël Glucksmann. Cette stratégie vise à capter l’audience des réseaux sociaux, où plusieurs millions de personnes suivent ces influenceurs."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/elections/invitations-a-des-meetings-participation-a-des-emissions-echanges-avec-les-equipes-de-campagne-comment-les-partis-politiques-cherchent-a-seduire-les-influenceurs-pour-la-presidentielle-2027_8323920.html",
-          "language": "fr",
-          "published_at": "2026-12-12T15:43:40+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c547a59931883cd35b3da1",
-      "title": "Marine Le Pen, candidate du Rassemblement national, a effectué une visite à Mayotte le samedi 12 décembre, première étape d’une tournée en outre‑mer centrée sur l’immigration,",
-      "category": "France",
-      "paragraphs": [
-        "Marine Le Pen, candidate du Rassemblement national, a effectué une visite à Mayotte le samedi 12 décembre, première étape d’une tournée en outre‑mer centrée sur l’immigration, sujet sensible dans ce département. Arrivée à Dzaoudzi vers 11 heures locales, son vol a été retardé de près de quatre heures à cause d’une annulation, mais elle a maintenu son programme, insistant sur la fin du droit du sol, la menace de couper l’aide au développement des Comores et le principe du « zéro régularisation »."
-      ],
-      "source_refs": [
-        {
-          "publisher": "France 24",
-          "url": "https://www.france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration",
-          "language": "fr",
-          "published_at": "2026-12-12T10:55:40+00:00"
-        }
-      ]
-    },
-    {
-      "id": "81cdb6385f07a17f5de74d",
-      "title": "Le 12 décembre, le Parlement a promulgué une loi introduisant la « réparation résiliente » après une catastrophe naturelle, modifiant le Code des assurances.",
-      "category": "France",
-      "paragraphs": [
-        "Le 12 décembre, le Parlement a promulgué une loi introduisant la « réparation résiliente » après une catastrophe naturelle, modifiant le Code des assurances. Le texte, adopté le 4 décembre, autorise l’usage des indemnités d’assurance non seulement pour reconstruire à l’identique, mais aussi pour financer des travaux plus coûteux et mieux adaptés aux risques climatiques. Selon le député socialiste Fabrice Barusseau, l’objectif est de cesser de financer des réparations qui reproduisent les vulnérabilités d’hier, même si une telle réparation coûte en moyenne 20 % de plus, selon la direction générale du Trésor."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/crise-climatique/la-loi-introduisant-la-reparation-resiliente-apres-une-catastrophe-naturelle-a-ete-promulguee_8326746.html",
-          "language": "fr",
-          "published_at": "2026-12-12T17:56:03+00:00"
-        }
-      ]
-    }
-  ],
   "2026-12-13": [
     {
       "id": "ce8c0e5f3f22c41522dfe6",
@@ -392,6 +326,72 @@
           "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html",
           "language": "fr",
           "published_at": "2026-12-18T20:36:33+00:00"
+        }
+      ]
+    }
+  ],
+  "2026-12-19": [
+    {
+      "id": "8bd8d54e7acf508d6cd7df",
+      "title": "Le samedi 19 décembre, les manifestations contre la vie chère ont rassemblé environ 73 000 personnes selon le ministère de l’Intérieur, dont 5 500 à Paris, tandis que l’Union",
+      "category": "France",
+      "paragraphs": [
+        "Le samedi 19 décembre, les manifestations contre la vie chère ont rassemblé environ 73 000 personnes selon le ministère de l’Intérieur, dont 5 500 à Paris, tandis que l’Union étudiante en comptait 100 000, dénonçant les interdictions de manifester et la répression policière. Le ministre de l’Intérieur, Laurent Nuñez, a déclaré que le dispositif de sécurité avait « parfaitement fonctionné » malgré 662 interpellations et a indiqué le déploiement de 70 000 policiers et gendarmes sur l’ensemble du territoire."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html",
+          "language": "fr",
+          "published_at": "2026-12-19T19:41:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "15ff674b500f554d95cd17",
+      "title": "Les 32e de finale de la Coupe de France ont vu plusieurs clubs de Ligue 1 peiner sous le mauvais temps du 19 décembre, mais tous ont fini par se qualifier.",
+      "category": "France",
+      "paragraphs": [
+        "Les 32e de finale de la Coupe de France ont vu plusieurs clubs de Ligue 1 peiner sous le mauvais temps du 19 décembre, mais tous ont fini par se qualifier. Le Paris Saint‑Germain a affronté Brest, tandis que Troyes (L1) a dominé Saint‑Paul‑en‑Jarez (Régional 3) avec un score de 7‑0. D’autres équipes de l’élite, comme Le Mans, Auxerre, Brest et Le Havre, ont rencontré des difficultés, certaines s’en sortant sans heurts et d’autres avec des revers serrés."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/nantes-deja-sorti-auxerre-brest-le-havre-qualifies-dans-la-douleur-et-la-surprise-des-ulis-le-recap-des-32e-de-finale-de-la-coupe-de-france_8336385.html",
+          "language": "fr",
+          "published_at": "2026-12-19T19:34:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "30b477ec0d65387b29a013",
+      "title": "Un échange virulent a éclaté sur X le 19 décembre entre le maire de Cannes, David Lisnard, et le président du MoDem, François Bayrou.",
+      "category": "France",
+      "paragraphs": [
+        "Un échange virulent a éclaté sur X le 19 décembre entre le maire de Cannes, David Lisnard, et le président du MoDem, François Bayrou. Lisnard a critiqué Bayrou pour son incapacité à obtenir des résultats et l’a accusé d’ouvrir la porte à une entente avec l’extrême droite, tandis que Bayrou a répliqué en fustigeant le projet du candidat Nouvelle Energie, le qualifiant de tentative de donner le pouvoir à l’argent."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html",
+          "language": "fr",
+          "published_at": "2026-12-19T19:27:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5a13efb483b66457bf5787",
+      "title": "La Coordination nationale des Gilets jaunes a dénoncé un « musellement » du mouvement social lors des manifestations du 19 décembre, le qualifiant de triste constat pour la",
+      "category": "France",
+      "paragraphs": [
+        "La Coordination nationale des Gilets jaunes a dénoncé un « musellement » du mouvement social lors des manifestations du 19 décembre, le qualifiant de triste constat pour la démocratie. Selon le ministère de l’Intérieur, la mobilisation était en baisse par rapport aux samedis précédents, avec 73 000 manifestants contre 82 500 le 21 novembre, mais en légère hausse par rapport au 28 novembre, où 44 500 personnes s’étaient rassemblées."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-c-est-un-triste-constat-pour-la-democratie-selon-la-coordination-nationale-des-gilets-jaunes_8336829.html",
+          "language": "fr",
+          "published_at": "2026-12-19T19:19:41+00:00"
         }
       ]
     }

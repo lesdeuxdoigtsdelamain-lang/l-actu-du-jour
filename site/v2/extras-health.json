@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-19T18:39:12.055150+00:00",
+  "checked_at": "2026-12-19T20:26:00.156501+00:00",
   "feeds": {
-    "hespress-fr": {
-      "ok": 10
+    "franceinfo": {
+      "ok": 26
     },
     "france24": {
       "ok": 24
@@ -10,14 +10,14 @@
     "france24-france": {
       "ok": 11
     },
-    "rfi-france": {
-      "ok": 17
-    },
-    "franceinfo": {
-      "ok": 26
+    "hespress-fr": {
+      "ok": 10
     },
     "rfi": {
       "ok": 22
+    },
+    "rfi-france": {
+      "ok": 16
     },
     "telquel": {
       "error": "Disallowed host / scheme"
@@ -32,14 +32,14 @@
   "alert_count": 0,
   "alert_memory": [],
   "history_available": true,
-  "history_attempted_for": "2026-12-19",
+  "history_attempted_for": "2026-12-20",
   "history_ai_usage": {
     "calls": 1,
     "neurons": 0.0,
     "groq_requests": 1,
-    "groq_tokens": 819,
-    "groq_prompt_tokens": 590,
-    "groq_completion_tokens": 229,
+    "groq_tokens": 770,
+    "groq_prompt_tokens": 545,
+    "groq_completion_tokens": 225,
     "groq_usage_breakdown_complete": true,
     "groq_usage_breakdown_calls": 1,
     "groq_usage_breakdown_missing_calls": 0,
@@ -57,9 +57,9 @@
     },
     "groq_rate_limits": {
       "requests_limit_per_day": 100,
-      "requests_remaining_per_day": 82,
+      "requests_remaining_per_day": 83,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 6125
+      "tokens_remaining_per_minute": 6451
     },
     "diagnostics": []
   },
@@ -99,10 +99,16 @@
       "retryable": false,
       "state": "generated",
       "attempted_at": "2026-12-18T21:18:04.494110+00:00"
+    },
+    "2026-12-20": {
+      "count": 1,
+      "retryable": false,
+      "state": "generated",
+      "attempted_at": "2026-12-19T20:26:00.156501+00:00"
     }
   },
-  "history_ready_date": "2026-12-19",
-  "history_ready_state": "cached",
+  "history_ready_date": "2026-12-20",
+  "history_ready_state": "generated",
   "history_ready_available": true,
-  "history_ai_requests_this_run": 0
+  "history_ai_requests_this_run": 1
 }
