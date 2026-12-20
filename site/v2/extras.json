@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T21:45:45.271062Z",
+  "updated_at": "2026-12-20T00:10:18.237195Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-20",
+      "event_date": "1999-12-20",
+      "lines": [
+        "Le 20 décembre 1999, la région administrative spéciale de Macao est établie, le territoire étant rétrocédé par le Portugal à la Chine.",
+        "Macao devient alors une région administrative spéciale de la République populaire de Chine."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/20_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Macao"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-19",
       "event_date": "2013-12-19",

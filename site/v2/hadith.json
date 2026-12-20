@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T21:45:50.749928Z",
+  "updated_at": "2026-12-20T00:10:23.970986Z",
   "hadiths": [
+    {
+      "id": "hadith-master-anger",
+      "arabic": "لَيس الشَّديدُ بِالصُّرعَةِ، إِنَّما الشَّديدُ الَّذِي يَملِكُ نفسَهُ عِندَ الغضبِ",
+      "narrator_ar": "أبو هريرة",
+      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
+      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
+      "translation_fr": "Le fort n'est pas celui qui terrasse les autres dans la lutte ; le fort est celui qui se maîtrise au moment de la colère.",
+      "explanation_fr": "Ibn Bâz relie ce hadith à la patience, au pardon et à la maîtrise de soi. La force évoquée apparaît au moment où la colère pourrait entraîner une réaction précipitée. Le commentaire encourage à retenir l’envie de punir immédiatement et à considérer le bien que la patience peut apporter.\n\nIl rappelle l’attitude du Prophète ﷺ envers un homme qui avait tiré brutalement son manteau : il lui répondit avec indulgence et ordonna qu’on lui donne une aide. Cette conduite sert d’exemple pour conseiller et enseigner. Ibn Bâz précise aussi que le pardon est recommandé : une personne conserve la possibilité de demander le respect de son droit.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/2543/220-من-حديث-كنت-امشي-مع-رسول-الله-صلى-الله-عليه-وسلم-وعليه-برد-نجراني-غليظ-الحاشية",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-20"
+    },
     {
       "id": "hadith-make-things-easy",
       "arabic": "يَسِّرُوا وَلا تُعَسِّروا، وَبَشِّرُوا وَلا تُنَفِّرُوا",
@@ -127,30 +145,6 @@
         }
       ],
       "edition_date": "2026-12-14"
-    },
-    {
-      "id": "hadith-gentleness-beauty",
-      "arabic": "إِنَّ الرِّفقَ لا يَكُونُ في شيءٍ إِلَّا زَانَهُ، وَلا يُنْزَعُ مِنْ شَيءٍ إِلَّا شَانَهُ",
-      "narrator_ar": "عائشة",
-      "reference_ar": "رواه مسلم.",
-      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
-      "translation_fr": "La douceur embellit toute chose dans laquelle elle se trouve, et toute chose dont elle est retirée s'en trouve enlaidie.",
-      "explanation_fr": "Ibn Bâz applique ce hadith à la manière de traiter les personnes dont on a la responsabilité, notamment les enfants et les employés. Enseigner, donner une consigne ou demander un service doit se faire avec sagesse et douceur. Il insiste sur le choix de paroles aimables et d’un accueil ouvert.\n\nDans les tâches ordinaires de la maison, il invite à éviter la dureté et les exigences exprimées brutalement. Lorsqu’une faute doit être corrigée, on cherche à la faire cesser en orientant vers le bien. Le conseil reste donc attentif à la façon de s’adresser à la personne et de l’accompagner.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/fatwas/17175/الواجب-الرفق-والحكمة-في-التعامل-مع-الخادمات",
-          "language": "ar"
-        },
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/2540/217-من-حديث-ان-الله-رفيق-يحب-الرفق-ويعطي-على-الرفق-ما-لا-يعطي-على-العنف",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-13"
     }
   ]
 }
