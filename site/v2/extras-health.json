@@ -1,26 +1,26 @@
 {
-  "checked_at": "2026-12-20T20:42:43.175777+00:00",
+  "checked_at": "2026-12-20T21:40:27.577565+00:00",
   "feeds": {
+    "hespress-fr": {
+      "ok": 10
+    },
+    "rfi-france": {
+      "ok": 6
+    },
+    "rfi": {
+      "ok": 22
+    },
+    "franceinfo": {
+      "ok": 26
+    },
     "france24": {
       "ok": 23
     },
     "france24-france": {
       "ok": 1
     },
-    "hespress-fr": {
-      "ok": 10
-    },
-    "franceinfo": {
-      "ok": 26
-    },
-    "rfi": {
-      "ok": 22
-    },
-    "rfi-france": {
-      "ok": 6
-    },
     "telquel": {
-      "ok": 0
+      "error": "Disallowed host / scheme"
     },
     "un-fr": {
       "error": "HTTP 404"
@@ -122,8 +122,8 @@
     }
   },
   "history_ready_date": "2026-12-21",
-  "history_ready_state": "unavailable",
+  "history_ready_state": "attempt_already_used",
   "history_ready_available": false,
-  "history_ai_requests_this_run": 1,
+  "history_ai_requests_this_run": 0,
   "history_ready_error": "AiError"
 }
