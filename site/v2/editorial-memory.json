@@ -1,70 +1,4 @@
 {
-  "2026-12-13": [
-    {
-      "id": "ce8c0e5f3f22c41522dfe6",
-      "title": "Le président de la République a récemment évoqué un « réarmement démographique » et, avec la sage‑femme Sophia Rakrouki, a fait le point sur la fertilité en France, soulignant les",
-      "category": "France",
-      "paragraphs": [
-        "Le président de la République a récemment évoqué un « réarmement démographique » et, avec la sage‑femme Sophia Rakrouki, a fait le point sur la fertilité en France, soulignant les enjeux médicaux, sociétaux et politiques de la baisse de natalité."
-      ],
-      "source_refs": [
-        {
-          "publisher": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-france-focus-sur-la-fertilit%C3%A9-un-enjeu-de-sant%C3%A9-publique",
-          "language": "fr",
-          "published_at": "2026-12-13T15:46:45+00:00"
-        }
-      ]
-    },
-    {
-      "id": "0d440e9cf2733de1e0bb1f",
-      "title": "Les militants écologistes ont voté du 10 au 13 décembre et, à 67 % des suffrages exprimés, ont approuvé le ralliement à la candidature de Jean‑Luc Mélenchon, entraînant le retrait",
-      "category": "France",
-      "paragraphs": [
-        "Les militants écologistes ont voté du 10 au 13 décembre et, à 67 % des suffrages exprimés, ont approuvé le ralliement à la candidature de Jean‑Luc Mélenchon, entraînant le retrait de Marine Tondelier. L’accord prévoit notamment 95 circonscriptions pour les écologistes aux législatives et la participation de ministres écologistes à un éventuel gouvernement insoumis."
-      ],
-      "source_refs": [
-        {
-          "publisher": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
-          "language": "fr",
-          "published_at": "2026-12-13T09:26:59+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2adf2b2f78e6469ca09191",
-      "title": "Emmanuel Macron est revenu à Saint‑Martin, neuf ans après l’ouragan Irma, pour inaugurer le collège Soualiga, construit après la destruction d’un établissement en 2017.",
-      "category": "France",
-      "paragraphs": [
-        "Emmanuel Macron est revenu à Saint‑Martin, neuf ans après l’ouragan Irma, pour inaugurer le collège Soualiga, construit après la destruction d’un établissement en 2017. Le nouveau collège, qui accueille plus de 500 élèves, dispose d’un grand gymnase pouvant servir d’abri anticyclonique avec une autonomie d’une semaine."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-de-retour-a-saint-martin-neuf-ans-apres-l-ouragan-irma-qui-avait-devaste-l-ile-des-caraibes_8328021.html",
-          "language": "fr",
-          "published_at": "2026-12-13T19:19:58+00:00"
-        }
-      ]
-    },
-    {
-      "id": "211498e6ddc7e480a874b3",
-      "title": "Environ 500 personnes se sont rassemblées à Nîmes le 13 décembre pour rendre hommage à Valentin, mortellement poignardé dans la nuit du 5 au 6 décembre, malgré l’interdiction de",
-      "category": "France",
-      "paragraphs": [
-        "Environ 500 personnes se sont rassemblées à Nîmes le 13 décembre pour rendre hommage à Valentin, mortellement poignardé dans la nuit du 5 au 6 décembre, malgré l’interdiction de la préfecture du Gard confirmée par la justice administrative. Le cortège a traversé l’esplanade Charles‑de‑Gaulle, les arènes et s’est arrêté sur la rue du Cirque‑Romain, lieu du drame."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html",
-          "language": "fr",
-          "published_at": "2026-12-13T19:17:20+00:00"
-        }
-      ]
-    }
-  ],
   "2026-12-14": [],
   "2026-12-15": [
     {
@@ -392,6 +326,72 @@
           "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-c-est-un-triste-constat-pour-la-democratie-selon-la-coordination-nationale-des-gilets-jaunes_8336829.html",
           "language": "fr",
           "published_at": "2026-12-19T19:19:41+00:00"
+        }
+      ]
+    }
+  ],
+  "2026-12-20": [
+    {
+      "id": "9f33b0e3d7e387f0994fbd",
+      "title": "Le ministre de l'Intérieur, Laurent Nuñez, a indiqué que la décision concernant le calendrier de l'élection présidentielle sera prise dans les prochains jours.",
+      "category": "France",
+      "paragraphs": [
+        "Le ministre de l'Intérieur, Laurent Nuñez, a indiqué que la décision concernant le calendrier de l'élection présidentielle sera prise dans les prochains jours. Actuellement, le premier tour est prévu le 18 avril et le second le 2 mai, mais une majorité de partis politiques réclame d’avancer les scrutins aux 11 et 25 avril. Après des consultations menées mardi, Nuñez a rendu compte de ces demandes au président Emmanuel Macron, qui doit statuer rapidement."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/elections/la-decision-de-changer-les-dates-de-la-presidentielle-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_8337624.html",
+          "language": "fr",
+          "published_at": "2026-12-20T14:40:05+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4bd3cb72f81bf71a35a292",
+      "title": "Le projet de « taxe lapin », évoqué lors de l'adoption du budget de la Sécurité sociale le 18 décembre, viserait à sanctionner les patients qui ne se présentent pas à un",
+      "category": "France",
+      "paragraphs": [
+        "Le projet de « taxe lapin », évoqué lors de l'adoption du budget de la Sécurité sociale le 18 décembre, viserait à sanctionner les patients qui ne se présentent pas à un rendez‑vous médical sans prévenir. Selon le texte, la pénalité pourrait varier de 5 euros à la totalité du montant de la consultation. Cette mesure, présentée comme un moyen d’inciter les usagers à annuler leurs créneaux, suscite des réactions mitigées parmi les patients."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html",
+          "language": "fr",
+          "published_at": "2026-12-20T15:19:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "987b6eb3e36b4591e7ce8e",
+      "title": "L’équipe de France de handball a remporté le titre européen en battant l’Allemagne 28‑18 lors de la finale à Katowice, en Pologne.",
+      "category": "France",
+      "paragraphs": [
+        "L’équipe de France de handball a remporté le titre européen en battant l’Allemagne 28‑18 lors de la finale à Katowice, en Pologne. Après une demi‑finale dramatique contre la Norvège (33‑32 en prolongation), les Bleues ont affiché une concentration exceptionnelle dès le départ, avec une performance remarquable de la gardienne Laura Glauser, qui a contribué à un deuxième sacre depuis 2018."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-sacree-championne-d-europe-de-handball-apres-un-recital-contre-l-allemagne-en-finale_8337648.html",
+          "language": "fr",
+          "published_at": "2026-12-20T18:52:23+00:00"
+        }
+      ]
+    },
+    {
+      "id": "32834b8fce2b450a30a229",
+      "title": "En 32e de finale de la Coupe de France, plusieurs clubs amateurs ont créé la surprise, notamment l’US Marseille Endoume Catalans, qui a éliminé Bourg‑en‑Bresse (Ligue 3) grâce à",
+      "category": "France",
+      "paragraphs": [
+        "En 32e de finale de la Coupe de France, plusieurs clubs amateurs ont créé la surprise, notamment l’US Marseille Endoume Catalans, qui a éliminé Bourg‑en‑Bresse (Ligue 3) grâce à un but d’Alexandre Mangoni. Cette victoire permet à l’équipe du 7e arrondissement de Marseille d’affronter l’Olympique Lyonnais en seizièmes de finale, tandis que les clubs de Ligue 1 restent majoritairement qualifiés."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/coupe-de-france-sochaux-cree-la-surprise-en-eliminant-le-paris-fc-l-ol-s-en-sort-aux-tirs-au-but-contre-nancy-l-om-et-rennes-en-promenade_8337600.html",
+          "language": "fr",
+          "published_at": "2026-12-20T19:58:48+00:00"
         }
       ]
     }

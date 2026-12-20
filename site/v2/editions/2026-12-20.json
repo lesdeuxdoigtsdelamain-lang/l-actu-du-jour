@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-20-fr-FR",
+  "edition_date": "2026-12-20",
+  "generated_at": "2026-12-20T20:31:15.069740Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "complete",
+  "minutes": 10,
+  "articles": [
+    {
+      "id": "france-tour-2026-12-20",
+      "category": "France",
+      "title": "Tour de l’actu en France — 20 décembre 2026",
+      "paragraphs": [
+        "Le ministre de l'Intérieur, Laurent Nuñez, a indiqué que la décision concernant le calendrier de l'élection présidentielle sera prise dans les prochains jours. Actuellement, le premier tour est prévu le 18 avril et le second le 2 mai, mais une majorité de partis politiques réclame d’avancer les scrutins aux 11 et 25 avril. Après des consultations menées mardi, Nuñez a rendu compte de ces demandes au président Emmanuel Macron, qui doit statuer rapidement.",
+        "Le projet de « taxe lapin », évoqué lors de l'adoption du budget de la Sécurité sociale le 18 décembre, viserait à sanctionner les patients qui ne se présentent pas à un rendez‑vous médical sans prévenir. Selon le texte, la pénalité pourrait varier de 5 euros à la totalité du montant de la consultation. Cette mesure, présentée comme un moyen d’inciter les usagers à annuler leurs créneaux, suscite des réactions mitigées parmi les patients.",
+        "L’équipe de France de handball a remporté le titre européen en battant l’Allemagne 28‑18 lors de la finale à Katowice, en Pologne. Après une demi‑finale dramatique contre la Norvège (33‑32 en prolongation), les Bleues ont affiché une concentration exceptionnelle dès le départ, avec une performance remarquable de la gardienne Laura Glauser, qui a contribué à un deuxième sacre depuis 2018.",
+        "En 32e de finale de la Coupe de France, plusieurs clubs amateurs ont créé la surprise, notamment l’US Marseille Endoume Catalans, qui a éliminé Bourg‑en‑Bresse (Ligue 3) grâce à un but d’Alexandre Mangoni. Cette victoire permet à l’équipe du 7e arrondissement de Marseille d’affronter l’Olympique Lyonnais en seizièmes de finale, tandis que les clubs de Ligue 1 restent majoritairement qualifiés."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/elections/la-decision-de-changer-les-dates-de-la-presidentielle-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_8337624.html",
+          "language": "fr",
+          "published_at": "2026-12-20T14:40:05Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html",
+          "language": "fr",
+          "published_at": "2026-12-20T15:19:00Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-sacree-championne-d-europe-de-handball-apres-un-recital-contre-l-allemagne-en-finale_8337648.html",
+          "language": "fr",
+          "published_at": "2026-12-20T18:52:23Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/coupe-de-france-sochaux-cree-la-surprise-en-eliminant-le-paris-fc-l-ol-s-en-sort-aux-tirs-au-but-contre-nancy-l-om-et-rennes-en-promenade_8337600.html",
+          "language": "fr",
+          "published_at": "2026-12-20T19:58:48Z"
+        }
+      ],
+      "word_count": 267,
+      "minutes": 2
+    },
+    {
+      "id": "8126a43d9d700146e6acba",
+      "category": "Royaume-Uni",
+      "title": "Le gouvernement britannique demande l'arrêt des briefings non autorisés contre le roi dans le cadre du projet d'abolition de la Chambre des Lords",
+      "paragraphs": [
+        "Le Premier ministre a annoncé son intention de réformer profondément la Chambre des Lords, en prévoyant la création d'un « Sénat des régions et des nations » élu indirectement et lié au soutien électoral général. Le député travailliste Andy Burnham a présenté ce projet, précisant qu'il avait donné au Palais une visibilité anticipée avant la publication officielle. Le Palais a réagi en déclarant qu'il discutait avec le gouvernement des aspects pratiques de la proposition.",
+        "Suite à ces annonces, Downing Street a exigé que les « briefings non autorisés » contre le roi Charles cessent immédiatement, qualifiant ces interventions de contraires à la culture que le Premier ministre souhaite instaurer au sein du gouvernement. Le porte-parole du Premier ministre a rappelé que ces briefings ne reflétaient ni ses vues ni celles du gouvernement.",
+        "Le député conservateur Alex Burghart a adressé une lettre à la Secrétaire d'État, Louise Haigh, demandant si le gouvernement avait présenté des excuses au roi et s'il était prévu d'ouvrir une enquête sur la fuite du briefing. Il a également interrogé sur la politique gouvernementale concernant le licenciement éventuel de ministres, conseillers ou fonctionnaires qui brieferaient contre le monarque. Le gouvernement a indiqué qu'il cherchait à identifier la source des commentaires.",
+        "Le débat a suscité des réactions au sein du parti conservateur, Kemi Badenoch accusant le gouvernement de « choisir un combat avec le Palais », tandis que des commentateurs ont souligné la rareté d'un tel différend public entre le gouvernement et la monarchie. Le ministre du cabinet Douglas Alexander a rappelé que le roi exerce une fonction constitutionnelle de conseil et d'avertissement. Le parti travailliste, quant à lui, a réaffirmé son engagement à remplacer la Chambre des Lords par une seconde chambre plus représentative des régions et des nations."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC UK",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o",
+          "language": "en",
+          "published_at": "2026-12-20T19:08:49Z"
+        },
+        {
+          "publisher": "Sky News UK",
+          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580",
+          "language": "en",
+          "published_at": "2026-12-19T12:06:00Z"
+        }
+      ],
+      "word_count": 292,
+      "minutes": 2
+    },
+    {
+      "id": "4889b84133cf6aa31270f5",
+      "category": "Monde musulman",
+      "title": "Interdiction en Iran du jeu vidéo GTA 6 pour ses scènes de violence et de nudité",
+      "paragraphs": [
+        "L’organisme iranien de régulation des jeux vidéo a annoncé l’interdiction du dernier opus de la série Grand Theft Auto, GTA 6, invoquant la présence de scènes de violence et de nudité. Selon Reza Ahmadi, directeur adjoint chargé de la supervision à la Fondation iranienne pour les jeux informatiques, le comité chargé de déterminer les contenus délictueux a décidé de bloquer la sortie et la commercialisation du jeu sur les sites internet et chez les revendeurs.",
+        "L’interdiction s’appuie sur la présence récurrente de contenus jugés inacceptables, notamment la nudité, des scènes à caractère sexuel, des relations non conventionnelles, la consommation de drogues et d’alcool, ainsi que des activités criminelles. Cette décision rappelle l’interdiction déjà appliquée à la version précédente, GTA V, pour des motifs similaires, et souligne les difficultés de mise en œuvre, le jeu restant disponible en version numérique sur les boutiques en ligne des consoles.",
+        "Le jeu, très attendu par les joueurs iraniens, se vend à environ 100 dollars, un prix élevé dans un pays où la monnaie a fortement perdu de sa valeur en raison de la guerre avec les États-Unis. Malgré cette contrainte financière, GTA 6 a généré 3,79 milliards de dollars de ventes au détail dès son premier jour à l’échelle mondiale, témoignant de son succès phénoménal."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Mosques_in_Great_Britain-_Islamic_Architecture_in_the_UK%2C_c_1945_D24089.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Monde musulman",
+        "credit": "Ministry of Information Photo Division Photographer",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Mosques_in_Great_Britain-_Islamic_Architecture_in_the_UK%2C_c_1945_D24089.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "Hespress Français",
+          "url": "https://fr.hespress.com/501248-liran-interdit-gta-6-au-motif-de-sa-violence-et-scenes-de-nudite.html",
+          "language": "fr",
+          "published_at": "2026-12-20T15:52:29Z"
+        }
+      ],
+      "word_count": 211,
+      "minutes": 1
+    },
+    {
+      "id": "db6c5abe0724876927821f",
+      "category": "Monde",
+      "title": "Liban – Le Hezbollah défie le gouvernement : une mort lors de la manifestation du 20 décembre 2026",
+      "paragraphs": [
+        "Vingt jours après le lancement d’un mouvement de contestation contre la décision du gouvernement de soumettre au Conseil de justice une saisie d’explosifs destinée au mouvement pro‑iranien, le Hezbollah a organisé une grande mobilisation à Beyrouth. Le dimanche 20 décembre, plus de 150 000 partisans se sont rassemblés devant le Grand Sérail, siège du gouvernement, pour écouter le discours de résistance de Naïm Qassem, secrétaire général du parti.",
+        "Cette manifestation s’inscrit dans un bras de fer qui dure depuis près de trois semaines entre le Hezbollah et le gouvernement libanais au sujet du jugement de treize membres du mouvement pro‑iranien, accusés d’avoir saisi 500 kg d’explosifs destinés à combattre Israël. Le parti craint que le jugement du Conseil de justice ne vise le Hezbollah lui‑même, d’autant que le gouvernement avait, début mars, interdit ses activités militaires, une mesure jugée sans précédent.",
+        "Au cours du rassemblement, des tirs ont visé des manifestants qui rentraient, faisant au moins une victime mortelle, le premier décès depuis le début de la contestation. L’armée libanaise a indiqué avoir arrêté l’auteur des tirs. Des affrontements ont également éclaté dans plusieurs quartiers de Beyrouth, dont le quartier majoritairement sunnite de Kaskas, faisant près de 150 blessés parmi les forces de l’ordre.",
+        "Le Premier ministre Nawaf Salam a réaffirmé que le gouvernement ne reviendrait pas sur ses décisions, les qualifiant de fondamentales pour la réédification de l’État, tout en affirmant son ouverture à un dialogue institutionnel et son souhait d’éviter toute confrontation directe."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays",
+          "language": "fr",
+          "published_at": "2026-12-20T10:12:37Z"
+        }
+      ],
+      "word_count": 245,
+      "minutes": 1
+    },
+    {
+      "id": "a800de3349ecd6bd57ef92",
+      "category": "Économie",
+      "title": "Les appels téléphoniques automatisés par IA : déploiement, enjeux et réponses du secteur",
+      "paragraphs": [
+        "Des bots d'intelligence artificielle passent désormais des appels téléphoniques à la place des humains, avec plus de 2,6 millions d'appels enregistrés aux États‑Unis depuis juillet, selon la société de sécurité Pindrop. Cette pratique, encore à ses débuts, suscite déjà des réactions variées, tant du côté des consommateurs que des entreprises surveillées.",
+        "Le fonctionnement est simple: l'utilisateur saisit des consignes, le bot compose le numéro, utilise une voix synthétique et analyse en temps réel les réponses de l'interlocuteur pour adapter sa réplique, comme le décrit la BBC Business. Un test réalisé avec le plugin OsmO, intégré à ChatGPT, a permis de vérifier ce processus en demandant au bot d’appeler un restaurant local pour interroger son offre végétalienne.",
+        "Lors de cet appel, le bot a transmis la transcription en direct, et le serveur a confirmé que le « burger au poulet » était bien une alternative à base de plantes. Le personnel du restaurant a reconnu entendre l'IA, mais n’a pas exprimé de réticence majeure, soulignant que la technologie était perceptible mais acceptable dans le contexte bruyant du service.",
+        "Les acteurs du secteur financier et assurantiel commencent à encadrer ce phénomène. Wells Fargo a modifié ses conditions d’utilisation pour tenir les clients responsables de toute action initiée par un agent IA, tandis que le US Insurance Information Institute (III) explore les difficultés d’authentifier un client lorsqu’un bot tente de vérifier des informations personnelles. L’Association britannique des assureurs (ABI) a également mis en garde les assurés contre les risques liés à la délégation de tâches administratives à des bots, appelant à une lecture attentive des documents contractuels.",
+        "Face à la montée des appels automatisés, les entreprises de détection et de filtrage, comme Pindrop, envisagent de rediriger ces appels vers des files d’attente à faible priorité ou vers des agents IA internes capables de gérer les interactions. Les statistiques montrent que les appels de bots représentent aujourd’hui 3 % des appels consommateurs et 20 % des appels B2B dans le secteur de la santé, avec une hausse notable du nombre de bots appelant des institutions financières (plus de 350 appels à 60 établissements). Ces évolutions incitent les acteurs à développer des solutions de routage et de contrôle pour éviter la saturation des lignes tout en tirant parti des bénéfices potentiels de l’automatisation."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+          "language": "en",
+          "published_at": "2026-12-20T00:40:33Z"
+        }
+      ],
+      "word_count": 378,
+      "minutes": 2
+    },
+    {
+      "id": "fc485814aa51438d983cd4",
+      "category": "Maroc",
+      "title": "Report du ciblage de l'inflation à la Banque Al‑Maghrib : un virage prévu pour janvier 2028",
+      "paragraphs": [
+        "La Banque Al‑Maghrib a officiellement annoncé, lors du Conseil trimestriel du 15 décembre, le report du passage au ciblage de l’inflation d’un an, la nouvelle échéance étant fixée au 1 janvier 2028. Le dossier technique était pourtant finalisé et le Livre blanc prêt, avec une première date prévue au 1 janvier 2027. Le gouverneur, Abdellatif Jouahri, a justifié ce recul en invoquant la nécessité d’associer le nouvel Exécutif et de mesurer les incertitudes mondiales avant d’engager la réforme.",
+        "Le report s’inscrit dans un contexte politique et économique particulier. Le nouveau gouvernement, récemment installé, doit présenter son programme budgétaire, et la réforme monétaire touche au cœur de la politique économique, nécessitant son aval. Le gouverneur a souligné que procéder sans cet échange aurait été inopportun, d’où la volonté d’ouvrir le dialogue avec l’Exécutif en s’appuyant sur les travaux déjà réalisés.",
+        "Un second motif provient de l’environnement extérieur jugé difficile à lire. Les conflits géopolitiques, les tensions commerciales, ainsi que les investissements massifs dans l’intelligence artificielle augmentent le niveau d’incertitude. Ces arguments ont été présentés à la mission du Fonds monétaire international (FMI), qui les a compris. Une nouvelle mission du FMI, prévue début janvier 2027 dans le cadre de l’article IV, devrait approfondir ces questions.",
+        "Le report a des conséquences directes sur le régime de change. La Banque a maintenu la bande de fluctuation du dirham à ±5 % et a reporté toute nouvelle étape de flexibilisation du change après le ciblage de l’inflation. Les PME ne sont pas encore prêtes à absorber les effets d’un dirham plus flottant. Le FMI, qui s’interrogeait sur un élargissement de la bande, n’a pas obtenu gain de cause.",
+        "Les perspectives macroéconomiques restent prudentes. Le taux directeur a été maintenu à 2,25 %, avec une inflation prévue à 0,7 % en 2026, 2 % en 2027 et 1,4 % en 2028. Le gouverneur a rappelé la sensibilité du Maroc au dollar américain et à l’énergie: une hausse du dollar, liée à une possible hausse des taux de la Réserve fédérale, pourrait renchérir les importations et alourdir la dette extérieure. La facture énergétique devrait atteindre 154 milliards de dirhams en 2026, reflétant cette vulnérabilité."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Hespress Français",
+          "url": "https://fr.hespress.com/500679-ciblage-de-linflation-le-grand-virage-de-bam-attendra-2028.html",
+          "language": "fr",
+          "published_at": "2026-12-20T17:33:50Z"
+        }
+      ],
+      "word_count": 358,
+      "minutes": 2
+    }
+  ]
+}
