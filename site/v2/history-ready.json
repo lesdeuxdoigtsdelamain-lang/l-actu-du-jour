@@ -1,40 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T21:25:09.056722Z",
+  "updated_at": "2026-12-21T23:41:18.826555Z",
   "history": [
     {
-      "edition_date": "2026-12-19",
-      "event_date": "2013-12-19",
+      "edition_date": "2026-12-22",
+      "event_date": "1938-12-22",
       "lines": [
-        "Gaia, satellite européen, est lancé le 19 décembre 2013 depuis la base de Kourou en Guyane.",
-        "Ce lancement a conduit à la prolongation de la mission jusqu’au 15 janvier 2025, avec un catalogue scientifique prévu fin 2030."
+        "Le 22 décembre 1938, l’ornithologue Marjorie Courtenay‑Latimer découvre dans l'océan Indien le premier cœlacanthe vivant, un poisson censé disparu depuis des millions d’années.",
+        "Cette découverte, présentée au monde par la conservatrice du musée sud‑africain, prouve que l’espèce n’était pas éteinte."
       ],
       "sources": [
         {
           "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/19_décembre"
+          "url": "https://fr.wikipedia.org/wiki/22_décembre"
         },
         {
           "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Gaia_(satellite)"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-20",
-      "event_date": "1999-12-20",
-      "lines": [
-        "Le 20 décembre 1999, la région administrative spéciale de Macao est établie, le territoire étant rétrocédé par le Portugal à la Chine.",
-        "Macao devient alors une région administrative spéciale de la République populaire de Chine."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/20_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Macao"
+          "url": "https://fr.wikipedia.org/wiki/Marjorie_Courtenay-Latimer"
         }
       ]
     }

@@ -1,79 +1,79 @@
 {
-  "checked_at": "2026-12-20T20:31:15.069740+00:00",
+  "checked_at": "2026-12-21T23:30:46.056524+00:00",
   "state": "success",
   "reason": "Édition complete: 6 articles, 10 min; Maroc au maximum une fois, contrôle des événements sur sept jours.",
   "feeds": {
     "rfi": {
-      "ok": 22
-    },
-    "bbc-world": {
-      "ok": 17
-    },
-    "aljazeera-en": {
-      "ok": 24
-    },
-    "bbc-science": {
-      "ok": 9
-    },
-    "bbc-ar": {
-      "ok": 12
-    },
-    "franceinfo": {
-      "ok": 26
-    },
-    "bbc-uk": {
-      "ok": 24
+      "ok": 23
     },
     "france24": {
+      "ok": 24
+    },
+    "aljazeera-en": {
       "ok": 23
+    },
+    "bbc-world": {
+      "ok": 34
+    },
+    "bbc-ar": {
+      "ok": 13
+    },
+    "sky-world": {
+      "ok": 3
+    },
+    "franceinfo": {
+      "ok": 31
+    },
+    "aljazeera-ar": {
+      "ok": 25
     },
     "hespress-ar": {
       "ok": 12
+    },
+    "bbc-science": {
+      "ok": 11
     },
     "hespress-fr": {
       "ok": 10
     },
     "bbc-business": {
-      "ok": 5
+      "ok": 9
     },
-    "aljazeera-ar": {
-      "ok": 25
-    },
-    "sky-world": {
-      "ok": 4
+    "gov-uk": {
+      "ok": 20
     },
     "nasa": {
-      "ok": 1
-    },
-    "nps": {
-      "error": "Payload too large"
+      "ok": 9
     },
     "nsf": {
       "ok": 0
     },
-    "telquel": {
-      "error": "Disallowed host / scheme"
+    "bbc-uk": {
+      "ok": 26
+    },
+    "france24-france": {
+      "ok": 6
+    },
+    "nps": {
+      "error": "Payload too large"
+    },
+    "alarabiya": {
+      "error": "HTTP 403"
     },
     "rfi-france": {
       "ok": 6
     },
     "sky-uk": {
-      "ok": 7
-    },
-    "alarabiya": {
-      "error": "HTTP 403"
-    },
-    "france24-france": {
-      "ok": 1
+      "ok": 5
     },
     "globalvoices": {
-      "ok": 3
+      "ok": 1
     },
     "globalvoices-ar": {
-      "ok": 2
+      "ok": 0
     },
-    "gov-uk": {
-      "ok": 3
+    "telquel": {
+      "ok": 34
     },
     "un-fr": {
       "error": "HTTP 404"
@@ -86,9 +86,9 @@
     "calls": 12,
     "neurons": 0.0,
     "groq_requests": 12,
-    "groq_tokens": 41701,
-    "groq_prompt_tokens": 33501,
-    "groq_completion_tokens": 8200,
+    "groq_tokens": 42100,
+    "groq_prompt_tokens": 34153,
+    "groq_completion_tokens": 7947,
     "groq_usage_breakdown_complete": true,
     "groq_usage_breakdown_calls": 12,
     "groq_usage_breakdown_missing_calls": 0,
@@ -108,7 +108,7 @@
       "requests_limit_per_day": 100,
       "requests_remaining_per_day": 88,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 4122
+      "tokens_remaining_per_minute": 5521
     },
     "diagnostics": [],
     "quality_rejections": {},

@@ -1,5 +1,4 @@
 {
-  "2026-12-14": [],
   "2026-12-15": [
     {
       "id": "cfd24ff99f78a5bf53ab95",
@@ -392,6 +391,72 @@
           "url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/coupe-de-france-sochaux-cree-la-surprise-en-eliminant-le-paris-fc-l-ol-s-en-sort-aux-tirs-au-but-contre-nancy-l-om-et-rennes-en-promenade_8337600.html",
           "language": "fr",
           "published_at": "2026-12-20T19:58:48+00:00"
+        }
+      ]
+    }
+  ],
+  "2026-12-21": [
+    {
+      "id": "bba9dc57cf8fb7e4b245c5",
+      "title": "Deux adolescents, âgés de 17 et 18 ans, ont été mis en examen et placés en détention en France pour association de malfaiteurs terroriste.",
+      "category": "France",
+      "paragraphs": [
+        "Deux adolescents, âgés de 17 et 18 ans, ont été mis en examen et placés en détention en France pour association de malfaiteurs terroriste. Selon le ministre de l’Intérieur, ils auraient préparé une action violente contre plusieurs cibles, dont le siège de La France insoumise, et seraient rattachés à une mouvance qualifiée de « nihilisme violent », mêlant ultradroite et influences de l’État islamique."
+      ],
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
+          "language": "fr",
+          "published_at": "2026-12-20T15:39:07+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e8f06733d118232a22fd6e",
+      "title": "Le ministre français des Affaires étrangères, Jean‑Noël Barrot, s’est rendu à Gaza pour la première visite d’un haut responsable français depuis le déclenchement du conflit.",
+      "category": "France",
+      "paragraphs": [
+        "Le ministre français des Affaires étrangères, Jean‑Noël Barrot, s’est rendu à Gaza pour la première visite d’un haut responsable français depuis le déclenchement du conflit. Accompagné d’un convoi de sept camions d’aide, il a souligné l’importance d’éviter une nouvelle fermeture du territoire aux secours, aux journalistes et aux diplomates, alors que les frappes israéliennes se poursuivent et que les conditions humanitaires se détériorent avec l’arrivée de l’hiver."
+      ],
+      "source_refs": [
+        {
+          "publisher": "BBC Arabic",
+          "url": "https://www.bbc.com/arabic/articles/c51kk3r2ryw3o",
+          "language": "ar",
+          "published_at": "2026-12-21T11:50:14+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0b290513f1eba4e02c796b",
+      "title": "Valérie Paecht, patiente de 65 ans atteinte d’un cancer du pancréas, a saisi la Cour de justice de la République pour obtenir l’accès au médicament Daraxonrasib, déjà autorisé en",
+      "category": "France",
+      "paragraphs": [
+        "Valérie Paecht, patiente de 65 ans atteinte d’un cancer du pancréas, a saisi la Cour de justice de la République pour obtenir l’accès au médicament Daraxonrasib, déjà autorisé en Allemagne, en Autriche, en Italie et aux États‑Unis. Ce traitement ne guérit pas le cancer mais prolonge l’espérance de vie de six mois à plus d’un an pour les patients dont les chimiothérapies ont échoué, et coûte 40 900 euros."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/societe/justice/info-radio-france-une-patiente-souffrant-d-un-cancer-du-pancreas-veut-saisir-la-cjr-contre-la-ministre-de-la-sante-stephanie-rist-pour-non-assistance-a-personne-en-peril_8339018.html",
+          "language": "fr",
+          "published_at": "2026-12-21T18:15:27+00:00"
+        }
+      ]
+    },
+    {
+      "id": "556ba5abf093ed3f54bca9",
+      "title": "Lors de la même mission humanitaire, le ministre Barrot a déclaré que « la porte de Gaza s’est ouverte et ne doit jamais se refermer ».",
+      "category": "France",
+      "paragraphs": [
+        "Lors de la même mission humanitaire, le ministre Barrot a déclaré que « la porte de Gaza s’est ouverte et ne doit jamais se refermer ». Cette affirmation, relayée par Al Jazeera English, souligne la volonté de la France de maintenir un accès permanent aux aides pour les familles palestiniennes."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza",
+          "language": "en",
+          "published_at": "2026-12-21T16:47:53+00:00"
         }
       ]
     }

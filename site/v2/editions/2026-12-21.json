@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-21-fr-FR",
+  "edition_date": "2026-12-21",
+  "generated_at": "2026-12-21T23:30:46.056524Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "complete",
+  "minutes": 10,
+  "articles": [
+    {
+      "id": "france-tour-2026-12-21",
+      "category": "France",
+      "title": "Tour de l’actu en France — 21 décembre 2026",
+      "paragraphs": [
+        "Deux adolescents, âgés de 17 et 18 ans, ont été mis en examen et placés en détention en France pour association de malfaiteurs terroriste. Selon le ministre de l’Intérieur, ils auraient préparé une action violente contre plusieurs cibles, dont le siège de La France insoumise, et seraient rattachés à une mouvance qualifiée de « nihilisme violent », mêlant ultradroite et influences de l’État islamique.",
+        "Le ministre français des Affaires étrangères, Jean‑Noël Barrot, s’est rendu à Gaza pour la première visite d’un haut responsable français depuis le déclenchement du conflit. Accompagné d’un convoi de sept camions d’aide, il a souligné l’importance d’éviter une nouvelle fermeture du territoire aux secours, aux journalistes et aux diplomates, alors que les frappes israéliennes se poursuivent et que les conditions humanitaires se détériorent avec l’arrivée de l’hiver.",
+        "Valérie Paecht, patiente de 65 ans atteinte d’un cancer du pancréas, a saisi la Cour de justice de la République pour obtenir l’accès au médicament Daraxonrasib, déjà autorisé en Allemagne, en Autriche, en Italie et aux États‑Unis. Ce traitement ne guérit pas le cancer mais prolonge l’espérance de vie de six mois à plus d’un an pour les patients dont les chimiothérapies ont échoué, et coûte 40 900 euros.",
+        "Lors de la même mission humanitaire, le ministre Barrot a déclaré que « la porte de Gaza s’est ouverte et ne doit jamais se refermer ». Cette affirmation, relayée par Al Jazeera English, souligne la volonté de la France de maintenir un accès permanent aux aides pour les familles palestiniennes."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
+          "language": "fr",
+          "published_at": "2026-12-20T15:39:07Z"
+        },
+        {
+          "publisher": "BBC Arabic",
+          "url": "https://www.bbc.com/arabic/articles/c51kk3r2ryw3o",
+          "language": "ar",
+          "published_at": "2026-12-21T11:50:14Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/societe/justice/info-radio-france-une-patiente-souffrant-d-un-cancer-du-pancreas-veut-saisir-la-cjr-contre-la-ministre-de-la-sante-stephanie-rist-pour-non-assistance-a-personne-en-peril_8339018.html",
+          "language": "fr",
+          "published_at": "2026-12-21T18:15:27Z"
+        },
+        {
+          "publisher": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza",
+          "language": "en",
+          "published_at": "2026-12-21T16:47:53Z"
+        }
+      ],
+      "word_count": 250,
+      "minutes": 1
+    },
+    {
+      "id": "181901f9ec9933210f4a6a",
+      "category": "Royaume-Uni",
+      "title": "Les conseils locaux assurent 5 800 offres d'hébergement aux sans‑abri avant Noël, mais les défis persistent",
+      "paragraphs": [
+        "Le ministère du Logement a publié de nouvelles données montrant que 5 800 personnes vivant dans la rue en Angleterre ont reçu au moins une offre d’un logement ou d’un accompagnement d’ici la fin novembre, dans le cadre de l’engagement du Premier ministre à éliminer le sans‑abri avant Noël. Toutes les autorités locales se déclarent confiantes de pouvoir honorer ces offres, même si les chiffres ne précisent pas combien ont été acceptés ni la nature exacte des solutions proposées.",
+        "Le Premier ministre a souligné que l’aide ne se limiterait pas à la période de Noël, précisant que le financement serait maintenu jusqu’à la fin de la législature. Toutefois, les détails sur les types d’hébergement – foyers, hôtels, B&B ou chambres partagées – et sur le taux d’acceptation ne seront publiés qu’en janvier, laissant une incertitude sur l’efficacité réelle de l’initiative.",
+        "Des associations et partis politiques ont exprimé des réserves: les libéraux-démocrates jugent l’engagement « longtemps attendu », tandis que des responsables conservateurs insistent sur la nécessité d’un accompagnement complet, appelé « wrap‑around care », pour que les bénéficiaires acceptent les offres. Les organisations caritatives mettent en garde contre une dépendance excessive aux espaces collectifs, qui pourraient décourager certains individus traumatisés par le partage d’espaces.",
+        "Les chiffres montrent que près de 13 000 offres d’aide ou d’hébergement ont été faites en octobre‑novembre, mais seulement 62 % des 2 500 lits achetés pour répondre à l’objectif étaient occupés à la fin du mois, suggérant que de nombreuses personnes ont refusé les propositions. Les raisons évoquées incluent la préférence pour rester dans la rue, le manque de confiance envers les autorités et le désir de solutions plus adaptées à leurs besoins spécifiques.",
+        "Les autorités locales et les associations appellent à affiner les offres afin de lever les obstacles structurels qui freinent le passage du trottoir au logement. Le ministre du Logement a indiqué que les prochaines étapes consisteront à adapter les solutions aux besoins individuels, tandis que des élus locaux insistent sur la mise en place de mesures complémentaires, comme un soutien social durable et des logements abordables, pour garantir une sortie durable du sans‑abri."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC UK",
+          "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo",
+          "language": "en",
+          "published_at": "2026-12-21T13:49:54Z"
+        }
+      ],
+      "word_count": 352,
+      "minutes": 2
+    },
+    {
+      "id": "71328057c3fdb431bb2d9b",
+      "category": "Monde",
+      "title": "Le Conseil de sécurité de l'ONU recommande Catherine Pollard comme secrétaire générale par intérim",
+      "paragraphs": [
+        "Le 21 décembre 2026, les membres du Conseil de sécurité se sont réunis à nouveau pour débloquer la succession du secrétaire général dont le mandat se termine le 31 décembre 2026. Face à l’impasse, ils ont décidé de nommer Catherine Pollard, haute responsable de la gestion de l’ONU, comme secrétaire générale par intérim du 1er janvier au 28 février 2027. Cette recommandation doit maintenant être validée par l’Assemblée générale.",
+        "Catherine Pollard, diplomate du Guyana avec 37 ans d’expérience à l’ONU, occupe actuellement le poste d’adjointe en charge des stratégies et politiques de gestion et de la conformité, supervisant les ressources humaines, la direction financière et le service juridique. Son choix reflète la volonté de garantir la continuité administrative après cinq mois de négociations infructueuses et onze votes bloqués par les vétos de membres permanents.",
+        "La résolution précise que l’intérim de Pollard ne pourra pas déboucher sur une nomination définitive, marquant ainsi le deuxième mandat intérimaire de l’histoire de l’ONU, après U Thant en 1961. Cette mesure comble le vide juridique de la charte onusienne en cas de vacance du poste de secrétaire général."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Monde",
+        "credit": "NASA Earth Observatory",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Earth_Geoid_Field_Anomaly_globe%2C_NASA_Earth_Observatory.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+          "language": "fr",
+          "published_at": "2026-12-21T21:48:04Z"
+        }
+      ],
+      "word_count": 183,
+      "minutes": 1
+    },
+    {
+      "id": "4166c4ed7fbb7cbdb5da87",
+      "category": "Maroc",
+      "title": "Réforme du cadre électoral marocain 2027 : durcissement des sanctions et modernisation du scrutin",
+      "paragraphs": [
+        "Le ministre de l’Intérieur, Abdelouafi Laftit, a présenté le 21 décembre devant la Chambre des représentants cinq projets de loi destinés à réformer le dispositif électoral en vue des scrutins de 2027. L’objectif affiché est de renforcer l’intégrité des opérations, de simplifier les procédures et d’améliorer les conditions d’organisation, à la suite de consultations menées fin octobre avec les partis politiques, les syndicats et les services concernés.",
+        "Le premier texte, relatif à la loi organique de la Chambre des conseillers, élargit les cas d’inéligibilité: toute personne prise en flagrant délit d’infractions à la probité, aux bonnes mœurs ou à l’intégrité, ainsi que celles condamnées en appel ou en première instance pour crime, pourra se voir interdire la candidature.",
+        "Le deuxième projet prévoit de porter la durée d’interdiction de candidature de un à deux mandats complets pour les élus révoqués, et d’augmenter les amendes liées aux infractions électorales. Il précise également un encadrement juridique plus strict des délits commis à l’aide d’outils numériques.",
+        "Parmi les mesures de modernisation, le dépôt des candidatures et la transmission des procès‑verbaux seront numérisés, et le calendrier du vote sera déplacé du créneau après‑midi au matin, avec une durée de scrutin allongée de quatre à six heures. Un second texte étend ces réformes aux élections des conseils des collectivités territoriales, notamment en autorisant les Marocains résidant à l’étranger à établir électroniquement des procurations et en simplifiant le dépôt des comptes de campagne.",
+        "D’autres projets visent la rationalisation du cumul des mandats, la fixation de l’âge minimum de 18 ans révolus pour se porter candidat aux conseils locaux, la révision des critères de candidature aux fonctions exécutives des communes, ainsi que la création d’un dispositif de révocation des élus ayant porté préjudice au service public. Le texte sur les partis politiques facilite l’usage des aides publiques et prévoit le report de la subvention annuelle au budget suivant, sous justification. Enfin, la loi sur les listes électorales généralise la période de 30 jours pour les nouvelles inscriptions et les transferts d’inscription."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Hespress Français",
+          "url": "https://fr.hespress.com/501424-elections-de-2027-le-gouvernement-veut-durcir-les-sanctions-contre-les-infractions-electorales.html",
+          "language": "fr",
+          "published_at": "2026-12-21T22:45:19Z"
+        }
+      ],
+      "word_count": 333,
+      "minutes": 2
+    },
+    {
+      "id": "65b982e417e36bd58494b9",
+      "category": "Science et technologie",
+      "title": "Le Congrès américain adopte une législation stricte sur l’exportation des puces d’IA après le scandale Nvidia",
+      "paragraphs": [
+        "Le vote a eu lieu juste avant la clôture de la session de la Chambre des représentants, avec un résultat de 331 voix pour et aucune contre, suivi d’un accord unanime du Sénat, assurant une majorité capable de passer outre un éventuel veto présidentiel. Cette initiative s’inscrit dans la montée des inquiétudes concernant la capacité des États-Unis à conserver son avance technologique sur la Chine, accentuée par les révélations de Jensen Huang, PDG de Nvidia, sur des soupçons d’espionnage liés à une liaison personnelle.",
+        "Le texte impose de nouvelles exigences de contrôle sur les exportations de puces d’intelligence artificielle fabriquées aux États-Unis, obligeant les entreprises à tracer leurs semi‑conducteurs afin de prévenir le trafic vers des pays restreints. Il regroupe des dispositions provenant de trois projets de loi distincts – l’AI Overwatch Act, le Chip Security Act et le Match Act – et prévoit que les alliés américains restreignent davantage les ventes d’équipements de fabrication de puces à la Chine.",
+        "La Chine a dénoncé la mesure, la qualifiant d’« abus » des contrôles à des fins de sécurité nationale, tandis que la Commission européenne et le Conseil européen ont exprimé leurs réserves, notamment contre le Match Act qui pousse les alliés à aligner leurs restrictions sur les États‑Unis. De leur côté, des responsables américains, dont la présidente de la Commission européenne Ursula von der Leyen, ont appelé à un dialogue pour trouver un terrain d’entente avant l’entrée en vigueur du texte.",
+        "L’impact le plus visible concerne ASML, le fabricant néerlandais d’équipements de gravure avancés, qui n’a jamais vendu ses machines les plus sophistiquées à la Chine mais verra ses modèles plus anciens et leur maintenance soumis aux nouvelles restrictions, ce qui pourrait affecter ses revenus et la chaîne d’approvisionnement européenne.",
+        "Des parlementaires américains ont salué la loi comme une réponse nécessaire au « scandale Nvidia »: le représentant Michael McCaul a déclaré que le Congrès devait intervenir lorsque l’exécutif n’agissait pas, et la sénatrice Elizabeth Warren a qualifié la mesure d’étape cruciale pour empêcher que la technologie américaine ne tombe entre les mains de la Chine ou d’autres acteurs jugés « mauvais »."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+          "language": "en",
+          "published_at": "2026-12-21T22:52:24Z"
+        }
+      ],
+      "word_count": 353,
+      "minutes": 2
+    },
+    {
+      "id": "71eb55cc7d448014fcc762",
+      "category": "Économie",
+      "title": "Satya Nadella alerte sur une « taxe permanente » engendrée par les modèles d'IA de pointe",
+      "paragraphs": [
+        "Dans un billet publié sur son blog personnel, le PDG de Microsoft, Satya Nadella, a dénoncé le fait que les laboratoires d'IA de pointe – souvent identifiés comme Google, Anthropic et OpenAI – créent un nouveau « impôt mondial » en augmentant les coûts de cybersécurité pour les entreprises. Il rappelle que ces acteurs, tout en proposant des solutions, génèrent davantage de vulnérabilités, obligeant les organisations à investir continuellement pour rester protégées.",
+        "Nadella explique que chaque avancée des modèles d'IA oblige les entreprises à dépenser davantage « simplement pour être aussi sécurisées qu'avant ». Il qualifie ce phénomène de « taxe permanente » qui pèse sur le monde entier, soulignant que les laboratoires d'IA sont capables de déclencher des cyber‑incendies aussi facilement qu'ils les éteignent. Cette dynamique, selon lui, transforme chaque progrès en une charge supplémentaire pour la défense des systèmes informatiques.",
+        "Le dirigeant rappelle également les récentes pannes majeures de Microsoft, dont une interruption de services en novembre affectant Outlook et Teams, ainsi qu’une défaillance d’Azure la semaine précédente due à un défaut logiciel latent. Bien que Microsoft ait précisé que la première interruption était liée à une mise à jour réseau et non à une attaque, ces incidents illustrent la fragilité des infrastructures face à l’évolution rapide des capacités offensives de l’IA.",
+        "Face à ces enjeux, Anthropic a annoncé la mise à jour de ses conditions d’entraînement pour empêcher les usages illicites de son IA Claude, tandis que Nadella insiste sur la nécessité de développer davantage de mesures défensives. Il avertit que, sans régulation claire, chaque nouveau modèle d’IA pourrait permettre à un acteur malveillant de lancer une attaque sophistiquée en envoyant simplement un message à un agent d’IA, rappelant ainsi l’urgence de « construire les codes du feu » avant que les dégâts ne s’amplifient."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/The_Stock_Exchange_Building%2C_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Économie",
+        "credit": "Rharris",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Stock_Exchange_Building%2C_Brussels.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
+          "language": "en",
+          "published_at": "2026-12-21T20:46:23Z"
+        }
+      ],
+      "word_count": 298,
+      "minutes": 2
+    }
+  ]
+}
