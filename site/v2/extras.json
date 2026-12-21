@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T23:25:36.132719Z",
+  "updated_at": "2026-12-21T02:35:55.323311Z",
   "alerts": [],
   "history": [
     {
@@ -112,24 +112,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Parti_d%C3%A9mocrate_(Cambodge)"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-14",
-      "event_date": "2024-12-14",
-      "lines": [
-        "Le 14 décembre 2024, le président sud‑coréen Yoon Suk‑yeol est destitué dix jours après sa tentative avortée d’instaurer la loi martiale.",
-        "Le Premier ministre Han Duck‑soo assure l’intérim."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/14_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Han_Duck-soo"
         }
       ]
     }

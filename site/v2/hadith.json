@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T23:25:41.400127Z",
+  "updated_at": "2026-12-21T02:36:01.344461Z",
   "hadiths": [
+    {
+      "id": "hadith-mutual-rights",
+      "arabic": "حَقُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ سِتٌّ: إِذَا لَقِيتَهُ فَسَلِّمْ عَلَيْهِ، وإِذَا دَعَاكَ فَأَجِبْهُ، وإِذَا اسْتَنْصَحَكَ فَانْصَحْهُ، وإِذَا عَطَسَ فَحَمِدَ اللَّهَ فَسَمِّتْهُ، وإِذَا مَرِضَ فَعُدْهُ، وإِذَا مَاتَ فَاتْبَعْهُ.",
+      "narrator_ar": "أبو هريرة",
+      "reference_ar": "رواه مسلم.",
+      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
+      "translation_fr": "Le musulman a six droits sur le musulman : lorsque tu le rencontres, salue-le ; lorsqu'il t'invite, réponds-lui ; lorsqu'il te demande conseil, conseille-le ; lorsqu'il éternue puis loue Allah, souhaite-lui la miséricorde ; lorsqu'il est malade, rends-lui visite ; lorsqu'il meurt, accompagne son cortège funèbre.",
+      "explanation_fr": "Ibn Bâz précise que les six gestes cités font partie des droits entre musulmans, sans en épuiser la liste. Ils accompagnent différentes situations : la rencontre, l’invitation, la demande de conseil, la maladie et le décès. Leur pratique nourrit l’affection et la coopération dans le bien.\n\nLe commentaire insiste sur l’honnêteté du conseil, par exemple lorsqu’une personne consulte au sujet d’un achat ou d’un mariage. Il rappelle aussi l’attention due au malade et les paroles de bien à échanger. Ces droits invitent à rester présent dans la vie de son frère, selon les circonstances et les capacités.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/151/1--من-حديث-حق-المسلم-على-المسلم-ست-اذا-لقيته-فسلم-عليه",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-21"
+    },
     {
       "id": "hadith-master-anger",
       "arabic": "لَيس الشَّديدُ بِالصُّرعَةِ، إِنَّما الشَّديدُ الَّذِي يَملِكُ نفسَهُ عِندَ الغضبِ",
@@ -121,30 +139,6 @@
         }
       ],
       "edition_date": "2026-12-15"
-    },
-    {
-      "id": "hadith-help-in-hardship",
-      "arabic": "مَنْ نَفَّسَ عَنْ مسلمٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا نَفَّسَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ، ومَنْ يَسَّرَ عَلَى مُعْسِرٍ يَسَّرَ اللَّهُ عَلَيْهِ فِي الدُّنْيَا والْآخِرَةِ، ومَنْ سَتَرَ مُسْلِمًا سَتَرَهُ اللَّهُ فِي الدُّنْيَا والْآخِرَةِ، واللَّهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ.",
-      "narrator_ar": "أبو هريرة",
-      "reference_ar": "رواه مسلم.",
-      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
-      "translation_fr": "Celui qui soulage un musulman d'une difficulté de ce monde, Allah le soulagera d'une difficulté du Jour de la Résurrection. Celui qui facilite la situation d'une personne dans la gêne, Allah lui facilitera les choses ici-bas et dans l'au-delà. Celui qui couvre les défauts d'un musulman, Allah couvrira les siens ici-bas et dans l'au-delà. Allah aide le serviteur tant que celui-ci aide son frère.",
-      "explanation_fr": "Ibn Bâz présente ce hadith comme un appel à l’entraide concrète : soulager une peine, faciliter la situation d’une personne en difficulté et préserver sa dignité. Il relie ces gestes à la fraternité, qui demande de ne pas abandonner son frère lorsqu’il a besoin d’un soutien.\n\nLa dernière phrase réunit ces exemples dans une promesse générale : l’aide d’Allah accompagne celui qui aide autrui. Le commentaire encourage ainsi la coopération dans le bien et la réponse aux besoins réels. Il rappelle également que la bienfaisance peut bénéficier à des personnes non musulmanes dans le besoin, notamment lorsqu’elles vivent en paix avec les musulmans.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/2241/91-من-باب-قضاء-حواىج-المسلمين",
-          "language": "ar"
-        },
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/154/4--من-حديث-لا-يحل-لمسلم-ان-يهجر-اخاه-فوق-ثلاث-ليال",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-14"
     }
   ]
 }

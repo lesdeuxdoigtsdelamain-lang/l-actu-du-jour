@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T23:25:41.524028Z",
+  "updated_at": "2026-12-21T02:36:01.535344Z",
   "portraits": [
+    {
+      "id": "portrait-al-qadi-iyad",
+      "name_fr": "Al-Qâdî ‘Iyâd",
+      "name_ar": "القاضي عياض",
+      "period_fr": "XIe–XIIe siècles — Savant malikite de Ceuta",
+      "lines": [
+        "Al-Qâdî ‘Iyâd était un juriste malikite originaire de Ceuta, formé auprès de nombreux savants.",
+        "Il associait l’étude des hadiths à celle de la langue arabe et de l’histoire.",
+        "Son Ikmâl poursuivit le commentaire du Sahîh de Muslim entrepris par al-Mâzirî.",
+        "Dans les Mashâriq al-anwâr, il expliqua notamment des termes difficiles rencontrés dans les traditions.",
+        "Ces ouvrages contribuèrent à rendre les recueils de hadiths plus compréhensibles pour les lecteurs et les étudiants du Maghreb et d’ailleurs."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://islamweb.net/ar/library/index.php?ID=5131&ayano=0&bk_no=60&bookhad=0&flag=1&idfrom=0&page=bookcontents",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-21"
+    },
     {
       "id": "portrait-ibn-abd-al-barr",
       "name_fr": "Ibn ‘Abd al-Barr",
@@ -133,34 +155,6 @@
         }
       ],
       "edition_date": "2026-12-15"
-    },
-    {
-      "id": "portrait-abdallah-ibn-al-mubarak",
-      "name_fr": "‘Abd Allâh ibn al-Mubârak",
-      "name_ar": "عبد الله بن المبارك",
-      "period_fr": "VIIIe siècle — Savant originaire de Merv",
-      "lines": [
-        "Ibn al-Mubârak était un savant de Merv, dans le Khorasan, connu pour sa maîtrise des hadiths.",
-        "Il voyagea dans le Hedjaz, en Irak, en Syrie et en Égypte pour recueillir le savoir.",
-        "Il exerçait aussi le commerce et consacrait une partie de ses ressources à l’aide aux autres.",
-        "Sa biographie rapporte qu’il soutenait des étudiants en difficulté pour qu’ils puissent transmettre leurs connaissances.",
-        "Son apport associa donc la collecte des traditions, leur enseignement et un soutien matériel à ceux qui les étudiaient."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://www.islamweb.net/ar/library/content/60/1402/عبد-الله-بن-المبارك",
-          "language": "ar"
-        },
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://www.islamweb.net/ar/library/content/60/1404/عبد-الله-بن-المبارك",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-14"
     }
   ]
 }
