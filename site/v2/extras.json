@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T23:41:18.826555Z",
+  "updated_at": "2026-12-22T00:55:56.746583Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-22",
+      "event_date": "1938-12-22",
+      "lines": [
+        "Le 22 décembre 1938, l’ornithologue Marjorie Courtenay‑Latimer découvre dans l'océan Indien le premier cœlacanthe vivant, un poisson censé disparu depuis des millions d’années.",
+        "Cette découverte, présentée au monde par la conservatrice du musée sud‑africain, prouve que l’espèce n’était pas éteinte."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/22_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Marjorie_Courtenay-Latimer"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-20",
       "event_date": "1999-12-20",
@@ -94,24 +112,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_guerre_indo-pakistanaise"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-15",
-      "event_date": "1946-12-15",
-      "lines": [
-        "Le 15 décembre 1946, au Cambodge, le prince Sisowath Youtevong, dirigeant du Parti démocrate, devient Premier ministre.",
-        "Le Parti démocrate domina alors la vie politique nationale jusqu'en 1955."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/15_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Parti_d%C3%A9mocrate_(Cambodge)"
         }
       ]
     }

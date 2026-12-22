@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T23:41:24.998291Z",
+  "updated_at": "2026-12-22T00:56:04.566205Z",
   "portraits": [
+    {
+      "id": "portrait-shuhda-al-katiba",
+      "name_fr": "Shuhda al-Kâtiba",
+      "name_ar": "شهدة الكاتبة",
+      "period_fr": "XIIe siècle — Savante et calligraphe à Bagdad",
+      "lines": [
+        "Shuhda était une savante de Bagdad, fille d’un transmetteur de hadiths et reconnue pour sa belle écriture.",
+        "Elle apprit auprès de nombreux maîtres, puis enseigna pendant une longue partie de sa vie.",
+        "Ibn ‘Asâkir, Ibn al-Jawzî et d’autres savants reçurent des traditions auprès d’elle.",
+        "Sa longévité permit à de jeunes étudiants d’accéder aux transmissions de maîtres appartenant à des générations plus anciennes.",
+        "Al-Dhahabî souligne ainsi sa place dans les chaînes de transmission de Bagdad et l’étendue de son enseignement."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://www.islamweb.net/ar/library/content/60/5340/شهدة",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-22"
+    },
     {
       "id": "portrait-al-qadi-iyad",
       "name_fr": "Al-Qâdî ‘Iyâd",
@@ -133,28 +155,6 @@
         }
       ],
       "edition_date": "2026-12-16"
-    },
-    {
-      "id": "portrait-yahya-ibn-main",
-      "name_fr": "Yahyâ ibn Ma‘în",
-      "name_ar": "يحيى بن معين",
-      "period_fr": "VIIIe–IXe siècles — Spécialiste du hadith à Bagdad",
-      "lines": [
-        "Yahyâ ibn Ma‘în fut l’un des grands spécialistes du hadith à Bagdad.",
-        "Il étudia auprès de nombreux maîtres et recueillit des traditions dans plusieurs régions du monde musulman.",
-        "Il se distingua par l’examen des transmetteurs et par sa capacité à repérer les erreurs de transmission.",
-        "Ahmad ibn Hanbal le consultait, et al-Bukhârî, Muslim et Abû Dâwûd transmirent d’après lui.",
-        "Ce travail de vérification contribua à distinguer les récits fiables des transmissions fragiles ou attribuées à tort."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://www.islamweb.net/ar/library/content/60/1961/يحيى-بن-معين",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-15"
     }
   ]
 }

@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T23:41:24.858963Z",
+  "updated_at": "2026-12-22T00:56:04.375083Z",
   "hadiths": [
+    {
+      "id": "hadith-follow-commands",
+      "arabic": "ما نهيتُكم عنه فاجتنبوه، وما أمرتُكم به فأتوا منه ما استطعتُم، فإنما أهلك الذين من قبلكم كثرةُ مسائلهم واختلافُهم على أنبيائهم.",
+      "narrator_ar": "أبو هريرة عبدالرحمن بن صخر",
+      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
+      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
+      "translation_fr": "Évitez ce que je vous ai interdit, et accomplissez de ce que je vous ai ordonné ce dont vous êtes capables. Ceux qui vous ont précédés ont été perdus par la multiplication de leurs questions et leurs divergences envers leurs prophètes.",
+      "explanation_fr": "Ibn Bâz explique que le musulman s’efforce d’accomplir les devoirs selon sa capacité réelle. Il prend l’exemple de la prière : celui qui ne peut pas se tenir debout prie assis, puis allongé si nécessaire. L’incapacité est donc prise en compte dans la manière d’obéir, tandis que les interdits doivent être évités.\n\nLa fin du hadith met en garde contre les questions obstinées qui nourrissent les disputes ou compliquent inutilement la religion. Le commentaire distingue ces attitudes des questions utiles, posées pour comprendre et pratiquer correctement. Chercher le savoir demande ainsi une intention droite et la volonté de mettre en œuvre ce que l’on apprend.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/1846/09-من-حديث-ما-نهيتكم-عنه-فاجتنبوه",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-22"
+    },
     {
       "id": "hadith-mutual-rights",
       "arabic": "حَقُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ سِتٌّ: إِذَا لَقِيتَهُ فَسَلِّمْ عَلَيْهِ، وإِذَا دَعَاكَ فَأَجِبْهُ، وإِذَا اسْتَنْصَحَكَ فَانْصَحْهُ، وإِذَا عَطَسَ فَحَمِدَ اللَّهَ فَسَمِّتْهُ، وإِذَا مَرِضَ فَعُدْهُ، وإِذَا مَاتَ فَاتْبَعْهُ.",
@@ -121,24 +139,6 @@
         }
       ],
       "edition_date": "2026-12-16"
-    },
-    {
-      "id": "hadith-quran-intercession",
-      "arabic": "اقْرَؤوا القُرْآنَ، فإِنَّهُ يَأْتِي يَوْمَ القيامةِ شَفِيعًا لأَصْحابِهِ",
-      "narrator_ar": "أبو أمامة",
-      "reference_ar": "رواه مسلم.",
-      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
-      "translation_fr": "Lisez le Coran, car il viendra au Jour de la Résurrection comme intercesseur pour ceux qui l'accompagnent.",
-      "explanation_fr": "Ibn Bâz explique que les compagnons du Coran sont ceux qui le lisent et vivent selon ses enseignements. Il rapproche ce hadith d’un autre texte qui mentionne les personnes mettant le Coran en pratique. La promesse d’intercession encourage donc une fréquentation attentive du Livre, avec réflexion et obéissance.\n\nLe commentaire invite à poursuivre l’étude et à tenir compte des prescriptions et des interdits rencontrés dans la lecture. Le Coran peut être une preuve en faveur de la personne ou contre elle selon sa conduite. Son apprentissage doit ainsi orienter les choix et les actions du croyant.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/2318/319-من-كتاب-الفضاىل",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-15"
     }
   ]
 }

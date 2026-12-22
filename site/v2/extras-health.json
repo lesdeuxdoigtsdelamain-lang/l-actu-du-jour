@@ -1,8 +1,17 @@
 {
-  "checked_at": "2026-12-21T23:41:18.826555+00:00",
+  "checked_at": "2026-12-22T00:55:56.746583+00:00",
   "feeds": {
+    "rfi": {
+      "ok": 23
+    },
+    "rfi-france": {
+      "ok": 6
+    },
     "hespress-fr": {
       "ok": 10
+    },
+    "franceinfo": {
+      "ok": 31
     },
     "france24": {
       "ok": 24
@@ -10,36 +19,27 @@
     "france24-france": {
       "ok": 6
     },
-    "rfi": {
-      "ok": 23
-    },
-    "franceinfo": {
-      "ok": 31
-    },
-    "rfi-france": {
-      "ok": 6
-    },
     "telquel": {
-      "error": "Disallowed host / scheme"
+      "ok": 34
     },
     "un-fr": {
       "error": "HTTP 404"
     }
   },
   "alerts_state": "checked",
-  "history_date": "2026-12-21",
-  "history_state": "attempt_already_used",
+  "history_date": "2026-12-22",
+  "history_state": "prepared",
   "alert_count": 0,
   "alert_memory": [],
-  "history_available": false,
-  "history_attempted_for": "2026-12-22",
+  "history_available": true,
+  "history_attempted_for": "2026-12-23",
   "history_ai_usage": {
     "calls": 1,
     "neurons": 0.0,
     "groq_requests": 1,
-    "groq_tokens": 824,
-    "groq_prompt_tokens": 620,
-    "groq_completion_tokens": 204,
+    "groq_tokens": 839,
+    "groq_prompt_tokens": 592,
+    "groq_completion_tokens": 247,
     "groq_usage_breakdown_complete": true,
     "groq_usage_breakdown_calls": 1,
     "groq_usage_breakdown_missing_calls": 0,
@@ -57,19 +57,13 @@
     },
     "groq_rate_limits": {
       "requests_limit_per_day": 100,
-      "requests_remaining_per_day": 87,
+      "requests_remaining_per_day": 75,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 5718
+      "tokens_remaining_per_minute": 4991
     },
     "diagnostics": []
   },
   "history_attempts": {
-    "2026-12-15": {
-      "count": 1,
-      "retryable": false,
-      "state": "generated",
-      "attempted_at": "2026-12-14T18:34:40.685721+00:00"
-    },
     "2026-12-16": {
       "count": 1,
       "retryable": false,
@@ -112,9 +106,15 @@
       "retryable": false,
       "state": "generated",
       "attempted_at": "2026-12-21T23:41:18.826555+00:00"
+    },
+    "2026-12-23": {
+      "count": 1,
+      "retryable": false,
+      "state": "generated",
+      "attempted_at": "2026-12-22T00:55:56.746583+00:00"
     }
   },
-  "history_ready_date": "2026-12-22",
+  "history_ready_date": "2026-12-23",
   "history_ready_state": "generated",
   "history_ready_available": true,
   "history_ai_requests_this_run": 1
