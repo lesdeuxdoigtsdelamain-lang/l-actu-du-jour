@@ -2,11 +2,11 @@
   "schema_version": 1,
   "edition_id": "2026-12-23-fr-FR",
   "edition_date": "2026-12-23",
-  "generated_at": "2026-12-23T21:53:15.024627Z",
+  "generated_at": "2026-12-23T23:03:53.585931Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
-  "status": "partielle",
-  "minutes": 9,
+  "status": "complete",
+  "minutes": 10,
   "articles": [
     {
       "id": "france-tour-2026-12-23",
@@ -146,6 +146,33 @@
       ],
       "word_count": 388,
       "minutes": 2
+    },
+    {
+      "id": "5ee0d3662ae91aa2f44364",
+      "category": "Maroc",
+      "title": "Le soutien du Maroc à la cause palestinienne selon le petit‑fils d’Az‑Dine al‑Qassam",
+      "paragraphs": [
+        "Dans l’émission « Premier Compréhension » diffusée sur Hespress, le journaliste et écrivain Abdel Samed Mohamed al‑Qassam, petit‑fils du résistant Az‑Dine al‑Qassam, a rappelé que le Royaume du Maroc possède « une histoire riche de soutien aux Palestiniens, sans spectacle médiatique ». Il a souligné que Jérusalem figure en tête des priorités marocaines et que la simple présence d’un Palestinien dans la ville s’avère déjà un accomplissement face aux expulsions et à la politique d’isolement imposées par l’occupation.",
+        "Al‑Qassam a détaillé les formes concrètes de ce soutien, notamment l’action du « Maison du patrimoine de Jérusalem », qui intervient dans les domaines éducatif, sanitaire, culturel et social afin d’empêcher les habitants de quitter la ville pour des raisons économiques. Il a rappelé que le roi Mohammed VI, à l’instar de Mohammed V en 1960, a longtemps manifesté son engagement en visitant les camps de réfugiés et en soutenant des projets de santé et d’infrastructure, ce qui se traduit aujourd’hui par la présidence de la Commission Jérusalem et par une politique de continuité institutionnelle.",
+        "Le journaliste a également évoqué les manifestations de solidarité à travers le monde, précisant que les Palestiniens ressentent « une joie profonde » lorsqu’ils perçoivent ce soutien, mais que ces manifestations doivent se transformer en actions politiques concrètes. Selon lui, l’unité du peuple palestinien et la construction d’un projet politique solide sont essentielles pour que les gouvernements, y compris le Maroc, puissent passer de la rhétorique à des mesures effectives contre l’occupation."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Hespress",
+          "url": "https://www.hespress.com/%d8%ad%d9%81%d9%8a%d8%af-%d8%a7%d9%84%d9%82%d8%b3%d8%a7%d9%85-%d9%84%d9%80%d8%a3%d9%88%d9%84-%d8%a7%d9%84%d9%81%d9%87%d9%85-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%af%d8%b9%d9%85-%d9%81-1860049.html",
+          "language": "ar",
+          "published_at": "2026-12-23T21:30:58Z"
+        },
+        {
+          "publisher": "Hespress",
+          "url": "https://www.hespress.com/%d8%a3%d9%88%d9%84-%d8%a7%d9%84%d9%81%d9%87%d9%85-%d8%ad%d9%81%d9%8a%d8%af-%d8%a7%d9%84%d9%82%d8%b3%d8%a7%d9%85-1860584.html",
+          "language": "ar",
+          "published_at": "2026-12-23T21:00:15Z"
+        }
+      ],
+      "word_count": 245,
+      "minutes": 1
     }
   ]
 }

@@ -1,45 +1,48 @@
 {
-  "checked_at": "2026-12-23T21:53:15.024627+00:00",
-  "state": "partial",
-  "reason": "Édition partielle: 5 articles, 9 min; Maroc au maximum une fois, contrôle des événements sur sept jours.",
+  "checked_at": "2026-12-23T23:03:53.585931+00:00",
+  "state": "success",
+  "reason": "Édition complete: 6 articles, 10 min; Maroc au maximum une fois, contrôle des événements sur sept jours.",
   "feeds": {
-    "bbc-world": {
+    "france24": {
+      "ok": 24
+    },
+    "rfi": {
+      "ok": 23
+    },
+    "aljazeera-en": {
       "ok": 23
     },
     "aljazeera-ar": {
       "ok": 25
     },
-    "aljazeera-en": {
-      "ok": 22
-    },
     "bbc-ar": {
       "ok": 11
     },
-    "bbc-business": {
-      "ok": 13
-    },
-    "france24": {
-      "ok": 24
+    "bbc-world": {
+      "ok": 25
     },
     "franceinfo": {
-      "ok": 31
+      "ok": 30
+    },
+    "hespress-fr": {
+      "ok": 10
     },
     "hespress-ar": {
-      "error": "HTTP 403"
+      "ok": 12
+    },
+    "bbc-business": {
+      "ok": 11
     },
     "sky-world": {
       "ok": 1
     },
-    "bbc-science": {
-      "ok": 19
-    },
-    "rfi": {
-      "ok": 23
-    },
-    "hespress-fr": {
-      "error": "HTTP 403"
-    },
     "gov-uk": {
+      "ok": 20
+    },
+    "bbc-uk": {
+      "ok": 28
+    },
+    "bbc-science": {
       "ok": 20
     },
     "nasa": {
@@ -52,28 +55,25 @@
       "error": "Payload too large"
     },
     "france24-france": {
-      "ok": 10
+      "ok": 9
+    },
+    "rfi-france": {
+      "ok": 13
     },
     "alarabiya": {
       "error": "HTTP 403"
     },
     "sky-uk": {
-      "ok": 7
+      "ok": 8
     },
-    "bbc-uk": {
-      "ok": 29
-    },
-    "rfi-france": {
-      "ok": 13
-    },
-    "telquel": {
-      "error": "HTTP 403"
+    "globalvoices-ar": {
+      "ok": 0
     },
     "globalvoices": {
       "ok": 2
     },
-    "globalvoices-ar": {
-      "ok": 0
+    "telquel": {
+      "ok": 41
     },
     "un-en": {
       "error": "HTTP 404"
@@ -83,14 +83,14 @@
     }
   },
   "ai_usage": {
-    "calls": 18,
+    "calls": 2,
     "neurons": 0.0,
-    "groq_requests": 18,
-    "groq_tokens": 66043,
-    "groq_prompt_tokens": 53388,
-    "groq_completion_tokens": 12655,
+    "groq_requests": 2,
+    "groq_tokens": 6275,
+    "groq_prompt_tokens": 5019,
+    "groq_completion_tokens": 1256,
     "groq_usage_breakdown_complete": true,
-    "groq_usage_breakdown_calls": 18,
+    "groq_usage_breakdown_calls": 2,
     "groq_usage_breakdown_missing_calls": 0,
     "cloudflare_requests": 0,
     "providers": [
@@ -108,15 +108,10 @@
       "requests_limit_per_day": 100,
       "requests_remaining_per_day": 82,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 4629
+      "tokens_remaining_per_minute": 5217
     },
     "diagnostics": [],
-    "quality_rejections": {
-      "le tour de France doit couvrir chaque sujet distinct dans son propre paragraphe": 1,
-      "chiffre sans preuve dans les sources": 4,
-      "le plafond de rédaction ne permet pas la relecture factuelle": 1
-    },
-    "quality_rejections_total": 6,
-    "local_attempt_limit_reached": true
+    "quality_rejections": {},
+    "quality_rejections_total": 0
   }
 }
