@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-23-fr-FR",
+  "edition_date": "2026-12-23",
+  "generated_at": "2026-12-23T21:53:15.024627Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "partielle",
+  "minutes": 9,
+  "articles": [
+    {
+      "id": "france-tour-2026-12-23",
+      "category": "France",
+      "title": "Tour de l’actu en France — 23 décembre 2026",
+      "paragraphs": [
+        "La mythique course Paris‑Roubaix, prévue le 11 avril, doit être reprogrammée parce que le premier tour de l’élection présidentielle a été avancé à la même date, selon l’Élysée. Les organisateurs, représentés par Pierre‑Yves Thouault, directeur adjoint du cyclisme chez ASO, ont indiqué qu’ils allaient « trouver la meilleure solution possible » pour éviter le chevauchement avec les exigences logistiques liées aux forces de l’ordre et aux accès routiers sur le parcours de 250 km entre Compiègne et Roubaix.",
+        "L’avancement du scrutin présidentiel, annoncé le 23 décembre par l’Élysée, a suscité des réactions contrastées parmi les partis. Certains ont salué la décision qui décale le premier tour du 18 avril au 11 avril et le second du 2 mai au 25 avril, tandis que d’autres ont exprimé des réserves, rappelant que le nouveau calendrier avait été choisi après de nouvelles consultations politiques pour éviter un second tour le lendemain des défilés du 1er mai.",
+        "L’Élysée a officiellement communiqué que les deux tours de l’élection présidentielle seront désormais les 11 et 25 avril 2027, une avancée d’une semaine destinée à éviter un second tour trop proche des manifestations du 1er mai. Cette modification a été soutenue par la plupart des partis, à l’exception de Jean‑Luc Mélenchon (LFI) et Fabien Roussel (PCF) qui restaient opposés, tandis que le président du Sénat Gérard Larcher et d’autres figures politiques avaient plaidé en faveur du nouveau calendrier.",
+        "Les nouvelles dates coïncident avec les vacances scolaires du printemps dans les trois zones, du 3 avril au 2 mai. Ainsi, les élèves de plusieurs académies (Besançon, Bordeaux, Clermont‑Ferrand, Dijon, Grenoble, Limoges, Lyon, Poitiers et Corse) seront en congé le samedi 10 avril et reprendront les cours le lundi 26 avril, ce qui soulève des questions d’organisation pour les électeurs en vacances."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sports/cyclisme/paris-roubaix/avec-l-avancement-de-l-election-presidentielle-paris-roubaix-s-interroge-sur-son-calendrier_8341970.html",
+          "language": "fr",
+          "published_at": "2026-12-23T19:24:39Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/elections/mieux-vaut-tard-que-jamais-il-y-a-un-defaut-d-anticipation-les-reactions-politiques-au-changement-des-dates-de-l-election-presidentielle_8341727.html",
+          "language": "fr",
+          "published_at": "2026-12-23T18:21:18Z"
+        },
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
+          "language": "fr",
+          "published_at": "2026-12-23T15:09:36Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/elections/serez-vous-en-vacances-au-moment-du-premier-et-du-second-tour-de-l-election-presidentielle-avances-d-une-semaine_8341673.html",
+          "language": "fr",
+          "published_at": "2026-12-23T16:35:28Z"
+        }
+      ],
+      "word_count": 293,
+      "minutes": 2
+    },
+    {
+      "id": "780e56b8c616d5d5bbfe1c",
+      "category": "Royaume-Uni",
+      "title": "Emprunt public britannique en novembre : 8,7 milliards de livres, en dessous des prévisions",
+      "paragraphs": [
+        "Les données officielles de l'Office for National Statistics indiquent que le gouvernement du Royaume-Uni a enregistré un emprunt net de 8,7 milliards de livres en novembre, soit moins que l'année précédente et inférieur aux prévisions de l'Office for Budget Responsibility (OBR) qui anticipait 9,2 milliards de livres. Cette amélioration apparente résulte en partie d'un changement de méthode comptable concernant les prêts étudiants, qui a réduit le chiffre d'emprunt de 5,9 milliards de livres.",
+        "Parallèlement, la croissance économique du troisième trimestre, de juillet à septembre, a été révisée à la baisse, passant de 0,7 % à 0,6 %, principalement en raison d'une baisse d'activité dans le secteur de la construction. Cette révision a été confirmée par l'ONS, qui a également souligné que les investissements dans l'IA et le cloud ont soutenu la croissance du secteur des services.",
+        "Les analystes économiques ont réagi avec prudence. Paul Dales, économiste en chef chez Capital Economics, a souligné que la moindre hausse de l'emprunt n'est pas un « cadeau de Noël » pour le chancelier, compte tenu du coût croissant du service de la dette. Danni Hewson d'AJ Bell a rappelé que cet argent ne peut pas être alloué à des priorités comme la réduction des listes d'attente du NHS ou l'aide aux ménages face à la hausse du coût de la vie. Pantheon Macroeconomics a noté que, malgré la solidité relative des finances publiques face à la hausse des taux d'intérêt, le gouvernement devra faire face à des coupes budgétaires réelles et à des augmentations d'impôts dans le cadre de la révision des dépenses prévue pour 2027.",
+        "Du côté du gouvernement, Emma Reynolds, secrétaire principale au Trésor, a réaffirmé que la discipline budgétaire reste au cœur de la politique, comme le prévoit le plan « Hope for Britain ». Elle a indiqué que la révision des dépenses de l'année prochaine visera à « prévenir et réorganiser radicalement l'État », tout en rappelant que l'emprunt cumulé depuis avril jusqu'à novembre s'élève à 117,1 milliards de livres, en dessous du même intervalle en 2025 et des prévisions de l'OBR."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
+          "language": "en",
+          "published_at": "2026-12-22T10:32:49Z"
+        }
+      ],
+      "word_count": 343,
+      "minutes": 2
+    },
+    {
+      "id": "1b754e8225926ceffe48dd",
+      "category": "Royaume-Uni",
+      "title": "Catherine Pollard nommée secrétaire générale par intérim de l'ONU : contexte, désignation et suites",
+      "paragraphs": [
+        "Le processus de sélection du successeur d'Antonio Guterres, mandat se terminant le 31 décembre, est engagé depuis juillet. Le Conseil de sécurité, confronté à l'absence d'accord entre les cinq membres disposant du droit de veto (Chine, États‑Unis, France, Russie, Royaume‑Uni), n’a pas pu désigner de nouveau secrétaire général permanent, ce qui a conduit à la décision d’une intérim. Cette impasse est décrite dans plusieurs sources qui soulignent le rôle bloquant du veto et la recherche d’un consensus géographique, l’Amérique latine étant la prochaine région selon le principe de rotation.",
+        "Le 23 décembre 2026, l’Assemblée générale a confirmé le choix du Conseil de sécurité et a officiellement nommé la diplomate guyanienne Catherine Pollard au poste de secrétaire générale par intérim, pour la période du 1er janvier au 28 février 2027. Elle a prêté serment le même jour. Cette nomination, relayée par plusieurs médias, confirme que Pollard, jusque‑là secrétaire générale adjointe chargée des stratégies, des politiques de gestion et de la conformité, ne pourra pas briguer le poste permanent.",
+        "Lors de son discours devant l’Assemblée générale, Catherine Pollard a insisté sur la nécessité de ne laisser « rien interrompre » le travail des Nations unies pendant cette « période de transition ». Elle a rappelé que l’action de l’ONU est plus urgente que jamais face à des défis mondiaux croissants et a souligné les exigences accrues de l’organisation envers les populations qu’elle sert.",
+        "L’impasse du Conseil de sécurité se reflète dans le nombre de scrutins sans vainqueur: un onzième vote n’a toujours pas désigné de candidat. Parmi les prétendants les plus sérieux figurent l’ancienne vice‑présidente du Costa Rica Rebeca Grynspan, le directeur de l’Agence internationale de l’énergie atomique Rafael Grossi et la diplomate émiratie Lana Nusseibeh, cette dernière risquant un veto britannique en raison de l’implication présumée d’Abou Dabi dans le conflit au Soudan. Aucun de ces candidats n’a pu obtenir le consensus nécessaire.",
+        "La date du prochain vote reste indéterminée. Pollard, née en 1960 au Guyana, a indiqué que la continuité des travaux de l’ONU devait être assurée pendant la transition. Le principe de rotation géographique laisse entendre qu’un candidat d’Amérique latine devrait être choisi pour le mandat permanent, mais les désaccords entre les membres du Conseil de sécurité prolongent l’incertitude quant à la date et à l’identité du futur secrétaire général."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+          "language": "fr",
+          "published_at": "2026-12-23T21:09:35Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html",
+          "language": "fr",
+          "published_at": "2026-12-23T20:50:53Z"
+        },
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+          "language": "fr",
+          "published_at": "2026-12-23T20:38:25Z"
+        }
+      ],
+      "word_count": 381,
+      "minutes": 2
+    },
+    {
+      "id": "02784bfd5bbc94279d73ca",
+      "category": "Monde musulman",
+      "title": "L’influence de l’Iran au Moyen‑Orient : premiers signes de recul",
+      "paragraphs": [
+        "Un drone a frappé près de Bagdad, tuant le commandant d’un groupe armé irakien affilié à l’Iran, Kataib Hezbollah. Cette cible faisait partie de l’« axe de résistance » que Téhéran a construit depuis des décennies avec des acteurs étatiques et non étatiques contre Israël, les États-Unis et les puissances occidentales.",
+        "Depuis le déclenchement de la guerre d’Israël à Gaza il y a trois ans, l’Iran subit plusieurs revers: le groupe libanais Hezbollah a perdu une partie de son feu et de ses dirigeants dans son affrontement avec Israël, et les pressions s’intensifient sur les milices irakiennes comme Kataib Hezbollah, signe d’un affaiblissement de l’influence iranienne dans la région."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning",
+          "language": "en",
+          "published_at": "2026-12-23T20:29:35Z"
+        }
+      ],
+      "word_count": 109,
+      "minutes": 1
+    },
+    {
+      "id": "1427da063faf5867c5b818",
+      "category": "Économie",
+      "title": "Pourquoi les prix des téléviseurs restent inférieurs à l’inflation",
+      "paragraphs": [
+        "Alors que la plupart des biens de consommation voient leurs prix augmenter, les téléviseurs continuent de proposer un meilleur rapport qualité‑prix. Sur le terrain, Tony Ray, gérant de Don's TV & Appliance à Tyler, Texas, constate que les écrans géants sont aujourd’hui accessibles à un public plus large qu’il y a dix ans, où « la plupart des gens ne pouvaient pas se permettre un téléviseur de 100 pouces ». Cette évolution est confirmée par des données de marché montrant que, contrairement aux consoles de jeux ou aux ordinateurs, les téléviseurs ont battu l’inflation, avec des modèles d’entrée de gamme disponibles à quelques centaines de livres.",
+        "Le modèle économique du secteur a évolué: les constructeurs tirent désormais une part importante de leurs revenus de la collecte de données d’usage plutôt que de la seule vente du matériel. Cette monétisation des données permet de compenser la baisse des marges commerciales, les détaillants déclarant que les téléviseurs sont devenus une marchandise « commoditisée », avec des profits en chute. Les détaillants indépendants, comme ceux interrogés aux États-Unis, voient même certains abandonner la vente de téléviseurs, les fabricants préférant travailler avec les grandes chaînes capables d’assurer des volumes élevés.",
+        "Deux facteurs majeurs expliquent la persistance de prix bas. D’une part, la Coupe du monde 2026 a incité les fabricants à sécuriser tôt les composants, notamment la RAM, dont le coût a explosé sous la demande de l’IA, mais qui a été acheté à prix stable pour profiter de l’engouement sportif. D’autre part, les marques chinoises Hisense et TCL ont massivement investi dans de nouvelles usines, réduisant le coût unitaire grâce à des économies d’échelle. Ces investissements, combinés à la capacité de production massive en Chine, permettent de maintenir des prix attractifs.",
+        "Cependant, cette situation ne pourra pas durer indéfiniment. Omdia prévoit une légère hausse des coûts de fabrication avant la fin de l’année, la disponibilité des composants clés se raréfiant. Par ailleurs, le modèle économique basé sur la publicité intégrée aux écrans, comme le montre l’acquisition par Walmart de la marque Vizio pour 2,3 milliards de dollars en 2024, indique une orientation vers des revenus publicitaires plutôt que des marges sur le produit. Cette évolution pourrait entraîner une nouvelle dynamique de prix, où la gratuité apparente du téléviseur serait compensée par une monétisation accrue des données et de la publicité ciblée."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+          "language": "en",
+          "published_at": "2026-12-23T00:01:37Z"
+        }
+      ],
+      "word_count": 388,
+      "minutes": 2
+    }
+  ]
+}
