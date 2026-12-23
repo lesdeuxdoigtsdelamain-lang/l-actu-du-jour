@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T23:14:18.122294Z",
+  "updated_at": "2026-12-23T01:18:56.261446Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-23",
+      "event_date": "2025-12-23",
+      "lines": [
+        "Le 23 décembre 2025, un avion s’est écrasé près d’Ankara en Turquie, tuant les huit personnes à bord.",
+        "Parmi les victimes se trouvait le chef d’état-major de l’armée libyenne, Mohammed Ali Ahmed Al‑Haddad."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/23_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Mohammed_Ali_Ahmed_Al-Haddad"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-22",
       "event_date": "1938-12-22",
@@ -94,24 +112,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_constituante_(Chili%2C_2023)"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-16",
-      "event_date": "1971-12-16",
-      "lines": [
-        "Le 16 décembre 1971, pendant la troisième guerre indo‑pakistanaise, l'armée indienne occupe Dacca, capitale du Pakistan oriental, et les forces pakistanaises déposent les armes.",
-        "Cette victoire précède l'indépendance du Pakistan oriental, qui devient le Bangladesh."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/16_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_guerre_indo-pakistanaise"
         }
       ]
     }

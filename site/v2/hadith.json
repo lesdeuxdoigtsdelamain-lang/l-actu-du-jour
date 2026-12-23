@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T23:14:23.472336Z",
+  "updated_at": "2026-12-23T01:19:02.485289Z",
   "hadiths": [
+    {
+      "id": "hadith-good-character",
+      "arabic": "الْبِرُّ: حُسْنُ الْخُلُقِ، والْإِثْمُ: مَا حَاكَ فِي صَدْرِكَ، وكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ.",
+      "narrator_ar": "النواس بن سمعان",
+      "reference_ar": "رواه مسلم.",
+      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
+      "translation_fr": "La vertu, c'est le bon comportement. Le péché, c'est ce qui trouble ta poitrine et que tu détesterais voir découvert par les gens.",
+      "explanation_fr": "Ibn Bâz explique que le bon caractère fait partie du bien au sens large, qui comprend la foi et la piété. Il le rend concret dans les relations avec le conjoint, les enfants, les voisins et les autres musulmans : paroles aimables, fréquentation agréable et absence de rudesse.\n\nLa seconde partie du hadith appelle à la prudence lorsqu’une action paraît réellement douteuse. Le commentaire prend l’exemple d’une parole, d’un acte ou d’un aliment dont le caractère permis reste incertain. Il recommande alors de s’en écarter par précaution, en cherchant à préserver sa religion et sa conduite.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/151/1--من-حديث-حق-المسلم-على-المسلم-ست-اذا-لقيته-فسلم-عليه",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-23"
+    },
     {
       "id": "hadith-follow-commands",
       "arabic": "ما نهيتُكم عنه فاجتنبوه، وما أمرتُكم به فأتوا منه ما استطعتُم، فإنما أهلك الذين من قبلكم كثرةُ مسائلهم واختلافُهم على أنبيائهم.",
@@ -121,24 +139,6 @@
         }
       ],
       "edition_date": "2026-12-17"
-    },
-    {
-      "id": "hadith-speak-truthfully",
-      "arabic": "عَلَيْكُمْ بِالصِّدْقِ، فَإِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ، ومَا يَزَالُ الرَّجُلُ يَصْدُقُ ويَتَحَرَّى الصِّدْقَ حَتَّى يُكْتَبَ عِنْدَ اللَّهِ صِدِّيقًا، وإِيَّاكُمْ والْكَذِبَ، فَإِنَّ الْكَذِبَ يَهْدِي إِلَى الْفُجُورِ، وإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ، ومَا يَزَالُ الرَّجُلُ يَكْذِبُ ويَتَحَرَّى الْكَذِبَ حَتَّى يُكْتَبَ عِنْدَ اللَّهِ كَذَّابًا.",
-      "narrator_ar": "عبدالله بن مسعود",
-      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
-      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
-      "translation_fr": "Attachez-vous à la vérité, car la vérité conduit à la droiture, et la droiture conduit au Paradis. L'homme ne cesse de dire vrai et de rechercher la vérité jusqu'à être inscrit auprès d'Allah parmi les véridiques. Gardez-vous du mensonge, car le mensonge conduit à la perversité, et la perversité conduit au Feu. L'homme ne cesse de mentir et de rechercher le mensonge jusqu'à être inscrit auprès d'Allah comme menteur.",
-      "explanation_fr": "Ibn Bâz explique que l’habitude de dire vrai aide à agir avec droiture. À l’inverse, le mensonge peut entraîner une personne vers d’autres fautes. Le hadith décrit cette progression : des choix répétés finissent par donner une direction à la conduite et à la réputation morale auprès d’Allah.\n\nLe commentaire invite donc à rechercher la vérité dans les paroles et dans les actes. Il place cette exigence parmi les bons caractères que le croyant s’efforce d’acquérir, avec la patience, la bienveillance et le pardon. La sincérité se cultive ainsi dans les échanges et les comportements ordinaires.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/160/10--من-حديث-عليكم-بالصدق-فان-الصدق-يهدي",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-16"
     }
   ]
 }

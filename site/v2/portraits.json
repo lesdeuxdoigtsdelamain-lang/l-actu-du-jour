@@ -1,7 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T23:14:23.628426Z",
+  "updated_at": "2026-12-23T01:19:02.651683Z",
   "portraits": [
+    {
+      "id": "portrait-al-arqam",
+      "name_fr": "Al-Arqam ibn Abî al-Arqam",
+      "name_ar": "الأرقم بن أبي الأرقم",
+      "period_fr": "VIIe siècle — Compagnon du Prophète ﷺ",
+      "lines": [
+        "Al-Arqam était un Compagnon de La Mecque, parmi les premiers à embrasser l’islam.",
+        "Sa maison, située près d’al-Safâ, servit de refuge au Prophète ﷺ pendant les débuts de sa mission.",
+        "Il apporta ainsi un soutien concret à cette période où le Prophète devait se tenir à l’abri.",
+        "Il participa ensuite à la bataille de Badr aux côtés des musulmans.",
+        "Le Prophète ﷺ lui confia aussi une responsabilité liée à la collecte de l’aumône.",
+        "Al-Dhahabî le décrit comme un homme avisé de Quraysh, qui mourut à Médine."
+      ],
+      "sources": [
+        {
+          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
+          "scholar": "الإمام شمس الدين الذهبي",
+          "url": "https://islamweb.net/ar/library/content/60/230/الأرقم-بن-أبي-الأرقم",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-23"
+    },
     {
       "id": "portrait-shuhda-al-katiba",
       "name_fr": "Shuhda al-Kâtiba",
@@ -133,28 +156,6 @@
         }
       ],
       "edition_date": "2026-12-17"
-    },
-    {
-      "id": "portrait-abu-ubayd-al-qasim",
-      "name_fr": "Abû ‘Ubayd al-Qâsim ibn Sallâm",
-      "name_ar": "أبو عبيد القاسم بن سلام",
-      "period_fr": "VIIIe–IXe siècles — Savant du Coran, du hadith et de la langue",
-      "lines": [
-        "Abû ‘Ubayd réunissait plusieurs savoirs : la langue arabe, les lectures du Coran, le hadith et le droit.",
-        "Il étudia notamment auprès d’Ibn al-Mubârak et apprit la récitation avec de grands lecteurs.",
-        "Son ouvrage sur les mots difficiles des hadiths aidait à comprendre le vocabulaire des textes transmis.",
-        "Il composa aussi le Livre des biens, ainsi que des travaux sur le Coran et ses lectures.",
-        "Ses livres mirent les connaissances linguistiques au service de la compréhension des sources et des règles religieuses."
-      ],
-      "sources": [
-        {
-          "publisher": "مكتبة إسلام ويب — سير أعلام النبلاء",
-          "scholar": "الإمام شمس الدين الذهبي",
-          "url": "https://www.islamweb.net/ar/library/content/60/1839/أبو-عبيد",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-16"
     }
   ]
 }
