@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-24-fr-FR",
+  "edition_date": "2026-12-24",
+  "generated_at": "2026-12-24T21:55:25.201319Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "partielle",
+  "minutes": 1,
+  "articles": [
+    {
+      "id": "0f8fa5d7ee51380684c931",
+      "category": "Royaume-Uni",
+      "title": "Un jeune de 18 ans décède après avoir été percuté par un véhicule de police à Bromley",
+      "paragraphs": [
+        "Un homme de 18 ans a été heurté par une voiture de police marquée sur Hayes Lane, à Bromley, dans le sud‑est de Londres, peu après 18 h GMT mercredi. Deux véhicules de la Metropolitan Police répondaient à un appel d’urgence lorsque l’un d’eux a percuté le piéton. L’autorité de contrôle a ouvert une enquête suite à l’accident.",
+        "Les policiers présents ont prodigué les premiers secours avant l’arrivée des ambulanciers du London Ambulance Service, mais le jeune homme est décédé sur les lieux. Son proche a été informé. Le conducteur du véhicule de police a été hospitalisé, sans blessures graves. La Direction des normes professionnelles de la police a transmis le dossier à l’Independent Office for Police Conduct (IOPC) pour une enquête indépendante.",
+        "L’IOPC a confirmé que l’enquête était en cours, précisant qu’elle avait reçu les journaux de bord et les enregistrements des caméras portées. Un porte‑parole a indiqué que le véhicule était équipé de gyrophares et de sirène au moment de la collision. Le surintendant Barrie Capper de la Met Police a exprimé sa profonde tristesse et souligné la nécessité d’une investigation complète et indépendante."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC UK",
+          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo",
+          "language": "en",
+          "published_at": "2026-12-24T20:20:43Z"
+        }
+      ],
+      "word_count": 186,
+      "minutes": 1
+    }
+  ]
+}

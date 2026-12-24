@@ -1,70 +1,4 @@
 {
-  "2026-12-17": [
-    {
-      "id": "5fed76345b011a04a07741",
-      "title": "Le 17 décembre, la Cour d'appel de Paris a de nouveau relaxé François Bayrou, ancien Premier ministre et figure du MoDem, dans l'affaire des assistants d'eurodéputés.",
-      "category": "France",
-      "paragraphs": [
-        "Le 17 décembre, la Cour d'appel de Paris a de nouveau relaxé François Bayrou, ancien Premier ministre et figure du MoDem, dans l'affaire des assistants d'eurodéputés. Le parquet avait demandé deux ans d'emprisonnement avec sursis, mais la décision d'appel a confirmé la relaxe. Bayrou a déclaré à RTL qu'il ressentait le poids de cette affaire depuis dix ans et espérait que la cour clarifie l'absence d'infractions."
-      ],
-      "source_refs": [
-        {
-          "publisher": "France 24",
-          "url": "https://www.france24.com/fr/france/20261217-affaire-des-assistants-d-eurod%C3%A9put%C3%A9s-modem-fran%C3%A7ois-bayrou-%C3%A0-nouveau-relax%C3%A9-en-appel",
-          "language": "fr",
-          "published_at": "2026-12-17T12:49:37+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6222f08285cd1fb546c317",
-      "title": "Le gouvernement a présenté en Conseil des ministres un texte visant à interdire l'accès aux réseaux sociaux aux moins de 15 ans, ciblant les plateformes proposant des",
-      "category": "France",
-      "paragraphs": [
-        "Le gouvernement a présenté en Conseil des ministres un texte visant à interdire l'accès aux réseaux sociaux aux moins de 15 ans, ciblant les plateformes proposant des fonctionnalités jugées addictives pour les jeunes. La ministre déléguée chargée du Numérique, Anne Le Hénanff, a indiqué une entrée en vigueur progressive: le 1er avril pour les nouveaux comptes, puis le 1er août pour tous les comptes. Le projet sera examiné à l'Assemblée nationale le 18 janvier avant d'aller au Sénat."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-vise-une-generalisation-de-la-mesure-en-aout_8333667.html",
-          "language": "fr",
-          "published_at": "2026-12-17T14:53:52+00:00"
-        }
-      ]
-    },
-    {
-      "id": "bbb46c2657cada85d6062e",
-      "title": "Le ministre délégué chargé de la Citoyenneté, Marie‑Pierre Vedrenne, a annoncé que la lutte contre l'usage détourné du protoxyde d'azote, ou « gaz hilarant », deviendra une grande",
-      "category": "France",
-      "paragraphs": [
-        "Le ministre délégué chargé de la Citoyenneté, Marie‑Pierre Vedrenne, a annoncé que la lutte contre l'usage détourné du protoxyde d'azote, ou « gaz hilarant », deviendra une grande cause nationale en 2027. Elle a souligné le phénomène, longtemps banalisé, et rappelé les 69 accidents corporels, 16 décès et 126 blessés recensés à fin novembre 2026, ainsi que les 2,5 tonnes de bonbonnes et capsules ramassées sur le réseau autoroutier cette année."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sante/drogue-addictions/le-gouvernement-veut-renforcer-la-lutte-contre-l-usage-detourne-du-protoxyde-d-azote-et-en-faire-une-grande-cause-nationale-en-2027_8333691.html",
-          "language": "fr",
-          "published_at": "2026-12-17T14:25:14+00:00"
-        }
-      ]
-    },
-    {
-      "id": "ab92638daebc499f5a9ed5",
-      "title": "Serge Moati, journaliste et documentariste de 80 ans, est décédé des suites d'un infarctus à l'hôpital Ambroise‑Paré.",
-      "category": "France",
-      "paragraphs": [
-        "Serge Moati, journaliste et documentariste de 80 ans, est décédé des suites d'un infarctus à l'hôpital Ambroise‑Paré. Connu du grand public pour l'émission politique « Ripostes », il avait également réalisé plusieurs documentaires, dont un film marquant sur la présidentielle de 2002 qui montrait le président du Front national, Jean‑Marie Le Pen, lors du second tour."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html",
-          "language": "fr",
-          "published_at": "2026-12-17T16:49:45+00:00"
-        }
-      ]
-    }
-  ],
   "2026-12-18": [
     {
       "id": "aa16f66fb603d7ab05cd8b",
@@ -395,5 +329,6 @@
         }
       ]
     }
-  ]
+  ],
+  "2026-12-24": []
 }

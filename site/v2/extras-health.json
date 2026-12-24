@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-12-24T20:35:10.570760+00:00",
+  "checked_at": "2026-12-24T22:10:14.241463+00:00",
   "feeds": {
     "hespress-fr": {
-      "ok": 10
-    },
-    "france24-france": {
-      "ok": 11
+      "ok": 9
     },
     "france24": {
       "ok": 24
     },
-    "rfi": {
-      "ok": 22
-    },
-    "rfi-france": {
-      "ok": 10
+    "france24-france": {
+      "ok": 11
     },
     "franceinfo": {
+      "ok": 25
+    },
+    "rfi-france": {
+      "ok": 9
+    },
+    "rfi": {
       "ok": 22
     },
     "telquel": {
@@ -28,18 +28,18 @@
   },
   "alerts_state": "checked",
   "history_date": "2026-12-24",
-  "history_state": "awaiting_prepared",
+  "history_state": "attempt_already_used",
   "alert_count": 0,
   "alert_memory": [],
   "history_available": false,
-  "history_attempted_for": "2026-12-24",
+  "history_attempted_for": "2026-12-25",
   "history_ai_usage": {
     "calls": 1,
     "neurons": 0.0,
     "groq_requests": 1,
-    "groq_tokens": 805,
-    "groq_prompt_tokens": 601,
-    "groq_completion_tokens": 204,
+    "groq_tokens": 770,
+    "groq_prompt_tokens": 590,
+    "groq_completion_tokens": 180,
     "groq_usage_breakdown_complete": true,
     "groq_usage_breakdown_calls": 1,
     "groq_usage_breakdown_missing_calls": 0,
@@ -59,7 +59,7 @@
       "requests_limit_per_day": 100,
       "requests_remaining_per_day": 81,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 5011
+      "tokens_remaining_per_minute": 4625
     },
     "diagnostics": []
   },
@@ -107,11 +107,16 @@
       "state": "failed",
       "attempted_at": "2026-12-23T22:09:54.150788+00:00",
       "error": "ValueError"
+    },
+    "2026-12-25": {
+      "count": 1,
+      "retryable": false,
+      "state": "generated",
+      "attempted_at": "2026-12-24T22:10:14.241463+00:00"
     }
   },
-  "history_ready_date": "2026-12-24",
-  "history_ready_state": "attempt_already_used",
-  "history_ready_available": false,
-  "history_ai_requests_this_run": 0,
-  "history_ready_error": "ValueError"
+  "history_ready_date": "2026-12-25",
+  "history_ready_state": "generated",
+  "history_ready_available": true,
+  "history_ai_requests_this_run": 1
 }

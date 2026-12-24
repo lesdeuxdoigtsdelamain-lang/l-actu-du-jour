@@ -1,40 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T23:14:18.122294Z",
+  "updated_at": "2026-12-24T22:10:14.241463Z",
   "history": [
     {
-      "edition_date": "2026-12-22",
-      "event_date": "1938-12-22",
+      "edition_date": "2026-12-25",
+      "event_date": "0800-12-25",
       "lines": [
-        "Le 22 décembre 1938, l’ornithologue Marjorie Courtenay‑Latimer découvre dans l'océan Indien le premier cœlacanthe vivant, un poisson censé disparu depuis des millions d’années.",
-        "Cette découverte, présentée au monde par la conservatrice du musée sud‑africain, prouve que l’espèce n’était pas éteinte."
+        "Le 25 décembre 800, à Rome, Charlemagne est couronné empereur d'Occident par le pape Léon III.",
+        "Ce couronnement rétablit une dignité impériale en Occident, disparue depuis la déposition de Romulus Augustule en 476."
       ],
       "sources": [
         {
           "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/22_décembre"
+          "url": "https://fr.wikipedia.org/wiki/25_décembre"
         },
         {
           "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Marjorie_Courtenay-Latimer"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-23",
-      "event_date": "2025-12-23",
-      "lines": [
-        "Le 23 décembre 2025, un avion s’est écrasé près d’Ankara en Turquie, tuant les huit personnes à bord.",
-        "Parmi les victimes se trouvait le chef d’état-major de l’armée libyenne, Mohammed Ali Ahmed Al‑Haddad."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/23_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Mohammed_Ali_Ahmed_Al-Haddad"
+          "url": "https://fr.wikipedia.org/wiki/Charlemagne"
         }
       ]
     }
