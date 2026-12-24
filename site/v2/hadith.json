@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T23:05:12.556732Z",
+  "updated_at": "2026-12-24T00:57:04.872572Z",
   "hadiths": [
+    {
+      "id": "hadith-treasure-of-paradise",
+      "arabic": "يَا عَبْدَاللَّهِ بْنَ قَيْسٍ، أَلَا أَدُلُّكَ عَلَى كَنْزٍ مِنْ كُنُوزِ الْجَنَّةِ؟ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
+      "narrator_ar": "أبو موسى الأشعري",
+      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
+      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
+      "translation_fr": "Ô 'Abdallâh ibn Qays, ne t'indiquerais-je pas un trésor parmi les trésors du Paradis ? « Il n'y a de puissance ni de force qu'en Allah. »",
+      "explanation_fr": "Ibn Bâz explique que « lâ hawla wa lâ quwwata illâ billâh » exprime notre dépendance envers Allah. Le serviteur reconnaît que sa capacité d’agir et sa force lui viennent de Lui. Le commentaire applique ce sens à la prière, au jeûne, mais aussi aux gestes quotidiens comme manger et boire.\n\nCette parole invite à se rappeler son besoin d’aide dans toutes ses affaires. Ibn Bâz recommande de la prononcer souvent en comprenant ce qu’elle signifie. La promesse d’un trésor au Paradis souligne son grand mérite : le croyant se tourne vers Allah, reconnaît sa propre faiblesse et Lui attribue la force qui lui permet d’accomplir le bien.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/163/13--من-حديث-يا-عبدالله-بن-قيس-الا-ادلك-على-كنز-من-كنوز-الجنة",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-24"
+    },
     {
       "id": "hadith-good-character",
       "arabic": "الْبِرُّ: حُسْنُ الْخُلُقِ، والْإِثْمُ: مَا حَاكَ فِي صَدْرِكَ، وكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ.",
@@ -115,30 +133,6 @@
         }
       ],
       "edition_date": "2026-12-18"
-    },
-    {
-      "id": "hadith-gratitude-for-blessings",
-      "arabic": "انْظُرُوا إِلَى مَنْ هُوَ أَسْفَلَ مِنْكُمْ، ولَا تَنْظُرُوا إِلَى مَنْ هُوَ فَوْقَكُمْ، فَهُوَ أَجْدَرُ أَنْ لَا تَزْدَرُوا نِعْمَةَ اللَّهِ عَلَيْكُمْ.",
-      "narrator_ar": "أبو هريرة",
-      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
-      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
-      "translation_fr": "Regardez ceux qui ont moins que vous et ne regardez pas ceux qui ont davantage que vous : cela vous aidera à ne pas dédaigner le bienfait d'Allah envers vous.",
-      "explanation_fr": "Ibn Bâz précise que ce conseil concerne les avantages de la vie matérielle. Se comparer constamment aux personnes plus riches ou mieux favorisées peut faire oublier ce que l’on possède. Considérer la situation de ceux qui disposent de moins aide à reconnaître les bienfaits reçus, comme un logement ou des ressources suffisantes.\n\nIl distingue cela des questions religieuses : dans les bonnes œuvres, on peut prendre exemple sur ceux qui progressent davantage. Le commentaire encourage aussi à travailler et à chercher sa subsistance, tout en préservant ses devoirs. La reconnaissance accompagne ainsi l’effort, sans laisser la recherche des biens absorber toute l’attention.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/2488/165-من-حديث-انظروا-الى-من-هو-اسفل-منكم-ولا-تنظروا-الى-من-هو-فوقكم",
-          "language": "ar"
-        },
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/151/1--من-حديث-حق-المسلم-على-المسلم-ست-اذا-لقيته-فسلم-عليه",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-17"
     }
   ]
 }

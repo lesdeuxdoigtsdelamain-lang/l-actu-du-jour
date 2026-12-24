@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T23:05:07.232433Z",
+  "updated_at": "2026-12-24T00:56:59.038929Z",
   "alerts": [],
   "history": [
     {
@@ -94,24 +94,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Treizi%C3%A8me_amendement_de_la_Constitution_des_%C3%89tats-Unis"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-17",
-      "event_date": "2022-12-17",
-      "lines": [
-        "Le 17 décembre 2022, le Chili organise un référendum pour soumettre aux électeurs une nouvelle Constitution issue des travaux de l'Assemblée constituante élue en mai 2023, et le projet est rejeté.",
-        "Cette défaite confirme le rejet du texte constitutionnel précédemment préparé par le Conseil constitutionnel, organe issu de l'Assemblée constituante."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/17_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_constituante_(Chili%2C_2023)"
         }
       ]
     }
