@@ -2,11 +2,11 @@
   "schema_version": 1,
   "edition_id": "2026-12-24-fr-FR",
   "edition_date": "2026-12-24",
-  "generated_at": "2026-12-24T21:55:25.201319Z",
+  "generated_at": "2026-12-24T22:59:46.479814Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
-  "status": "partielle",
-  "minutes": 1,
+  "status": "complete",
+  "minutes": 9,
   "articles": [
     {
       "id": "0f8fa5d7ee51380684c931",
@@ -27,6 +27,145 @@
         }
       ],
       "word_count": 186,
+      "minutes": 1
+    },
+    {
+      "id": "france-tour-2026-12-24",
+      "category": "France",
+      "title": "Tour de l’actu en France — 24 décembre 2026",
+      "paragraphs": [
+        "Le président Emmanuel Macron a téléphoné jeudi 24 décembre à son homologue iranien, Massoud Pezeshkian, pour condamner « les actions hostiles de l’Iran à l’encontre de la France », qu’il estime contraires aux règles élémentaires des relations entre États et qu’il a exigées d’arrêter immédiatement. L’Iran a rejeté ces accusations, niant toute implication dans des cyberattaques contre des cibles françaises et qualifiant les allégations de « dénuées de tout fondement ».",
+        "À Bethléem, en Cisjordanie occupée, le patriarche latin de Jérusalem a inauguré les célébrations de Noël en présidant la messe de minuit à l’église de la Nativité, lieu traditionnel de la naissance de Jésus. La cérémonie s’est déroulée quelques jours après sa visite aux chrétiens palestiniens de Gaza, où la population fait face à des pénuries alimentaires et sanitaires tout en conservant une dignité intacte. Des centaines de fidèles et de scouts chrétiens ont défilé dans la ville, bien que la présence de touristes étrangers reste limitée.",
+        "Un ancien médecin généraliste de Scaër, condamné en son absence à 15 ans de réclusion criminelle pour viols conjugaux en 2024, a été appréhendé à Lille après s’être présenté à l’hôpital pour des problèmes cardiaques. Le personnel soignant, ayant reconnu le patient de 61 ans comme recherché, a alerté les forces de l’ordre, mettant fin à plusieurs années de cavale depuis la disparition de l’homme quelques jours avant le début de son procès à Quimper.",
+        "Le ministère de l’Intérieur a suspendu, à titre conservatoire, le paiement en ligne des contraventions après la suspicion d’une fuite de données touchant l’Agence nationale de traitement automatisé des infractions (ANTAI). Un pirate a revendiqué sur un forum le vol d’une base contenant 2,7 millions de références d’amendes, incluant des informations bancaires partielles et plus de 21 ans d’historique, sans que le nombre exact de personnes concernées ne soit connu."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
+          "language": "fr",
+          "published_at": "2026-12-24T14:19:50Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/decouverte/noel/bethleem-a-donne-le-coup-d-envoi-des-celebrations-de-noel-dans-l-espoir-de-jours-meilleurs_8343407.html",
+          "language": "fr",
+          "published_at": "2026-12-24T20:03:39Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/societe/justice/un-medecin-breton-condamne-a-15-ans-de-prison-pour-viols-en-cavale-depuis-2024-arrete-a-lille_8343380.html",
+          "language": "fr",
+          "published_at": "2026-12-24T18:51:30Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html",
+          "language": "fr",
+          "published_at": "2026-12-24T21:09:06Z"
+        }
+      ],
+      "word_count": 303,
+      "minutes": 2
+    },
+    {
+      "id": "1ec8019b312c72974f4c34",
+      "category": "Monde",
+      "title": "Cessez-le-feu de Noël entre la Russie et l'Ukraine : respect global mais violations signalées",
+      "paragraphs": [
+        "Une trêve de 48 heures a été instaurée à l'occasion de Noël, débutant le jeudi 24 décembre 2026 à 21 h 01 GMT et devant se terminer le vendredi soir à la même heure. Selon le président russe Vladimir Poutine, la pause est globalement respectée, bien que des violations mineures aient été relevées des deux côtés. Le président ukrainien Volodymyr Zelensky indique que la situation reste calme sur la plupart des secteurs de la ligne de front, tout en signalant des attaques de drones et des tirs d'artillerie de la part de la Russie.",
+        "Le ministère russe de la Défense accuse les forces ukrainiennes d'avoir enfreint l'accord à 346 fois, notamment par des frappes de drones et d'artillerie. De son côté, l'armée ukrainienne recense une centaine de violations commises par Moscou, principalement le long de la ligne de front. Ces chiffres montrent que, malgré le caractère globalement respecté de la trêve, les deux parties enregistrent des incidents réguliers.",
+        "Les dirigeants des deux camps affirment que la trêve ne sera pas prolongée au-delà des dates prévues. Poutine a déclaré que la Russie n'avait reçu aucune demande supplémentaire concernant l'extension du cessez-le-feu, tandis que le porte‑parole du Kremlin, Dmitri Peskov, précise que seules les trois trêves convenues (du 24‑26 décembre, du 31 décembre‑2 janvier et du 6‑8 janvier) sont en vigueur. L'Union européenne et cinq puissances européennes (France, Allemagne, Royaume‑Uni, Italie, Pologne) ont appelé à un cessez‑le‑feu complet et continu pendant toute la période des fêtes, mais aucune nouvelle demande officielle n’a été formulée par la Russie.",
+        "Le président américain Donald Trump a qualifié la trêve d'« avancée importante vers la paix » et un « merveilleux cadeau de Noël » pour des millions de familles russes et ukrainiennes. Cependant, des voix sceptiques, comme celle du retraité ukrainien Serguiï Altchynsky, expriment des doutes quant à la tenue de la pause, rappelant les violentes vagues de drones et de missiles qui ont précédé la trêve et causé des dizaines de morts et des coupures d'électricité massives."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
+          "language": "fr",
+          "published_at": "2026-12-24T19:34:27Z"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-cessez-le-feu-de-no%C3%ABl-en-place-entre-la-russie-et-l-ukraine",
+          "language": "fr",
+          "published_at": "2026-12-24T14:05:19Z"
+        }
+      ],
+      "word_count": 333,
+      "minutes": 2
+    },
+    {
+      "id": "8337105d813014d348497e",
+      "category": "Science et technologie",
+      "title": "SpaceX restreint la vitesse des services satellite en Ukraine : contexte, enjeux et réactions",
+      "paragraphs": [
+        "En octobre, SpaceX a imposé des limites de vitesse à son service satellite en Ukraine, invoquant une utilisation « extensive » et non autorisée de drones par Kyiv, selon une déclaration de l’entreprise. Cette mesure concerne le service civil Starlink et le service militaire Starshield. SpaceX justifie l’action par le non‑respect, selon elle, des termes du contrat avec le bureau des communications satellites de l’US Air Force, qui prévoit environ 3 500 lignes Starshield Roaming pour l’Ukraine.",
+        "Les restrictions ont coïncidé avec une forte escalade des attaques aériennes russes, entraînant une hausse de 76 % des victimes civiles entre juin et novembre, d’après les données de l’ONU. Le chargé d’affaires de l’ambassade ukrainienne à Washington, Denys Sienik, a souligné que l’accès ininterrompu à Starshield était crucial pour la coordination des drones intercepteurs ukrainiens, et que la réduction de vitesse a limité leur capacité à contrer les drones Shahed russes. Kyiv a demandé des éclaircissements à SpaceX et à l’armée américaine.",
+        "SpaceX affirme que la limitation de vitesse, fixée à 161 km/h (100 mph) puis à 80 mph, est conforme aux obligations contractuelles avec l’US Air Force, qui aurait validé ces caps. L’entreprise indique que la plupart des utilisations « non autorisées » provenaient de dispositifs Starlink civils plutôt que de terminaux militaires Starshield. Elle précise que les restrictions restent appliquées uniquement dans les territoires occupés par la Russie, afin d’empêcher l’usage du réseau pour des opérations de drones offensifs, tout en levant les limites dans les zones sous contrôle ukrainien.",
+        "Le contrat prévoyait l’usage de plateformes aériennes à basse vitesse, ce qui, selon l’Ukraine, était autorisé. Avant les restrictions, aucune communication ne l’avait averti d’un éventuel usage détourné. L’Ukraine a proposé des consultations immédiates pour ajuster le contrat ou les paramètres techniques, mais l’entreprise a indiqué que les décisions relevaient du programme US Air Force. SpaceX a indiqué que, dès qu’il a été constaté que certaines activités de drones visaient à protéger le territoire ukrainien, les limitations avaient été partiellement levées.",
+        "Le sénateur démocrate Richard Blumenthal a exprimé son « profond désarroi » face à ce qu’il qualifie de choix imprudent de SpaceX, craignant que cela n’affaiblisse la capacité de l’Ukraine à intercepter les attaques russes. Le général Sir Richard Barrons a souligné l’anomalie de voir un allié réguler les opérations militaires d’un partenaire en temps de guerre. Musk a indiqué que les limites étaient décidées par l’US military et le président Trump a déclaré ne pas être intervenu. SpaceX a affirmé avoir informé les deux chambres du Congrès et leurs commissions respectives."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+          "language": "en",
+          "published_at": "2026-12-24T12:52:12Z"
+        }
+      ],
+      "word_count": 423,
+      "minutes": 2
+    },
+    {
+      "id": "243f9e09c556cfc05ef7b0",
+      "category": "Environnement",
+      "title": "Tempêtes de Noël : chaos aérien et alertes d’inondation sur la côte Est des États‑Unis",
+      "paragraphs": [
+        "Les tempêtes hivernales qui ont frappé la côte Est le 24 décembre ont fortement perturbé les déplacements de fin d’année: plus de 570 vols à destination ou en provenance des États‑Unis ont été annulés et plus de 4 800 ont accusé du retard, selon le service de suivi aérien FlightAware.",
+        "Des arrêts au sol ont été imposés dans plusieurs aéroports majeurs, dont JFK à New York et Newark Liberty dans le New Jersey, en raison de vents violents. Le National Weather Service a également publié des avis d’inondation pour des parties de l’est du pays, tandis que des rues inondées ont été signalées dans le Connecticut l’après‑midi.",
+        "Les conditions météorologiques ont entraîné des coupures d’électricité touchant environ 250 000 clients aux États‑Unis, dont 44 000 dans le Connecticut et 35 000 dans l’État de New York. Des inondations ont touché le quartier Howard Beach à New York, et des arbres ont été déracinés à Queens et Staten Island, poussant le service de gestion des urgences de la ville à conseiller aux habitants des appartements en sous‑sol de se placer à un étage supérieur.",
+        "Le plus gros impact a concerné le transport aérien: un avion de Delta Air Lines transportant 190 passagers a glissé sur une voie de circulation glacée à l’aéroport de Minneapolis‑St Paul. Aucun blessé n’a été signalé, les autorités ont rapidement évacué les passagers en bus, et l’aéroport a poursuivi ses opérations tout en évaluant le retrait de l’appareil."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+          "language": "en",
+          "published_at": "2026-12-24T21:22:33Z"
+        }
+      ],
+      "word_count": 241,
+      "minutes": 1
+    },
+    {
+      "id": "0cbc82c62c371b0987cda8",
+      "category": "Économie",
+      "title": "Le conseil municipal de Colchester rassure les résidents sur la demande de coordonnées bancaires pour le versement de 100 £ d’aide énergétique",
+      "paragraphs": [
+        "Le conseil municipal de Colchester a contacté environ 15 000 foyers éligibles au versement d’une aide unique de 100 £ destinée à compenser la facture d’énergie. Les habitants concernés, qui ne paient pas leur taxe d’habitation par prélèvement automatique, ont reçu un courriel les invitant à fournir leurs coordonnées bancaires via un formulaire sécurisé disponible sur le site du conseil.",
+        "Cette démarche vise à garantir le paiement aux ménages résidant dans des logements classés de la tranche A à D de la taxe d’habitation. Le ministère du Logement, des Communautés et des Collectivités locales a rappelé que les résidents ne doivent fournir leurs coordonnées bancaires que sur le site officiel du conseil et qu’ils peuvent contacter directement l’administration en cas de doute."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/The_Stock_Exchange_Building%2C_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "alt": "Photographie d’illustration — Économie",
+        "credit": "Rharris",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Stock_Exchange_Building%2C_Brussels.jpg"
+      },
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o",
+          "language": "en",
+          "published_at": "2026-12-24T15:44:29Z"
+        }
+      ],
+      "word_count": 122,
       "minutes": 1
     }
   ]

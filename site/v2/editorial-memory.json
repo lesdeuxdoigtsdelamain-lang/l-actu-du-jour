@@ -330,5 +330,70 @@
       ]
     }
   ],
-  "2026-12-24": []
+  "2026-12-24": [
+    {
+      "id": "39291cc6844d5e910d479e",
+      "title": "Le président Emmanuel Macron a téléphoné jeudi 24 décembre à son homologue iranien, Massoud Pezeshkian, pour condamner « les actions hostiles de l’Iran à l’encontre de la France",
+      "category": "France",
+      "paragraphs": [
+        "Le président Emmanuel Macron a téléphoné jeudi 24 décembre à son homologue iranien, Massoud Pezeshkian, pour condamner « les actions hostiles de l’Iran à l’encontre de la France », qu’il estime contraires aux règles élémentaires des relations entre États et qu’il a exigées d’arrêter immédiatement. L’Iran a rejeté ces accusations, niant toute implication dans des cyberattaques contre des cibles françaises et qualifiant les allégations de « dénuées de tout fondement »."
+      ],
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
+          "language": "fr",
+          "published_at": "2026-12-24T14:19:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9db9c4b6c3b5b153b892ea",
+      "title": "À Bethléem, en Cisjordanie occupée, le patriarche latin de Jérusalem a inauguré les célébrations de Noël en présidant la messe de minuit à l’église de la Nativité, lieu",
+      "category": "France",
+      "paragraphs": [
+        "À Bethléem, en Cisjordanie occupée, le patriarche latin de Jérusalem a inauguré les célébrations de Noël en présidant la messe de minuit à l’église de la Nativité, lieu traditionnel de la naissance de Jésus. La cérémonie s’est déroulée quelques jours après sa visite aux chrétiens palestiniens de Gaza, où la population fait face à des pénuries alimentaires et sanitaires tout en conservant une dignité intacte. Des centaines de fidèles et de scouts chrétiens ont défilé dans la ville, bien que la présence de touristes étrangers reste limitée."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/decouverte/noel/bethleem-a-donne-le-coup-d-envoi-des-celebrations-de-noel-dans-l-espoir-de-jours-meilleurs_8343407.html",
+          "language": "fr",
+          "published_at": "2026-12-24T20:03:39+00:00"
+        }
+      ]
+    },
+    {
+      "id": "24be5e6811305f4a1ef32b",
+      "title": "Un ancien médecin généraliste de Scaër, condamné en son absence à 15 ans de réclusion criminelle pour viols conjugaux en 2024, a été appréhendé à Lille après s’être présenté à",
+      "category": "France",
+      "paragraphs": [
+        "Un ancien médecin généraliste de Scaër, condamné en son absence à 15 ans de réclusion criminelle pour viols conjugaux en 2024, a été appréhendé à Lille après s’être présenté à l’hôpital pour des problèmes cardiaques. Le personnel soignant, ayant reconnu le patient de 61 ans comme recherché, a alerté les forces de l’ordre, mettant fin à plusieurs années de cavale depuis la disparition de l’homme quelques jours avant le début de son procès à Quimper."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/societe/justice/un-medecin-breton-condamne-a-15-ans-de-prison-pour-viols-en-cavale-depuis-2024-arrete-a-lille_8343380.html",
+          "language": "fr",
+          "published_at": "2026-12-24T18:51:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dcfb6f9058bd03e4a951d3",
+      "title": "Le ministère de l’Intérieur a suspendu, à titre conservatoire, le paiement en ligne des contraventions après la suspicion d’une fuite de données touchant l’Agence nationale de",
+      "category": "France",
+      "paragraphs": [
+        "Le ministère de l’Intérieur a suspendu, à titre conservatoire, le paiement en ligne des contraventions après la suspicion d’une fuite de données touchant l’Agence nationale de traitement automatisé des infractions (ANTAI). Un pirate a revendiqué sur un forum le vol d’une base contenant 2,7 millions de références d’amendes, incluant des informations bancaires partielles et plus de 21 ans d’historique, sans que le nombre exact de personnes concernées ne soit connu."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html",
+          "language": "fr",
+          "published_at": "2026-12-24T21:09:06+00:00"
+        }
+      ]
+    }
+  ]
 }
