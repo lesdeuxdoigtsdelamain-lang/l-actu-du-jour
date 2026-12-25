@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-25T00:43:29.952135+00:00",
+  "checked_at": "2026-12-25T07:06:28.339039+00:00",
   "feeds": {
-    "hespress-fr": {
-      "ok": 9
+    "rfi-france": {
+      "ok": 7
     },
     "rfi": {
-      "ok": 22
+      "ok": 23
     },
-    "franceinfo": {
-      "ok": 25
-    },
-    "rfi-france": {
+    "hespress-fr": {
       "ok": 10
     },
+    "franceinfo": {
+      "ok": 28
+    },
     "france24-france": {
-      "ok": 11
+      "ok": 7
     },
     "france24": {
       "ok": 24
@@ -28,7 +28,7 @@
   },
   "alerts_state": "checked",
   "history_date": "2026-12-25",
-  "history_state": "prepared",
+  "history_state": "cached",
   "alert_count": 0,
   "alert_memory": [],
   "history_available": true,
