@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-25-fr-FR",
+  "edition_date": "2026-12-25",
+  "generated_at": "2026-12-25T21:54:49.855298Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "partielle",
+  "minutes": 9,
+  "articles": [
+    {
+      "id": "france-tour-2026-12-25",
+      "category": "France",
+      "title": "Tour de l’actu en France — 25 décembre 2026",
+      "paragraphs": [
+        "Le président Emmanuel Macron a annoncé le 24 décembre que le laboratoire américain Revolution Medicines s’est engagé à accélérer l’accès en France au Rasonque, un traitement innovant contre le cancer du pancréas métastatique, dès janvier, sous réserve d’un avis favorable de la Haute Autorité de santé. Cette annonce, très attendue par les patients, fait suite à l’autorisation du médicament dans l’Union européenne depuis mi‑novembre.",
+        "Le ministère des Affaires étrangères a réaffirmé le 25 décembre que la France reste déterminée à accroître la pression sur la Russie afin de faire cesser ses actions hostiles, alors que la trêve de Noël entre Kiev et Moscou devait se terminer le soir même. La France suit de près les violations présumées de la trêve par les deux parties.",
+        "L’Élysée a annoncé le 23 décembre que le premier tour de l’élection présidentielle 2027 se tiendra le 11 avril et le second le 25 avril, avançant ainsi le scrutin d’une semaine pour éviter le chevauchement avec les manifestations du 1er‑mai. Cette décision intervient alors que le parti La France Insoumise dénonce un manque de communication du gouvernement suite à la révélation d’un projet d’attentat contre son siège.",
+        "La professeure Cindy Neuzillet, oncologue à l’hôpital Paul‑Brousse, a souligné que le Rasonque représente la première génération d’une nouvelle ère de traitements du cancer du pancréas, une maladie qui touche entre 16 000 et 17 000 personnes par an en France et cause environ 13 000 décès. Le médicament, qui ne guérit pas mais double la durée de survie moyenne de 6 mois et demi à 13 mois, pourrait être accessible à 6 000 patients."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier",
+          "language": "fr",
+          "published_at": "2026-12-25T10:15:43Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html",
+          "language": "fr",
+          "published_at": "2026-12-25T17:51:43Z"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo",
+          "language": "fr",
+          "published_at": "2026-12-25T14:24:54Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-une-avancee-majeure-souligne-une-oncologue_8344424.html",
+          "language": "fr",
+          "published_at": "2026-12-25T14:47:58Z"
+        }
+      ],
+      "word_count": 266,
+      "minutes": 2
+    },
+    {
+      "id": "5798ffb316a7d4072afc8a",
+      "category": "Royaume-Uni",
+      "title": "Imperial Brands envisage de quitter le FTSE 100 après une offre d’achat de 30 milliards de livres sterling",
+      "paragraphs": [
+        "Le conseil d'administration d'Imperial Brands, l'un des plus grands groupes de tabac du Royaume-Uni, a indiqué être \"envisageant\" d’accepter une offre d’achat de 30 milliards de livres sterling, soit 40 £ par action, présentée par un consortium américain et japonais. Cette proposition ferait d'Imperial la dernière grande société britannique à quitter le FTSE 100, après plusieurs rachats étrangers déjà survenus cette année. La décision finale doit être prise avant le 15 janvier, afin de laisser le temps aux négociations de se conclure.",
+        "Le projet de fusion vise à créer un acteur plus puissant capable de faire face à la baisse continue du nombre de fumeurs dans de nombreux pays et à la montée des alternatives comme les cigarettes électroniques et les sachets de nicotine. Le président du conseil, John Rishton, a précisé que le conseil avait longuement consulté ses actionnaires et était \"enclin à recommander\" l’opération, à condition que les critères de livrabilité et notamment le sort des quelque 25 000 salariés mondiaux d'Imperial soient satisfaits.",
+        "L’annonce a immédiatement fait grimper le cours de l’action d'Imperial d’environ 5 % et a suscité des commentaires d’experts financiers. Susannah Streeter, stratège en chef d’investissement chez Wealth Club, a souligné que la perte d’une entreprise aussi importante du marché boursier britannique constituerait \"un nouveau coup porté aux fortunes de Londres\" et accentuerait la tendance à l’exode des grandes sociétés cotées au Royaume‑Uni. Elle a rappelé que d’autres groupes, comme easyJet et Schroders, ont déjà été rachetés par des investisseurs étrangers, affaiblissant la capacité du FTSE à offrir des dividendes attractifs.",
+        "Pour les acquéreurs, le rachat offrirait un accès à de nouveaux marchés et à des profits destinés à financer le développement d’alternatives au tabac. Altria, présent uniquement aux États‑Unis, pourrait ainsi s’étendre à plus de 100 pays, dont l’Allemagne et la France, où la réduction du nombre de fumeurs est plus lente. Japan Tobacco, quant à lui, obtiendrait les activités nord‑américaines d'Imperial, compensant la perte de son important business en Russie. Certains analystes, comme Andrei Andon‑Ionita de Jefferies, estiment que les actionnaires soutiendront l’offre, même si d’autres restent prudents quant à l’acceptation finale."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+          "language": "en",
+          "published_at": "2026-12-24T15:28:06Z"
+        }
+      ],
+      "word_count": 350,
+      "minutes": 2
+    },
+    {
+      "id": "953a47d455f0b672edac54",
+      "category": "Monde musulman",
+      "title": "Bénédiction de Noël du pape : appel à l’humanité face aux crises en Ukraine, à Gaza et au Soudan",
+      "paragraphs": [
+        "Lors de la messe « Urbi et Orbi » du 25 décembre, le pape a rappelé que la naissance du Christ doit être un « appel à l’éveil » pour agir avec humanité. Il a décrit le monde comme plongé dans une obscurité croissante, alimentée par les conflits armés, la pauvreté et la solitude, et a souligné la souffrance des enfants en Ukraine, à Gaza et au Soudan.",
+        "En Ukraine, le pape a dénoncé le « froid et l’obscurité » que subissent les enfants, rappelant que le cesse‑feu de 48 heures prévu pour Noël était sur le point d’expirer, tandis que les pertes civiles augmentaient. Il a exhorté à une prise de conscience collective pour protéger les plus vulnérables.",
+        "À Gaza, il a pointé du doigt l’insuffisance de l’aide humanitaire, aggravée par les récentes pluies qui ont détérioré les conditions de vie déjà précaires, où plus d’un million et demi de personnes vivent sous des tentes ou des abris de fortune. Le pape a rappelé les frappes israéliennes qui ont fait au moins sept victimes palestiniennes cette semaine et le lourd bilan depuis le 7 octobre 2023.",
+        "Au Soudan, il a décrit la « faim et l’obscurité » qui frappent les enfants dans un pays déchiré par une guerre qualifiée par l’ONU de la plus grande crise humanitaire mondiale, avec des millions de personnes privées de nourriture et de médicaments. Le pape a insisté sur la nécessité d’une réponse internationale urgente.",
+        "Au-delà des conflits, le pape a mis en garde contre les dangers de l’intelligence artificielle et la domination d’une société motivée par la soif de profit plutôt que par la construction collective. Il a appelé à placer l’humanité au cœur du progrès technologique, rappelant que le véritable critère de développement doit rester la dignité humaine."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+          "language": "en",
+          "published_at": "2026-12-25T16:09:00Z"
+        },
+        {
+          "publisher": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+          "language": "en",
+          "published_at": "2026-12-25T14:29:32Z"
+        }
+      ],
+      "word_count": 296,
+      "minutes": 2
+    },
+    {
+      "id": "a131858b0444c4c4d4b330",
+      "category": "Science et technologie",
+      "title": "L’essor des faux journalistes générés par l’IA et ses limites pour le métier de journaliste",
+      "paragraphs": [
+        "Alors que l’intelligence artificielle transforme de nombreux secteurs, un phénomène se développe sur les réseaux sociaux: des avatars présentés comme des journalistes, créés à l’aide d’outils d’IA générative. Ces « faux journalistes » reproduisent les codes du reportage – micros, gilets « Presse », décors de studio – et cherchent surtout à attirer l’attention et à monétiser les vues, parfois en diffusant des informations partielles ou fictives.",
+        "Un compte francophone basé en République démocratique du Congo a publié pendant plusieurs semaines des dizaines de vidéos où ces avatars commentaient la situation sécuritaire de l’est du pays, citant des noms de localités et de protagonistes avant de basculer dans la fiction. Le contenu sensationnaliste a généré des centaines de milliers de vues, un chiffre notable pour un amateur mais modeste comparé aux audiences des médias traditionnels, tandis que de nombreux autres comptes se présentent comme des médias d’information malgré la partialité ou l’inexactitude de leurs propos.",
+        "Ces productions, qui reproduisent les codes du journalisme de terrain, risquent d’« invisibiliser » les journalistes réels, dont l’accès aux zones de conflit est souvent limité par des conditions dangereuses. En présentant des reportages spectaculaires sans vérification, elles peuvent éroder la crédibilité des médias traditionnels et semer le doute chez le public quant à la fiabilité des informations diffusées.",
+        "Parallèlement, l’IA est déjà intégrée dans les rédactions, mais son usage reste encadré par des règles déontologiques. En 2026, une start‑up américaine a lancé Channel 1, une chaîne prétendant offrir un journal entièrement généré par IA. Malgré une promotion sur X, la chaîne a utilisé des images et reportages empruntés à des médias comme France 24, sans partenariats solides, et n’a jamais trouvé son public, soulignant que l’IA ne peut pas remplacer le travail de terrain des reporters."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/podcasts/les-dessous-de-l-infox-la-chronique/20261225-l-intelligence-artificielle-va-t-elle-remplacer-les-journalistes",
+          "language": "fr",
+          "published_at": "2026-12-25T11:22:30Z"
+        }
+      ],
+      "word_count": 292,
+      "minutes": 2
+    },
+    {
+      "id": "25dfd70debc7b61b380e5a",
+      "category": "Maroc",
+      "title": "Maroc‑Israël : Yaïr Lapid présente le calendrier diplomatique 2027 et évoque le déploiement du contingent marocain à Gaza",
+      "paragraphs": [
+        "Le ministre israélien des Affaires étrangères, Yaïr Lapid, a tenu, le mercredi 23 décembre à Jérusalem, son premier briefing de presse depuis sa nomination, devant une délégation de journalistes marocains. Il a présenté le calendrier des prochaines échéances diplomatiques entre Rabat et Tel‑Aviv, incluant les étapes majeures prévues pour les relations bilatérales.",
+        "Parmi les jalons annoncés, l’ouverture officielle de l’ambassade d’Israël à Rabat est prévue pour août 2027, avec l’autorisation du nouveau bâtiment déjà délivrée il y a deux ou trois semaines. Le même échéancier prévoit l’inauguration du consulat israélien à Dakhla et la reprise des vols d’El Al vers Marrakech, deux fois par semaine depuis le 21 décembre 2023.",
+        "Sur le plan économique, les échanges commerciaux entre les deux pays ont progressé de 71 % depuis le début de 2026, atteignant un peu plus de 143 million de dollars (hors défense). Le ministre a souligné que ce volume reste modeste pour deux pays « intelligents », et a évoqué la possibilité d’un accord de libre‑échange ou d’autres projets, notamment dans le cadre du modèle I2U2 qui réunit Israël, l’Inde, les États‑Unis et les Émirats arabes unis.",
+        "Concernant la situation à Gaza, Yaïr Lapid a rappelé que le Maroc était le premier pays arabe à s’engager à envoyer des hommes dans la Force internationale de stabilisation (ISF). Le contingent marocain, formé au Maroc, devrait être opérationnel dans trois mois, sous condition du désarmement du Hamas, et s’inscrit dans la coopération technologique et énergétique du Forum du Néguev, qui réunit plusieurs pays dont le Maroc."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "TelQuel",
+          "url": "https://telquel.ma/instant-t/2026/12/25/maroc-israel-yair-lapid-devoile-le-calendrier-diplomatique-et-evoque-le-deploiement-a-gaza_2024726",
+          "language": "fr",
+          "published_at": "2026-12-25T13:37:46Z"
+        }
+      ],
+      "word_count": 254,
+      "minutes": 1
+    }
+  ]
+}
