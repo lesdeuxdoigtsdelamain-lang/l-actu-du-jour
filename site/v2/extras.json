@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T23:11:16.083129Z",
+  "updated_at": "2026-12-25T00:43:29.952135Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-25",
+      "event_date": "0800-12-25",
+      "lines": [
+        "Le 25 décembre 800, à Rome, Charlemagne est couronné empereur d'Occident par le pape Léon III.",
+        "Ce couronnement rétablit une dignité impériale en Occident, disparue depuis la déposition de Romulus Augustule en 476."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/25_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Charlemagne"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-23",
       "event_date": "2025-12-23",
@@ -72,28 +90,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Gaia_(satellite)"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-18",
-      "event_date": "1865-12-18",
-      "lines": [
-        "Le 18 décembre 1865, l'esclavage est aboli aux États‑Unis par la proclamation du XIIIe amendement.",
-        "Cette abolition met fin à l’esclavage qui avait perduré depuis 1619."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/18_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Esclavage_aux_%C3%89tats-Unis"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Treizi%C3%A8me_amendement_de_la_Constitution_des_%C3%89tats-Unis"
         }
       ]
     }
