@@ -2,11 +2,11 @@
   "schema_version": 1,
   "edition_id": "2026-12-25-fr-FR",
   "edition_date": "2026-12-25",
-  "generated_at": "2026-12-25T21:54:49.855298Z",
+  "generated_at": "2026-12-25T22:59:43.800304Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
-  "status": "partielle",
-  "minutes": 9,
+  "status": "complete",
+  "minutes": 10,
   "articles": [
     {
       "id": "france-tour-2026-12-25",
@@ -141,6 +141,34 @@
         }
       ],
       "word_count": 254,
+      "minutes": 1
+    },
+    {
+      "id": "e11b3113de2c764d99abd4",
+      "category": "Monde musulman",
+      "title": "Bénédiction de Noël du pape Léon XIV : prières pour Gaza, Ukraine et Soudan",
+      "paragraphs": [
+        "Lors de la bénédiction annuelle de Noël sur la place Saint‑Pierre, le pape Léon XIV a prié pour les victimes civiles à Gaza, au Soudan et en Ukraine, appelant à mettre fin aux « ténèbres de l'humanité ». Il a rappelé que l'Enfant Jésus naît dans l'obscurité pour éclairer le monde, soulignant la persistance de ces ténèbres.",
+        "Le message du pape s'inscrit dans un contexte de fragilité de la trêve de Noël en Ukraine, où les deux camps s'accusent mutuellement de violations et où la pause de 48 heures touche à sa fin. Cette situation reflète la difficulté à prolonger les pauses humanitaires déjà prévues sous l'égide des États‑Unis.",
+        "Avant de monter sur le balcon pour son homélie « Urbi et Orbi », Léon XIV avait exprimé l'espoir que la paix se répande sur toute la Terre lors de la messe du réveillon de Noël, réaffirmant son appel à la solidarité internationale.",
+        "Dans la même célébration, le pape a évoqué les défis croissants liés à l'intelligence artificielle, appelant à un progrès technologique plus humain et à une réflexion éthique face aux enjeux complexes et urgents que ces technologies posent."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/monde/20261225-le-pape-l%C3%A9on-xiv-prie-pour-gaza-l-ukraine-et-le-soudan-lors-de-sa-b%C3%A9n%C3%A9diction-de-no%C3%ABl",
+          "language": "fr",
+          "published_at": "2026-12-25T13:34:42Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html",
+          "language": "fr",
+          "published_at": "2026-12-25T12:14:03Z"
+        }
+      ],
+      "word_count": 189,
       "minutes": 1
     }
   ]
