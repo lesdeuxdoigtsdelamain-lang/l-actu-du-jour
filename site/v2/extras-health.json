@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T20:58:49.283892+00:00",
+  "checked_at": "2026-12-26T21:57:43.047938+00:00",
   "feeds": {
     "hespress-fr": {
       "ok": 9
@@ -7,20 +7,20 @@
     "france24": {
       "ok": 24
     },
-    "france24-france": {
-      "ok": 7
-    },
     "rfi": {
-      "ok": 23
-    },
-    "rfi-france": {
-      "ok": 7
+      "ok": 24
     },
     "franceinfo": {
       "ok": 22
     },
+    "rfi-france": {
+      "ok": 7
+    },
+    "france24-france": {
+      "ok": 7
+    },
     "telquel": {
-      "ok": 23
+      "ok": 22
     },
     "un-fr": {
       "error": "HTTP 404"
@@ -34,19 +34,17 @@
   "history_available": false,
   "history_attempted_for": "2026-12-27",
   "history_ai_usage": {
-    "calls": 1,
+    "calls": 0,
     "neurons": 0.0,
-    "groq_requests": 1,
-    "groq_tokens": 965,
-    "groq_prompt_tokens": 749,
-    "groq_completion_tokens": 216,
+    "groq_requests": 0,
+    "groq_tokens": 0,
+    "groq_prompt_tokens": 0,
+    "groq_completion_tokens": 0,
     "groq_usage_breakdown_complete": true,
-    "groq_usage_breakdown_calls": 1,
+    "groq_usage_breakdown_calls": 0,
     "groq_usage_breakdown_missing_calls": 0,
     "cloudflare_requests": 0,
-    "providers": [
-      "groq"
-    ],
+    "providers": [],
     "disabled_providers": [],
     "limits": {
       "writer_calls": 18,
@@ -55,12 +53,7 @@
       "cloudflare_calls": 4,
       "cloudflare_neurons": 3800
     },
-    "groq_rate_limits": {
-      "requests_limit_per_day": 100,
-      "requests_remaining_per_day": 81,
-      "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 3962
-    },
+    "groq_rate_limits": {},
     "diagnostics": []
   },
   "history_attempts": {
@@ -110,8 +103,8 @@
     }
   },
   "history_ready_date": "2026-12-27",
-  "history_ready_state": "generated",
+  "history_ready_state": "cached",
   "history_ready_available": true,
-  "history_ai_requests_this_run": 1,
+  "history_ai_requests_this_run": 0,
   "history_error": "ValueError"
 }

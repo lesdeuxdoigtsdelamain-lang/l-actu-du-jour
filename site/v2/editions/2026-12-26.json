@@ -2,11 +2,11 @@
   "schema_version": 1,
   "edition_id": "2026-12-26-fr-FR",
   "edition_date": "2026-12-26",
-  "generated_at": "2026-12-26T20:44:58.788219Z",
+  "generated_at": "2026-12-26T21:56:28.182331Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
-  "status": "partielle",
-  "minutes": 7,
+  "status": "complete",
+  "minutes": 9,
   "articles": [
     {
       "id": "16a2420a9dfeb0c91989ac",
@@ -124,6 +124,46 @@
       ],
       "word_count": 106,
       "minutes": 1
+    },
+    {
+      "id": "france-tour-2026-12-26",
+      "category": "France",
+      "title": "Tour de l’actu en France — 26 décembre 2026",
+      "paragraphs": [
+        "Dans l’émission \"Au micro\" de Pas 2 Quartier, Madou Soumare, infirmier en psychiatrie et auteur, explique comment les traumatismes familiaux se transmettent de génération en génération chez les personnes afrodescendantes, soulignant le poids du racisme et de l’héritage colonial sur la santé mentale. Il décrit également les mécanismes d’une éducation \"à la dure\" où la loyauté familiale empêche l’expression des émotions, ce qui alourdit le fardeau psychologique des enfants devenus adultes.",
+        "L’épidémie d’Ebola qui sévit en République démocratique du Congo a atteint un taux de létalité d’environ 50 %, avec 7 021 décès sur 13 946 cas confirmés depuis son déclenchement à la mi‑mai. La majorité des victimes se trouve dans les provinces de l’Ituri et du Nord‑Kivu, zones où de nombreux groupes armés sont actifs, tandis que l’OMS signale des progrès dans quatre provinces qui ont franchi le seuil de 42 jours sans nouveau cas, rappelant la nécessité de rester vigilant pour éviter une résurgence.",
+        "Joy Valentin, adolescente de 15 ans originaire de Bauzemont (Meurthe‑et‑Moselle), a disparu dans la nuit du 23 au 24 décembre. Les autorités ont ouvert une enquête en privilégiant d’abord une piste accidentelle, mais la famille signale l’absence de toute communication de la jeune fille. Le lieutenant‑colonel Pascal Kleck, commandant du groupement de gendarmerie local, a indiqué que la vidéosurveillance montre Joy quittant son domicile aux alentours de 3 heures du matin, et que les recherches se poursuivent.",
+        "Les astronautes canadiens Joshua Kutryk et le cosmonaute Anil Menon, membres de l’équipage de la Station spatiale internationale, effectueront une deuxième sortie extravéhiculaire le dimanche 27 décembre pour remplacer un circuit de refroidissement externe défaillant. Cette intervention fait suite à une première sortie la veille de Noël qui a rencontré des difficultés techniques. La NASA a confirmé que le système de refroidissement, essentiel pour éviter la surchauffe des équipements électroniques, fonctionne désormais normalement."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier-au-micro/20261226-sant%C3%A9-mentale-noire-briser-les-tabous",
+          "language": "fr",
+          "published_at": "2026-12-26T08:00:01Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html",
+          "language": "fr",
+          "published_at": "2026-12-26T19:18:49Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html",
+          "language": "fr",
+          "published_at": "2026-12-26T20:13:50Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sciences/astronomie/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-dimanche-pour-effectuer-une-reparation_8345072.html",
+          "language": "fr",
+          "published_at": "2026-12-26T14:00:24Z"
+        }
+      ],
+      "word_count": 306,
+      "minutes": 2
     }
   ]
 }
