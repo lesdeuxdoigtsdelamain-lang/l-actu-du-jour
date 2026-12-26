@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:01:06.712043Z",
+  "updated_at": "2026-12-26T00:15:44.909626Z",
   "hadiths": [
+    {
+      "id": "hadith-leading-to-good",
+      "arabic": "مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ.",
+      "narrator_ar": "أبو مسعود",
+      "reference_ar": "رواه مسلم.",
+      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
+      "translation_fr": "Celui qui indique un bien obtient une récompense semblable à celle de celui qui l'accomplit.",
+      "explanation_fr": "Ibn Bâz explique qu’orienter quelqu’un vers une bonne action permet de recevoir une récompense comparable à celle de la personne qui la réalise. Il donne des exemples de conseils qui conduisent à mieux traiter ses parents, à préserver la prière ou à abandonner une mauvaise habitude.\n\nCe mérite concerne les savants et les étudiants, mais aussi tout croyant qui guide vers un bien. Le commentaire insiste sur des paroles bénéfiques et une manière convenable de conseiller. Transmettre un enseignement utile peut ainsi avoir des effets durables : celui qui en profite peut, à son tour, l’appliquer et le faire connaître.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/2736/436-من-حديث-من-دعا-الى-هدى-كان-له-من-الاجر-مثل-اجور-من-تبعه",
+          "language": "ar"
+        },
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/154/4--من-حديث-لا-يحل-لمسلم-ان-يهجر-اخاه-فوق-ثلاث-ليال",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-26"
+    },
     {
       "id": "hadith-no-hurtful-whispers",
       "arabic": "إِذَا كُنْتُمْ ثَلَاثَةً فَلَا يَتَنَاجَى اثْنَانِ دُونَ الْآخَرِ، حَتَّى تَخْتَلِطُوا بِالنَّاسِ؛ مِنْ أَجْلِ أَنَّ ذَلِكَ يُحْزِنُهُ.",
@@ -115,30 +139,6 @@
         }
       ],
       "edition_date": "2026-12-20"
-    },
-    {
-      "id": "hadith-make-things-easy",
-      "arabic": "يَسِّرُوا وَلا تُعَسِّروا، وَبَشِّرُوا وَلا تُنَفِّرُوا",
-      "narrator_ar": "أنس",
-      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
-      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
-      "translation_fr": "Facilitez les choses et ne les rendez pas difficiles. Annoncez de bonnes nouvelles et ne repoussez pas les gens.",
-      "explanation_fr": "Ibn Bâz explique que l’enseignement demande des paroles claires, adaptées à la compréhension des personnes, avec humilité et patience. La rudesse peut éloigner de la vérité celui que l’on souhaite aider. Le savant ou l’étudiant remercie Allah pour ce qu’il a appris et transmet sans se croire supérieur aux autres.\n\nIl cite notamment le cas d’un homme qui avait parlé pendant la prière : le Prophète ﷺ lui expliqua calmement ce qui convenait à cette adoration. La correction conservait toute sa clarté, tout en évitant l’insulte et l’humiliation. Le hadith encourage cette manière d’instruire et de rendre le bien accessible.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/fatwas/2969/حكم-الجفاء-والعنف-في-دعوة-الناس",
-          "language": "ar"
-        },
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/2540/217-من-حديث-ان-الله-رفيق-يحب-الرفق-ويعطي-على-الرفق-ما-لا-يعطي-على-العنف",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-19"
     }
   ]
 }

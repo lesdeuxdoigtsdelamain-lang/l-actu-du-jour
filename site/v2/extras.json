@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:00:59.056784Z",
+  "updated_at": "2026-12-26T00:15:38.859472Z",
   "alerts": [],
   "history": [
     {
@@ -72,24 +72,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Macao"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-19",
-      "event_date": "2013-12-19",
-      "lines": [
-        "Gaia, satellite européen, est lancé le 19 décembre 2013 depuis la base de Kourou en Guyane.",
-        "Ce lancement a conduit à la prolongation de la mission jusqu’au 15 janvier 2025, avec un catalogue scientifique prévu fin 2030."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/19_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Gaia_(satellite)"
         }
       ]
     }
