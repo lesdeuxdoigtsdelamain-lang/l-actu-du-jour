@@ -1,22 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T23:11:16.083129Z",
+  "updated_at": "2026-12-26T20:58:49.283892Z",
   "history": [
     {
-      "edition_date": "2026-12-25",
-      "event_date": "0800-12-25",
+      "edition_date": "2026-12-27",
+      "event_date": "2024-12-27",
       "lines": [
-        "Le 25 décembre 800, à Rome, Charlemagne est couronné empereur d'Occident par le pape Léon III.",
-        "Ce couronnement rétablit une dignité impériale en Occident, disparue depuis la déposition de Romulus Augustule en 476."
+        "Le 27 décembre 2024, les députés sud‑coréens ont voté la destitution du président par intérim Han Duck‑soo, deux semaines après la destitution du président Yoon Suk‑yeol.",
+        "Choi Sang‑mok, vice‑Premier ministre et ministre de l’Économie et des Finances, est alors devenu président et Premier ministre par intérim."
       ],
       "sources": [
         {
           "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/25_décembre"
+          "url": "https://fr.wikipedia.org/wiki/27_décembre"
         },
         {
           "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Charlemagne"
+          "url": "https://fr.wikipedia.org/wiki/Han_Duck-soo"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Choi_Sang-mok"
         }
       ]
     }

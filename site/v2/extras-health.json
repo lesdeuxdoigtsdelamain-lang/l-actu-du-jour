@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-26T18:19:51.657858+00:00",
+  "checked_at": "2026-12-26T20:58:49.283892+00:00",
   "feeds": {
     "hespress-fr": {
       "ok": 9
     },
-    "rfi-france": {
-      "ok": 7
-    },
-    "rfi": {
-      "ok": 22
-    },
-    "franceinfo": {
-      "ok": 22
+    "france24": {
+      "ok": 24
     },
     "france24-france": {
       "ok": 7
     },
-    "france24": {
-      "ok": 24
+    "rfi": {
+      "ok": 23
+    },
+    "rfi-france": {
+      "ok": 7
+    },
+    "franceinfo": {
+      "ok": 22
     },
     "telquel": {
       "ok": 23
@@ -28,23 +28,25 @@
   },
   "alerts_state": "checked",
   "history_date": "2026-12-26",
-  "history_state": "awaiting_prepared",
+  "history_state": "unavailable",
   "alert_count": 0,
   "alert_memory": [],
   "history_available": false,
-  "history_attempted_for": "2026-12-25",
+  "history_attempted_for": "2026-12-27",
   "history_ai_usage": {
-    "calls": 0,
+    "calls": 1,
     "neurons": 0.0,
-    "groq_requests": 0,
-    "groq_tokens": 0,
-    "groq_prompt_tokens": 0,
-    "groq_completion_tokens": 0,
+    "groq_requests": 1,
+    "groq_tokens": 965,
+    "groq_prompt_tokens": 749,
+    "groq_completion_tokens": 216,
     "groq_usage_breakdown_complete": true,
-    "groq_usage_breakdown_calls": 0,
+    "groq_usage_breakdown_calls": 1,
     "groq_usage_breakdown_missing_calls": 0,
     "cloudflare_requests": 0,
-    "providers": [],
+    "providers": [
+      "groq"
+    ],
     "disabled_providers": [],
     "limits": {
       "writer_calls": 18,
@@ -53,7 +55,12 @@
       "cloudflare_calls": 4,
       "cloudflare_neurons": 3800
     },
-    "groq_rate_limits": {},
+    "groq_rate_limits": {
+      "requests_limit_per_day": 100,
+      "requests_remaining_per_day": 81,
+      "tokens_limit_per_minute": 8000,
+      "tokens_remaining_per_minute": 3962
+    },
     "diagnostics": []
   },
   "history_attempts": {
@@ -94,11 +101,17 @@
       "retryable": false,
       "state": "generated",
       "attempted_at": "2026-12-24T22:10:14.241463+00:00"
+    },
+    "2026-12-27": {
+      "count": 1,
+      "retryable": false,
+      "state": "generated",
+      "attempted_at": "2026-12-26T20:58:49.283892+00:00"
     }
   },
-  "history_ready_date": "2026-12-26",
-  "history_ready_state": "unavailable",
-  "history_ready_available": false,
-  "history_ai_requests_this_run": 0,
-  "history_ready_error": "ValueError"
+  "history_ready_date": "2026-12-27",
+  "history_ready_state": "generated",
+  "history_ready_available": true,
+  "history_ai_requests_this_run": 1,
+  "history_error": "ValueError"
 }
