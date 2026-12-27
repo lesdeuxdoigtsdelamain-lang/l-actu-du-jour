@@ -1,70 +1,4 @@
 {
-  "2026-12-20": [
-    {
-      "id": "9f33b0e3d7e387f0994fbd",
-      "title": "Le ministre de l'Intérieur, Laurent Nuñez, a indiqué que la décision concernant le calendrier de l'élection présidentielle sera prise dans les prochains jours.",
-      "category": "France",
-      "paragraphs": [
-        "Le ministre de l'Intérieur, Laurent Nuñez, a indiqué que la décision concernant le calendrier de l'élection présidentielle sera prise dans les prochains jours. Actuellement, le premier tour est prévu le 18 avril et le second le 2 mai, mais une majorité de partis politiques réclame d’avancer les scrutins aux 11 et 25 avril. Après des consultations menées mardi, Nuñez a rendu compte de ces demandes au président Emmanuel Macron, qui doit statuer rapidement."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/elections/la-decision-de-changer-les-dates-de-la-presidentielle-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_8337624.html",
-          "language": "fr",
-          "published_at": "2026-12-20T14:40:05+00:00"
-        }
-      ]
-    },
-    {
-      "id": "4bd3cb72f81bf71a35a292",
-      "title": "Le projet de « taxe lapin », évoqué lors de l'adoption du budget de la Sécurité sociale le 18 décembre, viserait à sanctionner les patients qui ne se présentent pas à un",
-      "category": "France",
-      "paragraphs": [
-        "Le projet de « taxe lapin », évoqué lors de l'adoption du budget de la Sécurité sociale le 18 décembre, viserait à sanctionner les patients qui ne se présentent pas à un rendez‑vous médical sans prévenir. Selon le texte, la pénalité pourrait varier de 5 euros à la totalité du montant de la consultation. Cette mesure, présentée comme un moyen d’inciter les usagers à annuler leurs créneaux, suscite des réactions mitigées parmi les patients."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html",
-          "language": "fr",
-          "published_at": "2026-12-20T15:19:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "987b6eb3e36b4591e7ce8e",
-      "title": "L’équipe de France de handball a remporté le titre européen en battant l’Allemagne 28‑18 lors de la finale à Katowice, en Pologne.",
-      "category": "France",
-      "paragraphs": [
-        "L’équipe de France de handball a remporté le titre européen en battant l’Allemagne 28‑18 lors de la finale à Katowice, en Pologne. Après une demi‑finale dramatique contre la Norvège (33‑32 en prolongation), les Bleues ont affiché une concentration exceptionnelle dès le départ, avec une performance remarquable de la gardienne Laura Glauser, qui a contribué à un deuxième sacre depuis 2018."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-sacree-championne-d-europe-de-handball-apres-un-recital-contre-l-allemagne-en-finale_8337648.html",
-          "language": "fr",
-          "published_at": "2026-12-20T18:52:23+00:00"
-        }
-      ]
-    },
-    {
-      "id": "32834b8fce2b450a30a229",
-      "title": "En 32e de finale de la Coupe de France, plusieurs clubs amateurs ont créé la surprise, notamment l’US Marseille Endoume Catalans, qui a éliminé Bourg‑en‑Bresse (Ligue 3) grâce à",
-      "category": "France",
-      "paragraphs": [
-        "En 32e de finale de la Coupe de France, plusieurs clubs amateurs ont créé la surprise, notamment l’US Marseille Endoume Catalans, qui a éliminé Bourg‑en‑Bresse (Ligue 3) grâce à un but d’Alexandre Mangoni. Cette victoire permet à l’équipe du 7e arrondissement de Marseille d’affronter l’Olympique Lyonnais en seizièmes de finale, tandis que les clubs de Ligue 1 restent majoritairement qualifiés."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/coupe-de-france-sochaux-cree-la-surprise-en-eliminant-le-paris-fc-l-ol-s-en-sort-aux-tirs-au-but-contre-nancy-l-om-et-rennes-en-promenade_8337600.html",
-          "language": "fr",
-          "published_at": "2026-12-20T19:58:48+00:00"
-        }
-      ]
-    }
-  ],
   "2026-12-21": [
     {
       "id": "bba9dc57cf8fb7e4b245c5",
@@ -392,6 +326,72 @@
           "url": "https://www.franceinfo.fr/sciences/astronomie/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-dimanche-pour-effectuer-une-reparation_8345072.html",
           "language": "fr",
           "published_at": "2026-12-26T14:00:24+00:00"
+        }
+      ]
+    }
+  ],
+  "2026-12-27": [
+    {
+      "id": "15b3c5bc84e508ba5c77aa",
+      "title": "Mistral AI a confirmé avoir été victime d’une cyberattaque en novembre 2026.",
+      "category": "France",
+      "paragraphs": [
+        "Mistral AI a confirmé avoir été victime d’une cyberattaque en novembre 2026. L’incident a concerné uniquement les espaces de travail « sandbox » créés les 3 et 4 novembre et actifs au moment de l’attaque, utilisés par Vibe Code et Vibe Work, ce qui représente une part très mineure de son infrastructure. L’accès non autorisé a été contenu en quelques heures, les identifiants volés ont été révoqués et les environnements concernés mis hors service. Tous les clients concernés ont reçu un courriel les invitant à révoquer et remplacer tout identifiant ou secret stocké dans ces environnements et à surveiller toute activité inhabituelle."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
+          "language": "fr",
+          "published_at": "2026-12-27T17:10:16+00:00"
+        }
+      ]
+    },
+    {
+      "id": "373e6f9ae2bea59103a02f",
+      "title": "La porte‑parole du Samu‑Urgences de France, Agnès Ricard‑Hibon, a dénoncé le manque de lits d’hospitalisation alors que les urgences sont sous pression à cause d’une triple",
+      "category": "France",
+      "paragraphs": [
+        "La porte‑parole du Samu‑Urgences de France, Agnès Ricard‑Hibon, a dénoncé le manque de lits d’hospitalisation alors que les urgences sont sous pression à cause d’une triple épidémie de grippe, bronchiolite et Covid. Elle a souligné que les patients en détresse respiratoire ou en décompensation de pathologies chroniques ne trouvent plus de place pour être hospitalisés, ce qui bloque les salles d’examen et empêche l’accueil de nouveaux patients, rendant la situation « très tendue » dans les structures d’urgence."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/hopital/ca-reste-tres-tendu-dans-les-hopitaux-constate-samu-urgences-de-france-qui-attend-toujours-des-mesures-de-la-part-du-gouvernement_8345873.html",
+          "language": "fr",
+          "published_at": "2026-12-27T10:03:43+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0853a53aea2616d2051ce3",
+      "title": "France 24 a rappelé dix bonnes nouvelles qui ont apporté de la joie en 2026, parmi lesquelles un spectacle astronomique rare: le 12 août, une éclipse solaire totale a obscurci le",
+      "category": "France",
+      "paragraphs": [
+        "France 24 a rappelé dix bonnes nouvelles qui ont apporté de la joie en 2026, parmi lesquelles un spectacle astronomique rare: le 12 août, une éclipse solaire totale a obscurci le Soleil au-dessus de l’Espagne et à plus de 90 % du territoire français, plongeant le continent dans la pénombre pendant près de deux minutes, un phénomène qui ne s’était pas produit depuis 27 ans en Europe."
+      ],
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/france/20261227-dix-bonnes-nouvelles-nous-ont-apport%C3%A9-joie-en-2026-retro",
+          "language": "fr",
+          "published_at": "2026-12-27T08:37:50+00:00"
+        }
+      ]
+    },
+    {
+      "id": "de463c1e04cdd0d7f401c3",
+      "title": "Une adolescente de 15 ans, Joy Valentin, a disparu la veille de Noël en Meurthe‑et‑Moselle.",
+      "category": "France",
+      "paragraphs": [
+        "Une adolescente de 15 ans, Joy Valentin, a disparu la veille de Noël en Meurthe‑et‑Moselle. Les autorités ont lancé un important dispositif de recherche, incluant le vidage partiel du canal de Bauzemont où ont été retrouvés sa trottinette et son téléphone. Un hélicoptère de la gendarmerie, équipé de caméras thermiques, survole le canal pour quadriller le secteur et repérer d’éventuels indices, comme le montre l’adjudante Anaïs, mécanicienne de bord de la section aérienne de la gendarmerie de Metz."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-15-ans-le-canal-de-bauzemont-partiellement-vide-pour-retrouver-l-adolescente_8346296.html",
+          "language": "fr",
+          "published_at": "2026-12-27T19:48:06+00:00"
         }
       ]
     }

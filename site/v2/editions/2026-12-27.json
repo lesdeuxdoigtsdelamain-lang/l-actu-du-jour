@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-27-fr-FR",
+  "edition_date": "2026-12-27",
+  "generated_at": "2026-12-27T21:21:18.099765Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "complete",
+  "minutes": 8,
+  "articles": [
+    {
+      "id": "france-tour-2026-12-27",
+      "category": "France",
+      "title": "Tour de l’actu en France — 27 décembre 2026",
+      "paragraphs": [
+        "Mistral AI a confirmé avoir été victime d’une cyberattaque en novembre 2026. L’incident a concerné uniquement les espaces de travail « sandbox » créés les 3 et 4 novembre et actifs au moment de l’attaque, utilisés par Vibe Code et Vibe Work, ce qui représente une part très mineure de son infrastructure. L’accès non autorisé a été contenu en quelques heures, les identifiants volés ont été révoqués et les environnements concernés mis hors service. Tous les clients concernés ont reçu un courriel les invitant à révoquer et remplacer tout identifiant ou secret stocké dans ces environnements et à surveiller toute activité inhabituelle.",
+        "La porte‑parole du Samu‑Urgences de France, Agnès Ricard‑Hibon, a dénoncé le manque de lits d’hospitalisation alors que les urgences sont sous pression à cause d’une triple épidémie de grippe, bronchiolite et Covid. Elle a souligné que les patients en détresse respiratoire ou en décompensation de pathologies chroniques ne trouvent plus de place pour être hospitalisés, ce qui bloque les salles d’examen et empêche l’accueil de nouveaux patients, rendant la situation « très tendue » dans les structures d’urgence.",
+        "France 24 a rappelé dix bonnes nouvelles qui ont apporté de la joie en 2026, parmi lesquelles un spectacle astronomique rare: le 12 août, une éclipse solaire totale a obscurci le Soleil au-dessus de l’Espagne et à plus de 90 % du territoire français, plongeant le continent dans la pénombre pendant près de deux minutes, un phénomène qui ne s’était pas produit depuis 27 ans en Europe.",
+        "Une adolescente de 15 ans, Joy Valentin, a disparu la veille de Noël en Meurthe‑et‑Moselle. Les autorités ont lancé un important dispositif de recherche, incluant le vidage partiel du canal de Bauzemont où ont été retrouvés sa trottinette et son téléphone. Un hélicoptère de la gendarmerie, équipé de caméras thermiques, survole le canal pour quadriller le secteur et repérer d’éventuels indices, comme le montre l’adjudante Anaïs, mécanicienne de bord de la section aérienne de la gendarmerie de Metz."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
+          "language": "fr",
+          "published_at": "2026-12-27T17:10:16Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/hopital/ca-reste-tres-tendu-dans-les-hopitaux-constate-samu-urgences-de-france-qui-attend-toujours-des-mesures-de-la-part-du-gouvernement_8345873.html",
+          "language": "fr",
+          "published_at": "2026-12-27T10:03:43Z"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/france/20261227-dix-bonnes-nouvelles-nous-ont-apport%C3%A9-joie-en-2026-retro",
+          "language": "fr",
+          "published_at": "2026-12-27T08:37:50Z"
+        },
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-15-ans-le-canal-de-bauzemont-partiellement-vide-pour-retrouver-l-adolescente_8346296.html",
+          "language": "fr",
+          "published_at": "2026-12-27T19:48:06Z"
+        }
+      ],
+      "word_count": 325,
+      "minutes": 2
+    },
+    {
+      "id": "981caa5b1982479013a528",
+      "category": "Royaume-Uni",
+      "title": "Avertissement de perturbations majeures sur les lignes ferroviaires du nord de l'Angleterre et vers l'Écosse le 27 décembre",
+      "paragraphs": [
+        "Les autorités ferroviaires ont alerté d'une « perturbation sévère » sur les principaux axes du nord de l'Angleterre et vers l'Écosse le dimanche 27 décembre. National Rail et London North Eastern Railway (LNER) ont recommandé d'éviter de voyager, précisant que les services qui circuleront seront « extrêmement bondés ».",
+        "Cette situation résulte d'un cumul de difficultés: pénurie de personnel, travaux d'ingénierie et actions syndicales. Le manque d'équipages, notamment le dimanche, ainsi que les travaux de maintenance sur le réseau, aggravent la capacité à assurer les horaires habituels.",
+        "LNER a indiqué que son horaire complet serait maintenu, mais que la réduction des services d'autres opérateurs entraînerait un afflux de passagers bien supérieur aux prévisions. Les billets vendus pour le 27 décembre restent valables jusqu'au 30 décembre, tandis que de nombreuses réservations affichent « train complet », reflétant la saturation des trains entre Londres et Édimbourg.",
+        "Le groupe Rail Delivery Group a présenté ses excuses pour les désagréments et a réitéré l'appel à éviter les déplacements non indispensables. Les voyageurs sont invités à vérifier leur itinéraire sur le site NationalRail.co.uk ou auprès de leur opérateur avant de se rendre en gare."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+          "language": "en",
+          "published_at": "2026-12-27T19:16:26Z"
+        }
+      ],
+      "word_count": 189,
+      "minutes": 1
+    },
+    {
+      "id": "fc83d42e544f51e436f1a0",
+      "category": "Monde",
+      "title": "Attaque aérienne russe à Kiev le 27 décembre 2026, un mort, et riposte ukrainienne en territoire russe",
+      "paragraphs": [
+        "Dimanche 27 décembre, une frappe aérienne russe a touché un immeuble résidentiel de la capitale ukrainienne, tuant une personne et en blessant une autre, selon les autorités municipales de Kiev. Le maire Vitali Klitschko a confirmé la découverte du corps et d’une victime blessée, soulignant que ce type d’attaque devient de plus en plus fréquent depuis la fin du cessez‑le‑feu de Noël.",
+        "En réponse, l’Ukraine a lancé, la nuit précédente, ses propres missiles balistiques contre l’usine Elektrodetal, située dans l’oblast de Briansk en Russie, qui fabrique des composants électroniques destinés aux missiles Iskander et Kinjal. Le président Volodymyr Zelensky a indiqué que les missiles ukrainiens de modèles FP‑5, Neptune, Sapsan et FP‑7 ont permis de frapper la cible, marquant la première fois que les forces ukrainiennes réussissent à atteindre une installation en territoire russe uniquement avec des capacités balistiques de fabrication nationale.",
+        "Ces deux épisodes s’inscrivent dans une escalade continue des hostilités depuis la suspension du cessez‑le‑feu de Noël, période pendant laquelle les combats s’étaient nettement réduits malgré quelques violations. Les frappes réciproques, tant sur le sol ukrainien que russe, illustrent la recrudescence des attaques aériennes et balistiques, augmentant les risques pour les civils et les infrastructures civiles dans les deux pays."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
+          "language": "fr",
+          "published_at": "2026-12-27T21:16:33Z"
+        }
+      ],
+      "word_count": 202,
+      "minutes": 1
+    },
+    {
+      "id": "829fec836ab9a258e292af",
+      "category": "Maroc",
+      "title": "Un rapport secret révèle d’importantes lacunes de l’armée américaine dans la préparation d’une guerre contre l’Iran",
+      "paragraphs": [
+        "Un rapport militaire confidentiel élaboré par des officiers américains, relayé par le New York Times et publié par le site Hespress, indique que l’Armée de l’air des États‑Unis présente des déficiences majeures en matière de planification, de préparation opérationnelle et d’estimation des besoins matériels pour un conflit avec l’Iran. Le document, de 80 pages, décrit des échecs dans la définition des objectifs, la sécurisation des communications et la prévision des ressources nécessaires dès les premières semaines d’affrontement.",
+        "Selon le même rapport, les responsables américains auraient sous‑estimé de façon drastique la quantité d’armement requise pour mener des frappes de grande ampleur, créant ainsi un écart entre les ambitions opérationnelles et les capacités réelles. Cette sous‑évaluation aurait entraîné une consommation rapide des stocks, dont le réapprovisionnement pourrait prendre entre cinq et dix ans, compromettant la capacité de Washington à répondre à d’autres menaces, notamment la Chine.",
+        "Le texte met en garde contre la vulnérabilité stratégique que ces lacunes engendrent. Les analystes cités soulignent que les problèmes identifiés lors du conflit hypothétique avec l’Iran pourraient se transformer en points faibles majeurs si aucune mesure corrective n’est prise, affectant la capacité de l’État‑major à soutenir des opérations militaires étendues et à gérer les exigences logistiques d’un adversaire doté de capacités importantes.",
+        "Enfin, le rapport élargit son analyse aux implications plus larges pour la politique de défense américaine. Il questionne la capacité des États‑Unis à maintenir une posture de dissuasion efficace face à la Chine, compte tenu de l’érosion de leurs réserves d’armement et de la lenteur prévue pour reconstituer leurs stocks, ce qui pourrait influer sur les décisions stratégiques futures et les priorités budgétaires."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Hespress",
+          "url": "https://www.hespress.com/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%b9%d8%b3%d9%83%d8%b1%d9%8a-%d8%b3%d8%b1%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%a3%d8%a8%d8%b1%d8%b2-%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d8%a7-1862559.html",
+          "language": "ar",
+          "published_at": "2026-12-27T20:00:39Z"
+        }
+      ],
+      "word_count": 270,
+      "minutes": 2
+    },
+    {
+      "id": "fb3af53156a14dd940f923",
+      "category": "Monde musulman",
+      "title": "Le Premier ministre irakien promet de soumettre les factions armées au contrôle de l’État",
+      "paragraphs": [
+        "Ali al‑Zaidi, devenu Premier ministre de l’Irak en mai, a annoncé qu’il mettrait fin aux activités des groupes armés opérant hors du cadre étatique dans un délai de six mois, en les intégrant sous l’autorité du gouvernement. Cette promesse s’inscrit dans le cadre d’une campagne ciblée contre le groupe Kataib Hezbollah, aligné sur l’Iran, qui représente l’une des principales forces armées non étatiques du pays.",
+        "Des analystes, dont Ahmed Rushdi, président de la House of Iraqi Expertise Foundation, soulignent que cet objectif est très ambitieux dans un État marqué par des décennies de conflits et d’occupations étrangères. Ils évoquent les difficultés liées à la fragmentation politique, à l’influence persistante de milices soutenues par l’Iran et à la méfiance de la population envers les forces gouvernementales, ce qui pourrait compliquer la mise en œuvre du plan du Premier ministre."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control",
+          "language": "en",
+          "published_at": "2026-12-27T19:53:49Z"
+        }
+      ],
+      "word_count": 138,
+      "minutes": 1
+    },
+    {
+      "id": "6900fbd72743451d0aa970",
+      "category": "Santé",
+      "title": "Attaques contre les structures de santé à Beni et leurs conséquences sur la riposte contre Ebola",
+      "paragraphs": [
+        "Le samedi 26 décembre, le centre hospitalier Sainte‑Joséphine‑Bakhita de Beni a été pris d’assaut: un feu a été allumé à l’intérieur et du matériel a été détruit. La police a interpellé sept jeunes à la suite de cet incident, qui s’est produit après des manifestations dans le quartier Butsili, déclenchées par la mort d’un jeune la veille au centre de traitement d’Ebola.",
+        "Selon Kakule Sabuni Joseph, président de la société civile locale, quatre structures sanitaires ont été attaquées en trois mois dans la commune de Mulekera. Cette vague de violences, selon lui, met en péril la riposte contre Ebola: les patients ont fui, les activités sanitaires sont suspendues et le suivi des contacts à haut risque devient impossible, augmentant ainsi le risque de nouvelles contaminations.",
+        "Omar Kalisya, président de la société civile Forces vives du territoire de Beni, souligne que la méfiance envers les équipes de soins doit être combattue en rétablissant le dialogue avec les leaders communautaires et en écoutant les critiques légitimes sur la prise en charge. Kakule Sabuni Joseph réclame que les auteurs de la dernière attaque soient traduits en justice, le motif n’étant pas encore établi."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola",
+          "language": "fr",
+          "published_at": "2026-12-27T16:07:59Z"
+        }
+      ],
+      "word_count": 190,
+      "minutes": 1
+    }
+  ]
+}

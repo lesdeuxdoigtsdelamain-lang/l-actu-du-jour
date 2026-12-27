@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T21:57:43.047938Z",
+  "updated_at": "2026-12-27T21:32:54.554286Z",
   "history": [
     {
       "edition_date": "2026-12-27",
@@ -21,6 +21,24 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Choi_Sang-mok"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-12-28",
+      "event_date": "1968-12-28",
+      "lines": [
+        "Le 28 décembre 1968, la France et l'Algérie signent l'Accord franco‑algérien qui règle la circulation, l'emploi et le séjour des ressortissants algériens en France.",
+        "Cet accord encadre les droits des Algériens et de leurs familles sur le territoire français."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/28_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Accord_franco-alg%C3%A9rien"
         }
       ]
     }
