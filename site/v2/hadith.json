@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T22:09:06.763248Z",
+  "updated_at": "2026-12-27T01:42:08.585649Z",
   "hadiths": [
+    {
+      "id": "hadith-avoid-suspicion",
+      "arabic": "إِيَّاكُمْ والظَّنَّ؛ فَإِنَّ الظَّنَّ أَكْذَبُ الْحَدِيثِ.",
+      "narrator_ar": "أبو هريرة",
+      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
+      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
+      "translation_fr": "Gardez-vous des soupçons, car le soupçon est la plus mensongère des paroles.",
+      "explanation_fr": "Ibn Bâz rattache ce hadith au bon comportement et à la bonne opinion d’autrui. Lorsqu’une parole ou une attitude peut recevoir une interprétation convenable, il invite à ne pas lui attribuer aussitôt une mauvaise intention. Une simple supposition ne suffit donc pas à condamner la personne.\n\nLe commentaire distingue ce soupçon sans fondement des situations où des éléments clairs apparaissent. Il encourage à préserver une lecture bienveillante tant que rien ne justifie le contraire. Cette retenue demande de surveiller ses jugements intérieurs, afin de ne pas prêter injustement du mal à son frère.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/160/10--من-حديث-عليكم-بالصدق-فان-الصدق-يهدي",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-27"
+    },
     {
       "id": "hadith-leading-to-good",
       "arabic": "مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ.",
@@ -121,24 +139,6 @@
         }
       ],
       "edition_date": "2026-12-21"
-    },
-    {
-      "id": "hadith-master-anger",
-      "arabic": "لَيس الشَّديدُ بِالصُّرعَةِ، إِنَّما الشَّديدُ الَّذِي يَملِكُ نفسَهُ عِندَ الغضبِ",
-      "narrator_ar": "أبو هريرة",
-      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
-      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
-      "translation_fr": "Le fort n'est pas celui qui terrasse les autres dans la lutte ; le fort est celui qui se maîtrise au moment de la colère.",
-      "explanation_fr": "Ibn Bâz relie ce hadith à la patience, au pardon et à la maîtrise de soi. La force évoquée apparaît au moment où la colère pourrait entraîner une réaction précipitée. Le commentaire encourage à retenir l’envie de punir immédiatement et à considérer le bien que la patience peut apporter.\n\nIl rappelle l’attitude du Prophète ﷺ envers un homme qui avait tiré brutalement son manteau : il lui répondit avec indulgence et ordonna qu’on lui donne une aide. Cette conduite sert d’exemple pour conseiller et enseigner. Ibn Bâz précise aussi que le pardon est recommandé : une personne conserve la possibilité de demander le respect de son droit.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/2543/220-من-حديث-كنت-امشي-مع-رسول-الله-صلى-الله-عليه-وسلم-وعليه-برد-نجراني-غليظ-الحاشية",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-20"
     }
   ]
 }

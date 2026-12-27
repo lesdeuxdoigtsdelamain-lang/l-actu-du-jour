@@ -1,8 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T22:09:00.970534Z",
+  "updated_at": "2026-12-27T01:42:02.832192Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-27",
+      "event_date": "2024-12-27",
+      "lines": [
+        "Le 27 décembre 2024, les députés sud‑coréens ont voté la destitution du président par intérim Han Duck‑soo, deux semaines après la destitution du président Yoon Suk‑yeol.",
+        "Choi Sang‑mok, vice‑Premier ministre et ministre de l’Économie et des Finances, est alors devenu président et Premier ministre par intérim."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/27_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Han_Duck-soo"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Choi_Sang-mok"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-25",
       "event_date": "0800-12-25",
@@ -54,24 +76,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Marjorie_Courtenay-Latimer"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-20",
-      "event_date": "1999-12-20",
-      "lines": [
-        "Le 20 décembre 1999, la région administrative spéciale de Macao est établie, le territoire étant rétrocédé par le Portugal à la Chine.",
-        "Macao devient alors une région administrative spéciale de la République populaire de Chine."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/20_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Macao"
         }
       ]
     }
