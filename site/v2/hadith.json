@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T23:20:13.249779Z",
+  "updated_at": "2026-12-28T02:59:23.803531Z",
   "hadiths": [
+    {
+      "id": "hadith-respect-others-seat",
+      "arabic": "لَا يُقِيمُ الرَّجُلُ الرَّجُلَ مِنْ مَجْلِسِهِ ثم يَجْلِسُ فِيهِ، ولَكِنْ تَفَسَّحُوا وتَوَسَّعُوا.",
+      "narrator_ar": "عبدالله بن عمر",
+      "reference_ar": "رواه البخاري ومسلم (متفق عليه).",
+      "authenticity_fr": "Authentique (sahih) — rapporté par al-Bukhârî et Muslim.",
+      "translation_fr": "Qu'un homme ne fasse pas lever un autre de sa place pour s'y asseoir. Faites plutôt de la place et élargissez-vous.",
+      "explanation_fr": "Ibn Bâz explique que la personne arrivée la première conserve sa place dans une assemblée. Le nouvel arrivant cherche une place disponible, tandis que les autres peuvent se serrer pour l’accueillir. Faire lever quelqu’un pour prendre sa place porterait atteinte à son droit.\n\nLe commentaire distingue cette contrainte du fait de céder sa place librement, par exemple à un parent ou à un enseignant. Il recommande d’éviter de profiter d’une personne qui se lèverait seulement par gêne. Il précise aussi que celui qui s’absente brièvement pour un besoin, puis revient pendant la même réunion, garde priorité sur sa place.",
+      "sources": [
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/2809/276-من-باب-في-اداب-المجلس-والجليس",
+          "language": "ar"
+        },
+        {
+          "publisher": "الموقع الرسمي للشيخ ابن باز",
+          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
+          "url": "https://binbaz.org.sa/audios/151/1--من-حديث-حق-المسلم-على-المسلم-ست-اذا-لقيته-فسلم-عليه",
+          "language": "ar"
+        }
+      ],
+      "edition_date": "2026-12-28"
+    },
     {
       "id": "hadith-avoid-suspicion",
       "arabic": "إِيَّاكُمْ والظَّنَّ؛ فَإِنَّ الظَّنَّ أَكْذَبُ الْحَدِيثِ.",
@@ -121,24 +145,6 @@
         }
       ],
       "edition_date": "2026-12-22"
-    },
-    {
-      "id": "hadith-mutual-rights",
-      "arabic": "حَقُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ سِتٌّ: إِذَا لَقِيتَهُ فَسَلِّمْ عَلَيْهِ، وإِذَا دَعَاكَ فَأَجِبْهُ، وإِذَا اسْتَنْصَحَكَ فَانْصَحْهُ، وإِذَا عَطَسَ فَحَمِدَ اللَّهَ فَسَمِّتْهُ، وإِذَا مَرِضَ فَعُدْهُ، وإِذَا مَاتَ فَاتْبَعْهُ.",
-      "narrator_ar": "أبو هريرة",
-      "reference_ar": "رواه مسلم.",
-      "authenticity_fr": "Authentique (sahih) — rapporté par Muslim.",
-      "translation_fr": "Le musulman a six droits sur le musulman : lorsque tu le rencontres, salue-le ; lorsqu'il t'invite, réponds-lui ; lorsqu'il te demande conseil, conseille-le ; lorsqu'il éternue puis loue Allah, souhaite-lui la miséricorde ; lorsqu'il est malade, rends-lui visite ; lorsqu'il meurt, accompagne son cortège funèbre.",
-      "explanation_fr": "Ibn Bâz précise que les six gestes cités font partie des droits entre musulmans, sans en épuiser la liste. Ils accompagnent différentes situations : la rencontre, l’invitation, la demande de conseil, la maladie et le décès. Leur pratique nourrit l’affection et la coopération dans le bien.\n\nLe commentaire insiste sur l’honnêteté du conseil, par exemple lorsqu’une personne consulte au sujet d’un achat ou d’un mariage. Il rappelle aussi l’attention due au malade et les paroles de bien à échanger. Ces droits invitent à rester présent dans la vie de son frère, selon les circonstances et les capacités.",
-      "sources": [
-        {
-          "publisher": "الموقع الرسمي للشيخ ابن باز",
-          "scholar": "الشيخ عبدالعزيز بن عبدالله بن باز",
-          "url": "https://binbaz.org.sa/audios/151/1--من-حديث-حق-المسلم-على-المسلم-ست-اذا-لقيته-فسلم-عليه",
-          "language": "ar"
-        }
-      ],
-      "edition_date": "2026-12-21"
     }
   ]
 }
