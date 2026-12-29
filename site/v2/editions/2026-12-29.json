@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-29-fr-FR",
+  "edition_date": "2026-12-29",
+  "generated_at": "2026-12-29T00:56:25.328585Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "partielle",
+  "minutes": 11,
+  "articles": [
+    {
+      "id": "4d9ad613f695ce71dee8a2",
+      "category": "Royaume-Uni",
+      "title": "Un couple britannique en détention à Téhéran lance un appel international depuis la prison d'Evin",
+      "paragraphs": [
+        "Craig et Lindsay Foreman, un couple britannique d’une cinquantaine d’années, ont été arrêtés en Iran en décembre 2024 alors qu’ils effectuaient un tour du monde à moto, malgré les avertissements du ministère britannique des Affaires étrangères. Ils ont été condamnés en février 2025 à dix ans de prison pour espionnage, des accusations qu’ils contestent, l’autorité judiciaire iranienne les accusant d’avoir recueilli des informations sous couvert de touristes et d’avoir collaboré avec des institutions secrètes liées à des services de renseignement occidentaux.",
+        "En août 2025, les Foreman ont entamé une grève de la faim à la prison d'Evin, qu’ils ont reprise début décembre après une pause. Le lundi suivant, ils ont publié, via leurs soutiens, une lettre depuis la prison appelant les gouvernements européens, les organisations internationales et les médias à intervenir pour obtenir leur libération. Ils y dénoncent des détentions arbitraires de 18 à 32 mois, des traitements cruels et des accusations totalement infondées.",
+        "À leurs côtés, deux autres étrangers détenus en Iran ont signé la même lettre: le travailleur humanitaire turc Serkan Eren et le réalisateur allemand Bastian Brusecke. Tous quatre affirment risquer des sanctions supplémentaires pour avoir contacté le « monde extérieur » et réclament justice et libération afin de pouvoir rentrer chez eux.",
+        "Le secrétaire britannique aux Affaires étrangères, Ed Miliband, a qualifié en décembre 2025 la détention du couple d’« arbitraire ». La famille, représentée par le fils de Lindsay, Joe Bennett, espère que cette démarche déclenchera un dialogue plus large entre les gouvernements concernés pour envisager une action collective. Selon la famille, la peine de Craig Foreman aurait été augmentée de deux ans en juillet 2025 après qu’il ait parlé aux médias."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help",
+          "language": "en",
+          "published_at": "2026-12-28T23:34:13Z"
+        }
+      ],
+      "word_count": 277,
+      "minutes": 2
+    },
+    {
+      "id": "f67e0bab469d4e0cdd147d",
+      "category": "Santé",
+      "title": "Gaza : le bilan de la guerre atteint 75 000 morts selon le ministère de la Santé",
+      "paragraphs": [
+        "Le conflit a éclaté le 7 octobre 2023 après l’attaque du mouvement islamiste contre Israël, déclenchant une campagne militaire israélienne à Gaza. Un cessez‑le‑feu négocié par les États‑Unis est entré en vigueur en octobre 2025, mais les frappes israéliennes se sont poursuivues, bien que leur intensité ait diminué. Le ministère de la Santé de Gaza, placé sous l’autorité du Hamas, a annoncé le 28 décembre 2026 que le nombre total de morts depuis le début des hostilités s’élevait à 75 000, chiffre qui inclut les victimes directes des opérations militaires.",
+        "Le décompte de 75 000 décès a été rendu public après la mort du soignant Anwar Abou Riyala, qui a porté le bilan à ce seuil symbolique. Le porte‑parole du ministère, Zaher al‑Wahidi, a précisé que ce chiffre ne comprend pas les décès liés au froid, à la malnutrition, aux maladies, aux intempéries ou à l’effondrement de bâtiments, ce qui signifie que le nombre réel de victimes pourrait être plus élevé. Les données du ministère sont jugées fiables par l’ONU, bien que l’AFP ne puisse pas les vérifier de façon indépendante.",
+        "Depuis l’entrée en vigueur du cessez‑le‑feu, au moins 1 849 Palestiniens ont été tués entre octobre 2025 et la fin de l’année 2026, selon les autorités sanitaires de Gaza. Parmi ces victimes, 86 sont décédés depuis l’arrivée au pouvoir du gouvernement de Gadi Eisenkot le 10 décembre 2026. Le ministère de la Santé indique également que les frappes israéliennes, bien que moins fréquentes, continuent de viser des zones civiles, aggravant le bilan déjà lourd.",
+        "Les difficultés d’accès aux zones les plus touchées compliquent l’établissement d’un bilan exhaustif. La Défense civile, opérant sous l’autorité du Hamas, signale que des milliers de personnes restent portées disparues et que les équipes de secours ne disposent ni d’outils ni d’engins lourds pour extraire les corps ensevelis sous les décombres, qui affectent une population d’environ 2,1 millions d’habitants. Les restrictions imposées aux médias et aux organisations humanitaires limitent la vérification indépendante des chiffres."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+          "language": "fr",
+          "published_at": "2026-12-28T20:49:51Z"
+        },
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+          "language": "fr",
+          "published_at": "2026-12-28T18:13:08Z"
+        },
+        {
+          "publisher": "TelQuel",
+          "url": "https://telquel.ma/instant-t/2026/12/28/gaza-le-bilan-atteint-75-000-morts-selon-le-ministere-de-la-sante_2025094",
+          "language": "fr",
+          "published_at": "2026-12-28T17:40:54Z"
+        }
+      ],
+      "word_count": 329,
+      "minutes": 2
+    },
+    {
+      "id": "5cc61a66aadb25298450ec",
+      "category": "Monde",
+      "title": "Frappes américaines sur Cuba : le gouvernement cubain prêt à tout négocier sauf sa domination politique",
+      "paragraphs": [
+        "Le 28 décembre 2026, les États‑Unis ont annoncé avoir mené plusieurs frappes aériennes contre Cuba, affirmant viser un « important programme de drones et de missiles ». Le président Donald Trump a indiqué que des discussions devaient être engagées avec les dirigeants cubains. Cette information provient de RFI, qui a également cité Thomas Posado, maître de conférences à l’université de Rouen Normandie, comme expert sur le sujet.",
+        "Depuis le début de l’année 2026, le régime cubain subit un blocus pétrolier et des sanctions américaines qui étouffent son économie. Le tourisme, qui représentait plus de 4 millions de visiteurs avant la pandémie, est tombé à moins de 500 000 cette année, en raison de pénuries d’essence et de l’impossibilité pour les compagnies aériennes d’atterrir à La Havane. En outre, les exportations de services médicaux, source de plusieurs milliards de dollars, sont également menacées par la pression américaine, tout comme les transferts de fonds des immigrés, désormais soumis à des conditions strictes.",
+        "Face à cette crise, le gouvernement de Miguel Díaz‑Canel a engagé la plus vaste libéralisation économique depuis la révolution de 1959, autorisant notamment les investissements des exilés cubains. Selon les propos de Thomas Posado, l’administration cubaine est prête à négocier toutes les mesures économiques, y compris les réformes les plus sensibles, à condition de ne rien concéder sur sa domination politique. Cette position crée une impasse avec l’administration Trump, qui semble viser un changement de régime plutôt qu’une simple amélioration économique.",
+        "Les analystes cités par RFI évoquent un projet néocolonial de l’administration Trump visant à reprendre le contrôle de Cuba, notamment en attirant des investisseurs américains dans des secteurs clés. Cependant, les sanctions et l’incertitude juridique découragent les entreprises américaines d’engager des investissements de plusieurs milliards de dollars nécessaires, par exemple, pour relancer le système électrique cubain. Le caractère incertain de la politique américaine rend difficile toute perspective d’investissement à long terme."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261228-frappes-am%C3%A9ricaines-sur-cuba-le-gouvernement-cubain-est-pr%C3%AAt-%C3%A0-tout-n%C3%A9gocier-sauf-sur-sa-domination-politique",
+          "language": "fr",
+          "published_at": "2026-12-28T17:29:14Z"
+        }
+      ],
+      "word_count": 312,
+      "minutes": 2
+    },
+    {
+      "id": "c7655fb7fd0d6c30cc4fd9",
+      "category": "Maroc",
+      "title": "L'ONU convoque une réunion d'urgence après les frappes américaines à La Havane",
+      "paragraphs": [
+        "Des frappes aériennes américaines ont visé des installations militaires et navales dans le port de La Havane. Le président américain Donald Trump a justifié ces attaques en affirmant que Cuba aurait secrètement développé un programme d'armement incluant des drones, des missiles et des systèmes d'attaque sous-marins autonomes.",
+        "Face à cette escalade, le secrétaire général de l'ONU, Antonio Guterres, a condamné les frappes comme une violation du droit international et a appelé les deux parties à s'abstenir de toute nouvelle action militaire. Le Haut‑Commissaire aux droits de l'homme, Volker Türk, a rappelé que les droits humains ne doivent pas servir de prétexte à un recours illégal à la force et a réaffirmé le respect de la souveraineté du peuple cubain. En réponse, le Conseil de sécurité a programmé une réunion d'urgence mardi à 15 h GMT, suite à la demande de la Russie et de la Chine.",
+        "Sur le plan politique, la cheffe de l’opposition vénézuélienne María Corina Machado a exprimé son soutien aux États‑Unis, tandis que le président cubain Miguel Diaz‑Canel a refusé tout dialogue sous pression, qualifiant les actions américaines d’intimidation. Le ministre cubain des Affaires étrangères, Bruno Rodriguez, a nié tout contact avec Washington avant, pendant ou après les frappes. Des manifestations ont éclaté dans plusieurs capitales européennes, dont Paris, Rome, et à l’ambassade américaine à Rome, où plus d’un millier de personnes ont protesté contre les attaques."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Hespress Français",
+          "url": "https://fr.hespress.com/502199-frappes-americaines-a-cuba-lonu-convoque-une-reunion-durgence-face-a-lescalade.html",
+          "language": "fr",
+          "published_at": "2026-12-29T00:00:03Z"
+        }
+      ],
+      "word_count": 230,
+      "minutes": 1
+    },
+    {
+      "id": "205ba10eaacf0b55d89084",
+      "category": "Science et technologie",
+      "title": "Trump refuse de signer le projet de loi limitant les exportations de puces d'IA aux pays adverses",
+      "paragraphs": [
+        "Le président Donald Trump a annoncé qu'il ne signerait pas le Export Controls Modernization Act, qui vise à renforcer les restrictions d'exportation des équipements de fabrication de puces semi‑conductrices vers la Chine et d'autres États considérés comme des adversaires, tout en laissant le texte progresser sans sa signature. Il justifie cette décision en affirmant que la loi « n’est pas nécessaire » et qu’elle causerait « des dommages sérieux » aux relations américano‑chinoises, tout en rappelant qu’il autoriserait son adoption parlementaire.",
+        "Le texte législatif regroupe cinq projets de loi distincts et impose aux alliés américains de suivre le même cap en limitant leurs propres exportations. La Chine a réagi en avertissant que la mesure « perturberait l’ordre économique et commercial international » et menacerait la stabilité de la chaîne d’approvisionnement mondiale en semi‑conducteurs. Le ministère des Affaires étrangères taïwanais a souligné que « Taiwan est Taiwan », rappelant la distinction entre l’île et la République populaire de Chine.",
+        "Trump a qualifié le projet de « hostile et insultant » pour la Chine et a évoqué, dans un post sur Truth Social, que la plupart des puces sont fabriquées à Taiwan, ce qui marque une rupture avec la position traditionnelle des États‑Unis qui reconnaissent un seul gouvernement chinois tout en soutenant Taiwan. Il a également indiqué que la loi pourrait déclencher une guerre commerciale plus large, citant la possible fin par Pékin d’un engagement d’achat d’exportations agricoles américaines comme le soja et le maïs.",
+        "Des analystes, dont le professeur Alex Capri de l’Université nationale de Singapour, interprètent la réticence de Trump comme une crainte de nuire à sa relation avec le président Xi Jinping et de compromettre un futur accord commercial favorable aux États‑Unis, notamment en matière d’exportations agricoles. Le texte mentionne également le risque que la Chine restreigne l’exportation de terres rares, essentielles à la production d’électronique, en réponse aux nouvelles restrictions américaines.",
+        "Le texte a été adopté par la Chambre des représentants le 21 décembre, avec 331 voix favorables et aucune opposition, et avait été adopté la veille par le Sénat à l’unanimité, ce qui constitue une majorité suffisante pour un éventuel veto présidentiel."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+          "language": "en",
+          "published_at": "2026-12-28T08:29:23Z"
+        }
+      ],
+      "word_count": 355,
+      "minutes": 2
+    },
+    {
+      "id": "6673c06493405748239941",
+      "category": "Maroc",
+      "title": "Intelligence artificielle et transformation du BTP au Maroc : enjeux, applications et limites",
+      "paragraphs": [
+        "Le Maroc, qui accélère la modernisation de ses infrastructures, voit l’intelligence artificielle (IA) offrir de nouvelles perspectives au secteur du bâtiment et des travaux publics (BTP). Au‑delà de la simple amélioration de la productivité, l’IA invite à repenser la conception, la coordination des métiers et la prévention des risques, notamment en matière de sécurité incendie, qui illustre la transversalité de ces évolutions.",
+        "Le BIM (modélisation des informations du bâtiment) structure déjà les plans, calculs, prescriptions techniques, budgets et plannings d’un projet. L’IA vient compléter cette démarche en facilitant l’exploitation de ces données: repérage d’écarts, assistance à la prise de décision et amélioration de la cohérence globale du chantier.",
+        "Des usages concrets sont déjà déployés: analyse automatisée de documents, comparaison de variantes, estimation des quantités à partir de données structurées, aide à la planification et détection de risques de dérive. Toutefois, ces possibilités restent conditionnées par la qualité des données et par l’intégration des outils aux pratiques métier.",
+        "En sécurité incendie, l’IA, couplée à une maquette numérique et à des règles de contrôle validées, peut identifier les interactions complexes entre architecture, structure, génie climatique, électricité et réseaux hydrauliques. Elle aide l’expert à repérer les points critiques, à rechercher la réglementation applicable et à préparer les documents techniques, tout en rappelant que la décision finale doit rester sous la responsabilité du professionnel compétent.",
+        "Sur le terrain, la reconnaissance d’images assiste les inspections en signalant, par exemple, une issue encombrée ou un équipement obstrué. En exploitation, les capteurs et historiques de maintenance permettent de détecter des anomalies grâce à l’apprentissage automatique, notamment pour les systèmes de chauffage, ventilation et climatisation. Ces technologies contribuent à la maîtrise des délais, des coûts, de la qualité et des risques, mais leurs bénéfices doivent être mesurés projet par projet et ne remplacent pas les vérifications humaines.",
+        "À l’horizon 2030, les grands programmes d’infrastructures du Maroc constituent une opportunité d’inscrire la transformation numérique dans les pratiques du BTP. Les acteurs recommandent des expérimentations ciblées associant maîtres d’ouvrage, architectes, bureaux d’études, entreprises, spécialistes de l’IA et établissements de formation, afin d’évaluer la pertinence des alertes, les erreurs non détectées et les reprises évitées, tout en développant des compétences hybrides accessibles aux petites structures."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "TelQuel",
+          "url": "https://telquel.ma/2026/12/28/tribune-lintelligence-artificielle-peut-elle-redefinir-les-standards-de-la-construction-au-maroc_2024986",
+          "language": "fr",
+          "published_at": "2026-12-28T16:13:59Z"
+        }
+      ],
+      "word_count": 364,
+      "minutes": 2
+    }
+  ]
+}

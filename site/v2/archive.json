@@ -3,6 +3,13 @@
   "editions": [
     {
       "schema_version": 1,
+      "date": "2026-12-29",
+      "path": "editions/2026-12-29.json",
+      "sha256": "14e76a71f418b528acbb5ae10fff016e6541be106a60036d600493a3c010fe2f",
+      "published_at": "2026-12-29T00:56:25.328585Z"
+    },
+    {
+      "schema_version": 1,
       "date": "2026-12-27",
       "path": "editions/2026-12-27.json",
       "sha256": "a97cc6400413345d3192437847bd3885d212d9af92617140aea99f3382187878",
@@ -35,20 +42,6 @@
       "path": "editions/2026-12-23.json",
       "sha256": "32044554a70f77acd0be518f64dd288a89b134e906f14e5144475ee7c43dcacd",
       "published_at": "2026-12-23T23:03:53.585931Z"
-    },
-    {
-      "schema_version": 1,
-      "date": "2026-12-22",
-      "path": "editions/2026-12-22.json",
-      "sha256": "0ca58c9bfacd46f5bb4c4882f345b842cf00f343fca79fdf7cdb70869f10a6de",
-      "published_at": "2026-12-22T23:12:52.837937Z"
-    },
-    {
-      "schema_version": 1,
-      "date": "2026-12-21",
-      "path": "editions/2026-12-21.json",
-      "sha256": "3de17519b6feb8c2ef7dc83805fce81b88bc5b3ee18df533ee6a58527b14d6cc",
-      "published_at": "2026-12-21T23:30:46.056524Z"
     }
   ]
 }

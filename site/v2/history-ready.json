@@ -1,44 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T22:21:57.063967Z",
+  "updated_at": "2026-12-29T01:07:54.731860Z",
   "history": [
     {
-      "edition_date": "2026-12-27",
-      "event_date": "2024-12-27",
+      "edition_date": "2026-12-30",
+      "event_date": "2020-12-30",
       "lines": [
-        "Le 27 décembre 2024, les députés sud‑coréens ont voté la destitution du président par intérim Han Duck‑soo, deux semaines après la destitution du président Yoon Suk‑yeol.",
-        "Choi Sang‑mok, vice‑Premier ministre et ministre de l’Économie et des Finances, est alors devenu président et Premier ministre par intérim."
+        "Le 30 décembre 2020, un attentat à l'aéroport international d'Aden au Yémen a fait au moins 25 morts et 110 blessés.",
+        "Des bombes ont explosé et des hommes armés ont ouvert le feu alors qu'un avion transportant le gouvernement yéménite nouvellement formé atterrissait."
       ],
       "sources": [
         {
           "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/27_décembre"
+          "url": "https://fr.wikipedia.org/wiki/30_décembre"
         },
         {
           "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Han_Duck-soo"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Choi_Sang-mok"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-28",
-      "event_date": "1968-12-28",
-      "lines": [
-        "Le 28 décembre 1968, la France et l'Algérie signent l'Accord franco‑algérien qui règle la circulation, l'emploi et le séjour des ressortissants algériens en France.",
-        "Cet accord encadre les droits des Algériens et de leurs familles sur le territoire français."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/28_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Accord_franco-alg%C3%A9rien"
+          "url": "https://fr.wikipedia.org/wiki/Attentat_de_l'a%C3%A9roport_d'Aden"
         }
       ]
     }

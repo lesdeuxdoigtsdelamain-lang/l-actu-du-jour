@@ -1,45 +1,45 @@
 {
-  "checked_at": "2026-12-28T21:35:34.526984+00:00",
+  "checked_at": "2026-12-29T01:07:54.731860+00:00",
   "feeds": {
-    "hespress-fr": {
-      "ok": 9
-    },
-    "franceinfo": {
-      "ok": 30
-    },
-    "france24": {
-      "ok": 24
-    },
-    "france24-france": {
-      "ok": 6
-    },
     "rfi": {
       "ok": 23
     },
+    "france24-france": {
+      "ok": 4
+    },
+    "hespress-fr": {
+      "ok": 10
+    },
     "rfi-france": {
-      "ok": 5
+      "ok": 6
+    },
+    "franceinfo": {
+      "ok": 30
     },
     "telquel": {
       "ok": 32
     },
     "un-fr": {
       "error": "HTTP 404"
+    },
+    "france24": {
+      "ok": 24
     }
   },
   "alerts_state": "checked",
-  "history_date": "2026-12-28",
-  "history_state": "cached",
+  "history_date": "2026-12-29",
+  "history_state": "unavailable",
   "alert_count": 0,
   "alert_memory": [],
-  "history_available": true,
-  "history_attempted_for": "2026-12-28",
+  "history_available": false,
+  "history_attempted_for": "2026-12-30",
   "history_ai_usage": {
     "calls": 1,
     "neurons": 0.0,
     "groq_requests": 1,
-    "groq_tokens": 849,
-    "groq_prompt_tokens": 582,
-    "groq_completion_tokens": 267,
+    "groq_tokens": 783,
+    "groq_prompt_tokens": 584,
+    "groq_completion_tokens": 199,
     "groq_usage_breakdown_complete": true,
     "groq_usage_breakdown_calls": 1,
     "groq_usage_breakdown_missing_calls": 0,
@@ -57,19 +57,13 @@
     },
     "groq_rate_limits": {
       "requests_limit_per_day": 100,
-      "requests_remaining_per_day": 85,
+      "requests_remaining_per_day": 87,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 6160
+      "tokens_remaining_per_minute": 5207
     },
     "diagnostics": []
   },
   "history_attempts": {
-    "2026-12-22": {
-      "count": 1,
-      "retryable": false,
-      "state": "generated",
-      "attempted_at": "2026-12-21T23:41:18.826555+00:00"
-    },
     "2026-12-23": {
       "count": 1,
       "retryable": false,
@@ -100,10 +94,17 @@
       "retryable": false,
       "state": "generated",
       "attempted_at": "2026-12-27T21:32:54.554286+00:00"
+    },
+    "2026-12-30": {
+      "count": 1,
+      "retryable": false,
+      "state": "generated",
+      "attempted_at": "2026-12-29T01:07:54.731860+00:00"
     }
   },
-  "history_ready_date": "2026-12-28",
-  "history_ready_state": "cached",
+  "history_ready_date": "2026-12-30",
+  "history_ready_state": "generated",
   "history_ready_available": true,
-  "history_ai_requests_this_run": 0
+  "history_ai_requests_this_run": 1,
+  "history_error": "ValueError"
 }
