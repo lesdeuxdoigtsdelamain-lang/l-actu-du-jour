@@ -2,11 +2,11 @@
   "schema_version": 1,
   "edition_id": "2026-12-29-fr-FR",
   "edition_date": "2026-12-29",
-  "generated_at": "2026-12-29T01:57:47.866261Z",
+  "generated_at": "2026-12-29T22:40:11.979417Z",
   "language": "fr-FR",
   "timezone": "Europe/London",
-  "status": "partielle",
-  "minutes": 11,
+  "status": "complete",
+  "minutes": 13,
   "articles": [
     {
       "id": "4d9ad613f695ce71dee8a2",
@@ -152,6 +152,46 @@
         }
       ],
       "word_count": 364,
+      "minutes": 2
+    },
+    {
+      "id": "france-tour-2026-12-29",
+      "category": "France",
+      "title": "Tour de l’actu en France — 29 décembre 2026",
+      "paragraphs": [
+        "Après la fermeture définitive du BHV, le président Karl‑Stéphane Cottendin fait l'objet d'une mise en examen pour travail dissimulé. Le parquet de Paris indique que plusieurs salariés auraient été employés sans déclarations préalables à l'embauche, ni bulletins de salaire, dont une vingtaine provenant de la plateforme Yoojo. Le tribunal correctionnel de Paris doit se prononcer à l'automne, avec une audience prévue le 20 septembre pour juger le dirigeant et la société en tant que personne morale.",
+        "L'année 2026 a été marquée par une vague de cyberattaques d'une ampleur inédite en France, touchant le site des finances publiques, celui de l'Éducation nationale, un hôpital et plusieurs banques. Selon le journaliste Damien Bancal, le nombre d'attaques a doublé entre 2025 et 2026, avec une hausse spectaculaire du nombre de pirates, rendue possible par l'essor de l'intelligence artificielle qui simplifie l'accès aux outils de piratage.",
+        "Un important piratage a visé le service d'accès aux plans du registre foncier du ministère des Finances, entraînant le vol de données personnelles de plus de 35 millions de propriétaires physiques et d'environ 3,5 millions de personnes morales, selon le site FrenchBreaches. Le même groupe a revendiqué la fuite de 81 millions d'enregistrements, dont les 35 millions de données d'individus mentionnés précédemment.",
+        "Les douanes françaises ont signalé une intensification des contrôles pour démanteler les trafics d'animaux sauvages, de plantes, d'ivoire et de coraux. Cette action s'inscrit dans le cadre de l'opération Thunder 2026, à laquelle ont participé 139 pays, dont la France, entre le 14 septembre et le 14 octobre, aboutissant à la saisie de plus de 60 000 spécimens et produits issus d'espèces sauvages."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/economie/entreprises/apres-la-fermeture-definitive-du-bhv-son-president-sera-juge-en-2027-pour-travail-dissimule_8348888.html",
+          "language": "fr",
+          "published_at": "2026-12-29T17:57:06Z"
+        },
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261229-cyberattaques-en-2026-l-intelligence-artificielle-a-mis-le-piratage-%C3%A0-la-port%C3%A9e-de-tous",
+          "language": "fr",
+          "published_at": "2026-12-29T03:56:37Z"
+        },
+        {
+          "publisher": "Hespress",
+          "url": "https://www.hespress.com/%d9%87%d8%ac%d9%88%d9%85-%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a-%d9%8a%d8%b3%d8%b1%d9%82-%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d9%86-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%a8%d8%a7%d8%b3-1863764.html",
+          "language": "ar",
+          "published_at": "2026-12-29T22:20:21Z"
+        },
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/france/20261229-animaux-sauvages-coraux-ivoire-des-trafics-en-expansion-selon-les-douanes-fran%C3%A7aises",
+          "language": "fr",
+          "published_at": "2026-12-29T10:20:16Z"
+        }
+      ],
+      "word_count": 267,
       "minutes": 2
     }
   ]
