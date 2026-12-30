@@ -1,70 +1,4 @@
 {
-  "2026-12-23": [
-    {
-      "id": "9358cf6b864103a3135228",
-      "title": "La mythique course Paris‑Roubaix, prévue le 11 avril, doit être reprogrammée parce que le premier tour de l’élection présidentielle a été avancé à la même date, selon l’Élysée.",
-      "category": "France",
-      "paragraphs": [
-        "La mythique course Paris‑Roubaix, prévue le 11 avril, doit être reprogrammée parce que le premier tour de l’élection présidentielle a été avancé à la même date, selon l’Élysée. Les organisateurs, représentés par Pierre‑Yves Thouault, directeur adjoint du cyclisme chez ASO, ont indiqué qu’ils allaient « trouver la meilleure solution possible » pour éviter le chevauchement avec les exigences logistiques liées aux forces de l’ordre et aux accès routiers sur le parcours de 250 km entre Compiègne et Roubaix."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/sports/cyclisme/paris-roubaix/avec-l-avancement-de-l-election-presidentielle-paris-roubaix-s-interroge-sur-son-calendrier_8341970.html",
-          "language": "fr",
-          "published_at": "2026-12-23T19:24:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e7d3c3c13cfad5223fec7a",
-      "title": "L’avancement du scrutin présidentiel, annoncé le 23 décembre par l’Élysée, a suscité des réactions contrastées parmi les partis.",
-      "category": "France",
-      "paragraphs": [
-        "L’avancement du scrutin présidentiel, annoncé le 23 décembre par l’Élysée, a suscité des réactions contrastées parmi les partis. Certains ont salué la décision qui décale le premier tour du 18 avril au 11 avril et le second du 2 mai au 25 avril, tandis que d’autres ont exprimé des réserves, rappelant que le nouveau calendrier avait été choisi après de nouvelles consultations politiques pour éviter un second tour le lendemain des défilés du 1er mai."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/elections/mieux-vaut-tard-que-jamais-il-y-a-un-defaut-d-anticipation-les-reactions-politiques-au-changement-des-dates-de-l-election-presidentielle_8341727.html",
-          "language": "fr",
-          "published_at": "2026-12-23T18:21:18+00:00"
-        }
-      ]
-    },
-    {
-      "id": "97c58fb5e1cfbcaaedb995",
-      "title": "L’Élysée a officiellement communiqué que les deux tours de l’élection présidentielle seront désormais les 11 et 25 avril 2027, une avancée d’une semaine destinée à éviter un",
-      "category": "France",
-      "paragraphs": [
-        "L’Élysée a officiellement communiqué que les deux tours de l’élection présidentielle seront désormais les 11 et 25 avril 2027, une avancée d’une semaine destinée à éviter un second tour trop proche des manifestations du 1er mai. Cette modification a été soutenue par la plupart des partis, à l’exception de Jean‑Luc Mélenchon (LFI) et Fabien Roussel (PCF) qui restaient opposés, tandis que le président du Sénat Gérard Larcher et d’autres figures politiques avaient plaidé en faveur du nouveau calendrier."
-      ],
-      "source_refs": [
-        {
-          "publisher": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
-          "language": "fr",
-          "published_at": "2026-12-23T15:09:36+00:00"
-        }
-      ]
-    },
-    {
-      "id": "e4067bcf0972a16e618d6d",
-      "title": "Les nouvelles dates coïncident avec les vacances scolaires du printemps dans les trois zones, du 3 avril au 2 mai.",
-      "category": "France",
-      "paragraphs": [
-        "Les nouvelles dates coïncident avec les vacances scolaires du printemps dans les trois zones, du 3 avril au 2 mai. Ainsi, les élèves de plusieurs académies (Besançon, Bordeaux, Clermont‑Ferrand, Dijon, Grenoble, Limoges, Lyon, Poitiers et Corse) seront en congé le samedi 10 avril et reprendront les cours le lundi 26 avril, ce qui soulève des questions d’organisation pour les électeurs en vacances."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/elections/serez-vous-en-vacances-au-moment-du-premier-et-du-second-tour-de-l-election-presidentielle-avances-d-une-semaine_8341673.html",
-          "language": "fr",
-          "published_at": "2026-12-23T16:35:28+00:00"
-        }
-      ]
-    }
-  ],
   "2026-12-24": [
     {
       "id": "39291cc6844d5e910d479e",
@@ -391,6 +325,72 @@
           "url": "https://www.france24.com/fr/france/20261229-animaux-sauvages-coraux-ivoire-des-trafics-en-expansion-selon-les-douanes-fran%C3%A7aises",
           "language": "fr",
           "published_at": "2026-12-29T10:20:16+00:00"
+        }
+      ]
+    }
+  ],
+  "2026-12-30": [
+    {
+      "id": "d010dded0924ece1d7e2f6",
+      "title": "Un an après l’incendie du bar Le Constellation à Crans‑Montana, les victimes peinent encore à se reconstruire.",
+      "category": "France",
+      "paragraphs": [
+        "Un an après l’incendie du bar Le Constellation à Crans‑Montana, les victimes peinent encore à se reconstruire. Camille, brûlée et marquée physiquement et psychologiquement, a vu sa demande d’aide d’urgence de 65 000 euros refusée par les autorités suisses, ce qu’elle conteste en dénonçant un manque de reconnaissance de ses blessures. Elle rappelle le chaos du soir du réveillon, bloquée à l’intérieur du bar en feu, avec les cris, la douleur et les odeurs qui l’ont traumatisée."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/j-ai-l-impression-qu-on-minimise-jusqu-au-bout-mes-blessures-les-victimes-oubliees-de-crans-montana_8350454.html",
+          "language": "fr",
+          "published_at": "2026-12-30T22:16:48+00:00"
+        }
+      ]
+    },
+    {
+      "id": "54cc27b39ab8e4b8de68e3",
+      "title": "Une pétition publiée dans le quotidien français Libération, relayée par le site Hespress Français, appelle les Français à ne plus se rendre au Maroc, évoquant des décennies",
+      "category": "France",
+      "paragraphs": [
+        "Une pétition publiée dans le quotidien français Libération, relayée par le site Hespress Français, appelle les Français à ne plus se rendre au Maroc, évoquant des décennies d’efforts de persuasion de la part des Marocains. Le texte souligne le ressentiment né d’une histoire d’indépendance et de relations tendues, sans préciser de mesures concrètes, mais reflète une volonté de boycott symbolique."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Hespress Français",
+          "url": "https://fr.hespress.com/502387-sil-vous-plait-ne-venez-pas.html",
+          "language": "fr",
+          "published_at": "2026-12-30T22:10:56+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4b6f3e9f8b2952c0c93ab5",
+      "title": "Les douanes de Marseille ont intercepté un conteneur en provenance d’Algérie contenant 136 000 biscuits contrefaisant la marque Kinder, sous l’appellation « Génoise KITTOP ».",
+      "category": "France",
+      "paragraphs": [
+        "Les douanes de Marseille ont intercepté un conteneur en provenance d’Algérie contenant 136 000 biscuits contrefaisant la marque Kinder, sous l’appellation « Génoise KITTOP ». La fraude, confirmée par le titulaire des droits, a été découverte en même temps que la saisie de près de 178 000 articles dangereux ou non conformes en provenance de Chine, illustrant la vigilance accrue des autorités face aux importations illicites."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Hespress Français",
+          "url": "https://fr.hespress.com/502357-contrefacon-la-camelote-venue-dalgerie-stoppee-a-marseille.html",
+          "language": "fr",
+          "published_at": "2026-12-30T15:20:45+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fe5c5f4c6a0c805ccbe36e",
+      "title": "Selon le bilan hebdomadaire de Santé publique France publié le 30 décembre, le recours aux soins pour la grippe a diminué en ville et s’est stabilisé à l’hôpital du 21 au 27",
+      "category": "France",
+      "paragraphs": [
+        "Selon le bilan hebdomadaire de Santé publique France publié le 30 décembre, le recours aux soins pour la grippe a diminué en ville et s’est stabilisé à l’hôpital du 21 au 27 décembre, avec des niveaux d’intensité inférieurs à ceux des deux précédentes épidémies. Cependant, chez les 65 ans et plus, l’activité grippale reste stable en ville et en légère hausse à l’hôpital, tandis que le Covid‑19 continue de reculer."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/sante/maladie/grippe/l-epidemie-de-grippe-marque-le-pas-en-france-et-le-covid-recule_8350358.html",
+          "language": "fr",
+          "published_at": "2026-12-30T18:22:25+00:00"
         }
       ]
     }
