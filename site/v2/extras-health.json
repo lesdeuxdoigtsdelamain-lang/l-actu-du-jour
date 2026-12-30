@@ -1,26 +1,26 @@
 {
-  "checked_at": "2026-12-30T16:29:08.972926+00:00",
+  "checked_at": "2026-12-30T22:25:53.899310+00:00",
   "feeds": {
-    "franceinfo": {
-      "ok": 30
-    },
-    "france24-france": {
-      "ok": 6
-    },
     "hespress-fr": {
       "ok": 10
+    },
+    "france24-france": {
+      "ok": 7
     },
     "france24": {
       "ok": 24
     },
     "rfi": {
-      "ok": 21
+      "ok": 23
     },
     "rfi-france": {
-      "ok": 9
+      "ok": 12
+    },
+    "franceinfo": {
+      "ok": 28
     },
     "telquel": {
-      "ok": 47
+      "ok": 45
     },
     "un-fr": {
       "error": "HTTP 404"
