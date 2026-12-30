@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T23:43:49.369894Z",
+  "updated_at": "2026-12-30T01:24:15.258009Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-30",
+      "event_date": "2020-12-30",
+      "lines": [
+        "Le 30 décembre 2020, un attentat à l'aéroport international d'Aden au Yémen a fait au moins 25 morts et 110 blessés.",
+        "Des bombes ont explosé et des hommes armés ont ouvert le feu alors qu'un avion transportant le gouvernement yéménite nouvellement formé atterrissait."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/30_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Attentat_de_l'a%C3%A9roport_d'Aden"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-28",
       "event_date": "1968-12-28",
@@ -58,24 +76,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Charlemagne"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-23",
-      "event_date": "2025-12-23",
-      "lines": [
-        "Le 23 décembre 2025, un avion s’est écrasé près d’Ankara en Turquie, tuant les huit personnes à bord.",
-        "Parmi les victimes se trouvait le chef d’état-major de l’armée libyenne, Mohammed Ali Ahmed Al‑Haddad."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/23_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Mohammed_Ali_Ahmed_Al-Haddad"
         }
       ]
     }
