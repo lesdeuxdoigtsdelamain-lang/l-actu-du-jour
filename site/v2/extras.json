@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T23:40:37.406672Z",
+  "updated_at": "2026-12-31T03:00:16.468349Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2026-12-31",
+      "event_date": "1229-12-31",
+      "lines": [
+        "Le 31 décembre 1229, les troupes de Jacques Ier d'Aragon envahissent Majorque et massacrent les habitants de Medina Mayorqua.",
+        "Ce massacre décime la population locale."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/31_décembre"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Jacques_Ier_(roi_d'Aragon)"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-30",
       "event_date": "2020-12-30",
