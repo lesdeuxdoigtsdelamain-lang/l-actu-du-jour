@@ -1,25 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T23:40:37.406672Z",
+  "updated_at": "2026-12-31T22:48:34.898359Z",
   "history": [
-    {
-      "edition_date": "2026-12-30",
-      "event_date": "2020-12-30",
-      "lines": [
-        "Le 30 décembre 2020, un attentat à l'aéroport international d'Aden au Yémen a fait au moins 25 morts et 110 blessés.",
-        "Des bombes ont explosé et des hommes armés ont ouvert le feu alors qu'un avion transportant le gouvernement yéménite nouvellement formé atterrissait."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/30_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Attentat_de_l'a%C3%A9roport_d'Aden"
-        }
-      ]
-    },
     {
       "edition_date": "2026-12-31",
       "event_date": "1229-12-31",
@@ -35,6 +17,28 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Jacques_Ier_(roi_d'Aragon)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2027-01-01",
+      "event_date": "2025-01-01",
+      "lines": [
+        "Le 1 janvier 2025, à La Nouvelle‑Orléans, aux États-Unis, un attentat à la voiture‑bélier a visé les festivités du Nouvel An.",
+        "L’attaque a fait 15 morts et 36 blessés parmi la foule du Vieux Carré français."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/1_janvier"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89tats-Unis"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Attentat_de_La_Nouvelle-Orl%C3%A9ans"
         }
       ]
     }

@@ -1,70 +1,4 @@
 {
-  "2026-12-24": [
-    {
-      "id": "39291cc6844d5e910d479e",
-      "title": "Le président Emmanuel Macron a téléphoné jeudi 24 décembre à son homologue iranien, Massoud Pezeshkian, pour condamner « les actions hostiles de l’Iran à l’encontre de la France",
-      "category": "France",
-      "paragraphs": [
-        "Le président Emmanuel Macron a téléphoné jeudi 24 décembre à son homologue iranien, Massoud Pezeshkian, pour condamner « les actions hostiles de l’Iran à l’encontre de la France », qu’il estime contraires aux règles élémentaires des relations entre États et qu’il a exigées d’arrêter immédiatement. L’Iran a rejeté ces accusations, niant toute implication dans des cyberattaques contre des cibles françaises et qualifiant les allégations de « dénuées de tout fondement »."
-      ],
-      "source_refs": [
-        {
-          "publisher": "France 24",
-          "url": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
-          "language": "fr",
-          "published_at": "2026-12-24T14:19:50+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9db9c4b6c3b5b153b892ea",
-      "title": "À Bethléem, en Cisjordanie occupée, le patriarche latin de Jérusalem a inauguré les célébrations de Noël en présidant la messe de minuit à l’église de la Nativité, lieu",
-      "category": "France",
-      "paragraphs": [
-        "À Bethléem, en Cisjordanie occupée, le patriarche latin de Jérusalem a inauguré les célébrations de Noël en présidant la messe de minuit à l’église de la Nativité, lieu traditionnel de la naissance de Jésus. La cérémonie s’est déroulée quelques jours après sa visite aux chrétiens palestiniens de Gaza, où la population fait face à des pénuries alimentaires et sanitaires tout en conservant une dignité intacte. Des centaines de fidèles et de scouts chrétiens ont défilé dans la ville, bien que la présence de touristes étrangers reste limitée."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/decouverte/noel/bethleem-a-donne-le-coup-d-envoi-des-celebrations-de-noel-dans-l-espoir-de-jours-meilleurs_8343407.html",
-          "language": "fr",
-          "published_at": "2026-12-24T20:03:39+00:00"
-        }
-      ]
-    },
-    {
-      "id": "24be5e6811305f4a1ef32b",
-      "title": "Un ancien médecin généraliste de Scaër, condamné en son absence à 15 ans de réclusion criminelle pour viols conjugaux en 2024, a été appréhendé à Lille après s’être présenté à",
-      "category": "France",
-      "paragraphs": [
-        "Un ancien médecin généraliste de Scaër, condamné en son absence à 15 ans de réclusion criminelle pour viols conjugaux en 2024, a été appréhendé à Lille après s’être présenté à l’hôpital pour des problèmes cardiaques. Le personnel soignant, ayant reconnu le patient de 61 ans comme recherché, a alerté les forces de l’ordre, mettant fin à plusieurs années de cavale depuis la disparition de l’homme quelques jours avant le début de son procès à Quimper."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/societe/justice/un-medecin-breton-condamne-a-15-ans-de-prison-pour-viols-en-cavale-depuis-2024-arrete-a-lille_8343380.html",
-          "language": "fr",
-          "published_at": "2026-12-24T18:51:30+00:00"
-        }
-      ]
-    },
-    {
-      "id": "dcfb6f9058bd03e4a951d3",
-      "title": "Le ministère de l’Intérieur a suspendu, à titre conservatoire, le paiement en ligne des contraventions après la suspicion d’une fuite de données touchant l’Agence nationale de",
-      "category": "France",
-      "paragraphs": [
-        "Le ministère de l’Intérieur a suspendu, à titre conservatoire, le paiement en ligne des contraventions après la suspicion d’une fuite de données touchant l’Agence nationale de traitement automatisé des infractions (ANTAI). Un pirate a revendiqué sur un forum le vol d’une base contenant 2,7 millions de références d’amendes, incluant des informations bancaires partielles et plus de 21 ans d’historique, sans que le nombre exact de personnes concernées ne soit connu."
-      ],
-      "source_refs": [
-        {
-          "publisher": "Franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html",
-          "language": "fr",
-          "published_at": "2026-12-24T21:09:06+00:00"
-        }
-      ]
-    }
-  ],
   "2026-12-25": [
     {
       "id": "84e1fc9265cbf25d4c8ade",
@@ -391,6 +325,72 @@
           "url": "https://www.franceinfo.fr/sante/maladie/grippe/l-epidemie-de-grippe-marque-le-pas-en-france-et-le-covid-recule_8350358.html",
           "language": "fr",
           "published_at": "2026-12-30T18:22:25+00:00"
+        }
+      ]
+    }
+  ],
+  "2026-12-31": [
+    {
+      "id": "2b07f0ed63922025610001",
+      "title": "Ce jeudi 31 décembre, le président Emmanuel Macron prononcera à 20 h ses vœux aux Français.",
+      "category": "France",
+      "paragraphs": [
+        "Ce jeudi 31 décembre, le président Emmanuel Macron prononcera à 20 h ses vœux aux Français. Dans cette allocution de la Saint‑Sylvestre, il évoquera l’avenir du pays alors que la campagne présidentielle le relègue sur le banc de touche, tout en laissant entendre qu’un éventuel retour en 2032 n’est pas exclu selon ses propos récents."
+      ],
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261231-france-emmanuel-macron-%C3%A0-l-heure-de-ses-derniers-v%C5%93ux-en-tant-que-pr%C3%A9sident-de-la-r%C3%A9publique",
+          "language": "fr",
+          "published_at": "2026-12-31T12:15:24+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6a6f83e2624ec7f3bb83a4",
+      "title": "L’équipe de Hespress Français adresse à ses lecteurs ses meilleurs vœux pour l’année 2027, souhaitant santé, bonheur et succès à tous.",
+      "category": "France",
+      "paragraphs": [
+        "L’équipe de Hespress Français adresse à ses lecteurs ses meilleurs vœux pour l’année 2027, souhaitant santé, bonheur et succès à tous. Ce message de bonne année, publié le 31 /12 /2026, se veut un geste de convivialité envers le public francophone du site."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Hespress Français",
+          "url": "https://fr.hespress.com/502463-hespress-fr-vous-souhaite-une-bonne-et-heureuse-annee-2027.html",
+          "language": "fr",
+          "published_at": "2026-12-31T22:00:52+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0c868c011c048316b12ee1",
+      "title": "Face à une vague de cyberattaques ciblant les services publics, les autorités ont suspendu préventivement plusieurs sites, dont le portail impots.gouv et le site France Titres",
+      "category": "France",
+      "paragraphs": [
+        "Face à une vague de cyberattaques ciblant les services publics, les autorités ont suspendu préventivement plusieurs sites, dont le portail impots.gouv et le site France Titres (ANTS), afin de limiter les risques. Le parquet de Paris indique qu’un même acteur malveillant pourrait être à l’origine des piratages ayant visé l’Assemblée nationale, le cadastre, les permis de conduire et le site Parcoursup, justifiant ainsi la mesure de précaution."
+      ],
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
+          "language": "fr",
+          "published_at": "2026-12-31T09:00:21+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d0c908b5ea960b525ede7e",
+      "title": "À Strasbourg, deux hommes ont été arrêtés après avoir crié « Allah!",
+      "category": "France",
+      "paragraphs": [
+        "À Strasbourg, deux hommes ont été arrêtés après avoir crié « Allah! » à l’intérieur de deux églises, dont la cathédrale de la ville, provoquant la panique parmi les visiteurs et l’évacuation des lieux. Les forces de sécurité ont neutralisé les suspects avant de les remettre à la police, selon les informations de l’AFP relayées par Hespress."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Hespress",
+          "url": "https://www.hespress.com/%d8%aa%d9%88%d9%82%d9%8a%d9%81-%d8%b4%d8%ae%d8%b5%d9%8a%d9%86-%d8%af%d8%a7%d8%ae%d9%84-%d9%83%d9%86%d9%8a%d8%b3%d8%aa%d9%8a%d9%86-%d9%81%d9%8a-%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a5-1864959.html",
+          "language": "ar",
+          "published_at": "2026-12-31T21:33:00+00:00"
         }
       ]
     }
