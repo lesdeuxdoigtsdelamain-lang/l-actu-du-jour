@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "edition_id": "2027-01-01-fr-FR",
+  "edition_date": "2027-01-01",
+  "generated_at": "2027-01-01T22:39:01.155340Z",
+  "language": "fr-FR",
+  "timezone": "Europe/London",
+  "status": "partielle",
+  "minutes": 9,
+  "articles": [
+    {
+      "id": "cd2e8374127ef3b123c13f",
+      "category": "Royaume-Uni",
+      "title": "Retrait temporaire du personnel de l'ambassade britannique en Iran",
+      "paragraphs": [
+        "Le ministère des Affaires étrangères britannique a annoncé le retrait temporaire du personnel de son ambassade à Téhéran pour des raisons de sécurité, précisant qu'il s'agit d'une mesure de précaution et que les services continueront à fonctionner à distance.",
+        "Cette décision intervient alors que le président des États‑Unis, Donald Trump, a déclaré qu'« il n'y a rien d'imminent » concernant une éventuelle action contre l'Iran, malgré des rapports sur la reprise de discussions sur des frappes. Le contexte régional reste très imprévisible, le risque d'escalade soudaine étant jugé élevé."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+          "language": "en",
+          "published_at": "2027-01-01T20:52:08Z"
+        },
+        {
+          "publisher": "Sky News",
+          "url": "https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110",
+          "language": "en",
+          "published_at": "2027-01-01T16:08:00Z"
+        }
+      ],
+      "word_count": 89,
+      "minutes": 1
+    },
+    {
+      "id": "6371f82fbb3c9a41ce3911",
+      "category": "Monde",
+      "title": "Guerre en Ukraine : une trêve du Nouvel An fragile mais tenue",
+      "paragraphs": [
+        "Le cessez‑le‑feu du Nouvel An, instauré le soir du 30 décembre, reste globalement en vigueur le 1 janvier 2027, malgré les accusations russes de violations sur le front et les attaques de drones et de bombardements signalées par l’armée ukrainienne, qui ont fait six victimes civiles.",
+        "Le ministère russe de la Défense accuse Kiev d’avoir violé la trêve à 4 007 reprises, dont 3 840 attaques de drones et 162 bombardements d’artillerie, tandis que l’état‑major ukrainien affirme que la Russie a enfreint l’accord à 5 726 reprises, avec 4 681 frappes de drones, 990 bombardements et 55 assauts, causant la mort de six civils et blessant quinze autres.",
+        "Le président ukrainien Volodymyr Zelensky a qualifié le pays de « lionne blessée » qui continue de se battre, soulignant la résistance face à la Russie et rappelant que l’Ukraine maintient la ligne de front, libère son territoire et vise l’adhésion à l’Union européenne, tout en critiquant l’administration américaine précédente pour son soutien limité.",
+        "À Kharkiv, la deuxième ville du pays, deux frappes de drones russes ont tué un enfant et blessé son père et son frère, tandis que des sirènes antiaériennes ont retenti toute la journée, rappelant que les précédentes trêves ont souvent été suivies de nouvelles violences.",
+        "Dans son discours de Nouvel An, le président russe Vladimir Poutine a brièvement salué les soldats, affirmant que la Russie vaincra ensemble, sans détailler de nouvelles mesures concrètes pour la trêve."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile",
+          "language": "fr",
+          "published_at": "2027-01-01T15:34:31Z"
+        },
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20270101-guerre-en-ukraine-une-tr%C3%AAve-du-nouvel-an-fragile-et-des-accusations-de-violations-sur-la-ligne-de-front",
+          "language": "fr",
+          "published_at": "2027-01-01T13:53:16Z"
+        }
+      ],
+      "word_count": 238,
+      "minutes": 1
+    },
+    {
+      "id": "d09a8055f2b0c094451dc7",
+      "category": "Science et technologie",
+      "title": "Guide pratique pour détecter les images et vidéos générées par intelligence artificielle",
+      "paragraphs": [
+        "Les contenus créés par intelligence artificielle sont aujourd’hui omniprésents sur les réseaux sociaux, couvrant tous les types d’événements – guerres, catastrophes naturelles, élections – et constituent un outil majeur de désinformation. Cette prolifération rend indispensable la maîtrise de méthodes de détection, même si les erreurs grossières deviennent de plus en plus rares.",
+        "Le premier conseil reste d’observer attentivement chaque détail: les inscriptions textuelles, les visages et les éléments de décor révèlent souvent des incohérences, comme des doigts en trop ou des textes incompréhensibles. Le contexte global aide également à identifier rapidement un contenu suspect.",
+        "Dans les vidéos, des indices spécifiques sont à surveiller: les hallucinations textuelles, la durée limitée (généralement entre 5 et 30 secondes, avec une fréquence de 10 ou 15 secondes pour les clips générés) et l’absence de continuité réaliste. Un exemple récent montre une vidéo prétendant illustrer des foules cubaines célébrant des frappes américaines, où les pancartes affichent des messages incohérents, révélant une génération artificielle.",
+        "De nombreux outils de détection existent, mais aucun n’est fiable à 100 %. Les tests menés par les Observateurs de France 24 montrent que ces solutions peuvent produire des faux positifs et des faux négatifs, rendant nécessaire une approche combinée plutôt qu’une confiance exclusive dans un seul logiciel.",
+        "Pour renforcer la fiabilité, il faut rechercher les filigranes numériques invisibles intégrés par certaines IA. Des plateformes comme SynthID permettent de vérifier si le contenu provient d’outils de Google, OpenAI ou Nvidia. Toutefois, ces détecteurs ne distinguent pas toujours entre une simple modification et une génération totale, ce qui impose de recourir à une recherche d’image inversée (Google, Yandex) afin de remonter à la source et de vérifier les mentions d’utilisation d’IA par le compte initial."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "RFI",
+          "url": "https://www.rfi.fr/fr/podcasts/les-dessous-de-l-infox-la-chronique/20270101-le-guide-pour-d%C3%A9tecter-les-images-g%C3%A9n%C3%A9r%C3%A9es-par-intelligence-artificielle",
+          "language": "fr",
+          "published_at": "2027-01-01T13:58:09Z"
+        }
+      ],
+      "word_count": 282,
+      "minutes": 2
+    },
+    {
+      "id": "ad099dad3527a2547f506f",
+      "category": "Maroc",
+      "title": "Santé préventive au Maroc : 4,4 % de la dépense de santé, un financement concentré et des défis d’intégration",
+      "paragraphs": [
+        "La Cour des comptes, dans son rapport annuel 2025‑2026 publié le 8 décembre, analyse la santé préventive comme le « parent pauvre » de la réforme sanitaire: sur les 81,7 milliards de dirhams de dépense totale de santé en 2022, seulement 3,6 milliards, soit 4,4 %, ont été affectés à la prévention, avec une part relative en baisse de 5,35 % à 4,68 % entre 2018 et 2022.",
+        "Le financement de la prévention repose presque exclusivement sur le ministère de la Santé et de la Protection sociale, qui assure 89,41 % de la dépense préventive, tandis que les collectivités territoriales contribuent 9,37 % principalement à la construction d’établissements, et l’assurance maladie ne participe qu’à hauteur de 0,23 %; la Cour estime que ce modèle, justifié à l’époque d’une faible couverture médicale, devient inadapté depuis la généralisation de l’assurance maladie obligatoire (AMO).",
+        "Le Plan santé 2025 prévoyait de diversifier les sources de financement par des mécanismes « pollueur‑payeur », notamment via des taxes sur le tabac et les produits nocifs, destinées à alimenter le compte spécial de la Pharmacie centrale, mais la mise en œuvre reste limitée: les recettes fiscales issues du tabac, bien que croissantes (19,3 milliards de dirhams prévues en 2027 contre 17,7 milliards en 2026), n’ont pas été affectées à ce compte comme prévu.",
+        "Cette absence de réaffectation des taxes affecte également d’autres leviers de prévention, comme l’étiquetage nutritionnel ou la taxation des aliments riches en sucre, sel ou graisses saturées, qui restent non intégrés dans la législation, la loi 28.07 se concentrant uniquement sur les risques microbiologiques, chimiques et physiques.",
+        "Les conséquences concrètes se traduisent par des taux de dépistage insuffisants: en 2024, la participation au dépistage précoce du cancer du sein n’a atteint que 28,9 % contre un objectif de 40 %, et celui du cancer du col de l’utérus n’a pas dépassé 9,2 % alors que la cible était de 25 %, selon la Cour.",
+        "La coordination des multiples stratégies et programmes de santé, héritées depuis les années 1960 (une dizaine de stratégies et près de 58 programmes), est jugée fragmentée et dépourvue d’évaluation médico‑économique, ce qui entraîne une inflation des priorités sans allocation financière claire.",
+        "Le financement extérieur, bien que flexible, ne représente que 0,3 % de la dépense totale et a diminué récemment, entraînant la suspension de nombreux programmes communautaires, notamment ceux menés par des ONG dans la lutte contre le VIH et la tuberculose."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "TelQuel",
+          "url": "https://telquel.ma/2026/12/31/sante-preventive-44-de-la-depense-le-tabac-hors-circuit_2025106",
+          "language": "fr",
+          "published_at": "2026-12-31T14:00:23Z"
+        }
+      ],
+      "word_count": 402,
+      "minutes": 2
+    },
+    {
+      "id": "87b540ca00d49b0874e04e",
+      "category": "Monde",
+      "title": "Le Premier ministre éthiopien accuse des acteurs extérieurs d’exploiter la guerre au Soudan",
+      "paragraphs": [
+        "Le Premier ministre éthiopien, Abiy Ahmed, a déclaré que le Soudan permettrait à des parties non identifiées d’utiliser son conflit civil pour régler leurs différends avec l’Éthiopie. Cette affirmation intervient alors que Khartoum accuse Addis‑Abeba d’avoir soutenu la Force de soutien rapide (RSF) dans des attaques transfrontalières, accusation que le gouvernement éthiopien rejette catégoriquement.",
+        "Dans une déclaration de cinq pages, Abiy a également reproché à l’Égypte d’exploiter les institutions régionales afin de nuire à l’Éthiopie, et a dénoncé l’Arab League comme instrument de la politique égyptienne. Il a affirmé que l’Éthiopie condamne toute attaque contre les civils et reste attachée au respect de la souveraineté soudanaise, tout en appelant à un dialogue pacifique.",
+        "Le gouvernement soudanais, dirigé par les militaires, affirme que la RSF se prépare à ouvrir un nouveau front à l’est, depuis le territoire éthiopien, notamment dans l’État de Gadarif. Un cameraman d’Al Jazeera a été tué dans une attaque de drone sur un hôtel de Gadarif, que les sources militaires soudanaises attribuent à la RSF et à un point de départ éthiopien.",
+        "Abiy a réitéré l’engagement de l’Éthiopie à favoriser un accès durable à la mer Rouge par des négociations respectueuses, tout en soulignant que les différends avec l’Arab League ne doivent pas compromettre les relations diplomatiques et économiques avec les pays arabes. Il a rappelé les tensions historiques avec l’Égypte autour du barrage du Grand Renaissance et de l’usage du Nil, rappelant que la stabilité régionale dépend du respect mutuel des intérêts souverains."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war",
+          "language": "en",
+          "published_at": "2027-01-01T19:59:05Z"
+        }
+      ],
+      "word_count": 247,
+      "minutes": 1
+    },
+    {
+      "id": "48c9ef69301179f7bdbc10",
+      "category": "Royaume-Uni",
+      "title": "Hausse de 26 % du plafond tarifaire de l’énergie : causes, impacts et réponses du gouvernement",
+      "paragraphs": [
+        "Le régulateur Ofgem a appliqué, dès le 1er janvier, un nouveau plafond tarifaire qui augmente de 26 % le coût de l’énergie domestique pour les foyers sous tarif variable en Angleterre, en Écosse et au Pays de Galles. Cette mesure intervient alors que le froid s’installe, poussant la consommation de gaz et d’électricité à la hausse.",
+        "Cette flambée des prix reflète la hausse du gaz sur les marchés de gros, principalement attribuée aux tensions liées à la guerre en Iran. La baisse des températures accentue la demande, ce qui alimente la pression sur les coûts de l’énergie.",
+        "Pour les ménages, l’impact se traduit par une hausse annuelle moyenne de la facture, passant de 1 723 £ à 2 166 £ si le nouveau plafond se maintient sur un an. Les dettes liées aux factures d’énergie ont augmenté de 12 % en un an, avec un endettement moyen de 2 505 £. Le gouvernement prévoit un versement unique de 100 £ pour plus de 20 millions de foyers, ciblant les ménages des bandes de taxe d’habitation A à D, afin d’atténuer la pression financière.",
+        "Les organisations caritatives et les représentants du secteur critiquent la cible du versement, le jugeant trop large et mal adapté aux besoins des plus vulnérables. Dhara Vyas, directrice générale de l’organisation, rappelle que les ménages les plus modestes consacrent près de 70 % de leurs dépenses aux besoins essentiels. Minouche Shafik souligne que l’infrastructure nécessaire pour identifier précisément les foyers les plus en difficulté n’existe pas encore, d’où le recours à un critère de taxe d’habitation imparfait.",
+        "Les prévisions indiquent une légère baisse du plafond en avril, mais de moins d’un pour cent, et le régulateur consulte sur la possibilité d’annuler certaines dettes accumulées. Les ménages devront probablement puiser dans leurs économies pour couvrir l’augmentation, tandis que les épargnants pourraient bénéficier d’un rendement plus élevé si les banques répercutent la hausse des taux."
+      ],
+      "image": null,
+      "source_refs": [
+        {
+          "publisher": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+          "language": "en",
+          "published_at": "2027-01-01T10:43:50Z"
+        }
+      ],
+      "word_count": 316,
+      "minutes": 2
+    }
+  ]
+}

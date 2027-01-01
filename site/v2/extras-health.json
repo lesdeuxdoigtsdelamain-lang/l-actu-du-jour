@@ -1,26 +1,26 @@
 {
-  "checked_at": "2027-01-01T20:34:35.758463+00:00",
+  "checked_at": "2027-01-01T22:51:35.957633+00:00",
   "feeds": {
-    "france24": {
-      "ok": 23
-    },
-    "france24-france": {
-      "ok": 12
-    },
     "hespress-fr": {
-      "ok": 8
-    },
-    "franceinfo": {
-      "ok": 29
+      "ok": 9
     },
     "rfi": {
       "ok": 22
     },
+    "france24": {
+      "ok": 23
+    },
     "rfi-france": {
+      "ok": 11
+    },
+    "france24-france": {
       "ok": 10
     },
+    "franceinfo": {
+      "ok": 28
+    },
     "telquel": {
-      "ok": 30
+      "ok": 22
     },
     "un-fr": {
       "error": "HTTP 404"
@@ -32,14 +32,14 @@
   "alert_count": 0,
   "alert_memory": [],
   "history_available": true,
-  "history_attempted_for": "2027-01-01",
+  "history_attempted_for": "2027-01-02",
   "history_ai_usage": {
     "calls": 1,
     "neurons": 0.0,
     "groq_requests": 1,
-    "groq_tokens": 972,
-    "groq_prompt_tokens": 668,
-    "groq_completion_tokens": 304,
+    "groq_tokens": 799,
+    "groq_prompt_tokens": 557,
+    "groq_completion_tokens": 242,
     "groq_usage_breakdown_complete": true,
     "groq_usage_breakdown_calls": 1,
     "groq_usage_breakdown_missing_calls": 0,
@@ -59,7 +59,7 @@
       "requests_limit_per_day": 100,
       "requests_remaining_per_day": 85,
       "tokens_limit_per_minute": 8000,
-      "tokens_remaining_per_minute": 4817
+      "tokens_remaining_per_minute": 4310
     },
     "diagnostics": []
   },
@@ -93,10 +93,16 @@
       "retryable": false,
       "state": "generated",
       "attempted_at": "2026-12-31T22:48:34.898359+00:00"
+    },
+    "2027-01-02": {
+      "count": 1,
+      "retryable": false,
+      "state": "generated",
+      "attempted_at": "2027-01-01T22:51:35.957633+00:00"
     }
   },
-  "history_ready_date": "2027-01-01",
-  "history_ready_state": "cached",
+  "history_ready_date": "2027-01-02",
+  "history_ready_state": "generated",
   "history_ready_available": true,
-  "history_ai_requests_this_run": 0
+  "history_ai_requests_this_run": 1
 }
