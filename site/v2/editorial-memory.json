@@ -329,5 +329,70 @@
       ]
     }
   ],
-  "2027-01-01": []
+  "2027-01-01": [
+    {
+      "id": "f058e62cec0a0b02e5c71c",
+      "title": "À l’approche de l’élection présidentielle de 2027, la France se trouve à un carrefour politique décisif, avec des projets de rupture et le rejet des partis traditionnels qui",
+      "category": "France",
+      "paragraphs": [
+        "À l’approche de l’élection présidentielle de 2027, la France se trouve à un carrefour politique décisif, avec des projets de rupture et le rejet des partis traditionnels qui pourraient redéfinir son rôle en Europe et sur la scène internationale. Le scrutin, prévu les 11 et 25 avril, suscite une forte incertitude et une polarisation accrue, les électeurs semblant se tourner vers des propositions plus radicales, ce qui pourrait laisser le pays plus divisé que jamais après le mandat d’Emmanuel Macron."
+      ],
+      "source_refs": [
+        {
+          "publisher": "France 24",
+          "url": "https://www.france24.com/fr/france/20270101-en-2027-election-presidentielle-crispe-france-europe-marine-le-pen-jean-luc-melenchon",
+          "language": "fr",
+          "published_at": "2027-01-01T06:43:15+00:00"
+        }
+      ]
+    },
+    {
+      "id": "15b45bc22f4f526c165431",
+      "title": "Cent jours avant le premier tour, les candidats à l’Élysée ont commencé à diffuser leurs vœux et programmes sur les réseaux sociaux, mêlant promesses de changement et critiques du",
+      "category": "France",
+      "paragraphs": [
+        "Cent jours avant le premier tour, les candidats à l’Élysée ont commencé à diffuser leurs vœux et programmes sur les réseaux sociaux, mêlant promesses de changement et critiques du gouvernement actuel. Marine Le Pen, en tête des intentions de vote, a notamment dénoncé une France « paralysée par le doute » et a appelé à sortir du « déni coupable » et de l’inertie, soulignant le sentiment d’insatisfaction généralisé parmi les Français face aux réponses apportées aux problèmes et angoisses du pays."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html",
+          "language": "fr",
+          "published_at": "2027-01-01T13:56:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b84e5ce53e994f72ead32c",
+      "title": "Lors d’une cérémonie officielle à Grône, en Suisse, les survivants de l’incendie de Crans‑Montana, qui a fait 41 morts et 115 blessés l’an passé, ont partagé leurs témoignages.",
+      "category": "France",
+      "paragraphs": [
+        "Lors d’une cérémonie officielle à Grône, en Suisse, les survivants de l’incendie de Crans‑Montana, qui a fait 41 morts et 115 blessés l’an passé, ont partagé leurs témoignages. Charlotte, 17 ans, a décrit ses séquelles physiques et psychologiques, exprimant sa peur du noir et des foules, tout en remerciant les secouristes et en transmettant un message d’espoir pour les victimes et leurs familles."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/video-aujourd-hui-j-ai-peur-du-noir-d-une-foule-d-une-simple-bougie-temoigne-charlotte-rescapee-de-l-incendie-de-crans-montana-lors-d-une-ceremonie-de-commemoration-en-suisse_8352335.html",
+          "language": "fr",
+          "published_at": "2027-01-01T12:40:06+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9702a512a1d6edb761514a",
+      "title": "Dans le Sud‑Ouest, la Gironde et les Landes sont confrontées à un épisode pluvieux exceptionnel, avec 100 à 120 mm de précipitations attendues, équivalentes à un mois et demi de",
+      "category": "France",
+      "paragraphs": [
+        "Dans le Sud‑Ouest, la Gironde et les Landes sont confrontées à un épisode pluvieux exceptionnel, avec 100 à 120 mm de précipitations attendues, équivalentes à un mois et demi de pluie en 48 heures. Les habitants, comme Paulette, 78 ans, renforcent leurs habitations pour faire face à la montée des eaux, rappelant les inondations de 2014, tandis que les routes restent partiellement fermées et les risques d’inondation augmentent au fil de la journée."
+      ],
+      "source_refs": [
+        {
+          "publisher": "Franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/on-a-rehausse-tout-ce-qu-on-a-pu-d-importantes-inondations-dans-le-sud-ouest-l-eau-continue-de-monter_8352839.html",
+          "language": "fr",
+          "published_at": "2027-01-01T21:05:46+00:00"
+        }
+      ]
+    }
+  ]
 }
