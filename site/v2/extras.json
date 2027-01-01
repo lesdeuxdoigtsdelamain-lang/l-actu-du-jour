@@ -1,8 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T23:44:24.450118Z",
+  "updated_at": "2027-01-01T04:06:42.565024Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2027-01-01",
+      "event_date": "2025-01-01",
+      "lines": [
+        "Le 1 janvier 2025, à La Nouvelle‑Orléans, aux États-Unis, un attentat à la voiture‑bélier a visé les festivités du Nouvel An.",
+        "L’attaque a fait 15 morts et 36 blessés parmi la foule du Vieux Carré français."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/1_janvier"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89tats-Unis"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Attentat_de_La_Nouvelle-Orl%C3%A9ans"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-31",
       "event_date": "1229-12-31",
@@ -76,24 +98,6 @@
         {
           "publisher": "Wikipédia (CC BY-SA)",
           "url": "https://fr.wikipedia.org/wiki/Choi_Sang-mok"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-25",
-      "event_date": "0800-12-25",
-      "lines": [
-        "Le 25 décembre 800, à Rome, Charlemagne est couronné empereur d'Occident par le pape Léon III.",
-        "Ce couronnement rétablit une dignité impériale en Occident, disparue depuis la déposition de Romulus Augustule en 476."
-      ],
-      "sources": [
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/25_décembre"
-        },
-        {
-          "publisher": "Wikipédia (CC BY-SA)",
-          "url": "https://fr.wikipedia.org/wiki/Charlemagne"
         }
       ]
     }
