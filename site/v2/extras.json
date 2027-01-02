@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T23:47:24.892811Z",
+  "updated_at": "2027-01-02T01:37:40.964226Z",
   "alerts": [],
   "history": [
+    {
+      "edition_date": "2027-01-02",
+      "event_date": "0069-01-02",
+      "lines": [
+        "Le 2 janvier 69, les légions de Germanie inférieure et supérieure proclament Vitellius empereur.",
+        "Vitellius devient ainsi le huitième empereur romain de l'année des quatre empereurs."
+      ],
+      "sources": [
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/2_janvier"
+        },
+        {
+          "publisher": "Wikipédia (CC BY-SA)",
+          "url": "https://fr.wikipedia.org/wiki/Vitellius"
+        }
+      ]
+    },
     {
       "edition_date": "2027-01-01",
       "event_date": "2025-01-01",
